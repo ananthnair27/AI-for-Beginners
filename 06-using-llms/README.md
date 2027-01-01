@@ -17,6 +17,9 @@ Getting useful, reliable work out of a model that already exists. Most people ne
 9. [Structured output: answers a program can use](09-structured-output.md): shape and truth
 10. [Building an LLM application](10-building-an-llm-application.md): everything around the call
 11. [A prompt, improved step by step](11-a-prompt-step-by-step.md): six versions, one repair at a time
+12. [Can you change the weights, and should you?](12-can-you-change-the-weights.md): twelve cases, and what is possible with open and closed models
+13. [Where should the model run?](13-where-should-the-model-run.md): on-premises, edge, hybrid or vendor hosted, and which models fit
+14. [How vendors protect your data](14-how-vendors-protect-your-data.md): storage, training, and how customers are kept apart
 
 ## Which should I use?
 
@@ -73,6 +76,16 @@ Whether the right passage was retrieved. If it wasn't, no prompt or better model
 <details><summary>Why is a model's leaderboard rank not enough to choose it?</summary>
 
 Leaderboards measure general tasks, and some test questions leak into training data. Only a test on your own examples shows how it does on your job.
+</details>
+
+<details><summary>Can a company change the weights of a very large model?</summary>
+
+If the weights are open, yes, at any size, and memory sets the price. LoRA makes it affordable. If the model is closed, only through a tuning service, and only if there is one for that model. The company never receives the weights.
+</details>
+
+<details><summary>A vendor says "we don't train on your data". What else do you ask?</summary>
+
+Whether it's stored, for how long, and who can read it. Not training on data and not storing it are two different promises.
 </details>
 
 ## How is it built?

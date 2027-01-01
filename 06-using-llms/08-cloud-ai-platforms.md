@@ -96,6 +96,8 @@ Other routes: **Hugging Face** and specialist hosts for open models, **Snowflake
 
 **Before you experiment,** set a spending alert, and delete what you create. An idle search index or a dedicated model can cost money all night. Some resources bill by the hour even when nobody uses them.
 
+What happens to your data there? See [How vendors protect your data](14-how-vendors-protect-your-data.md).
+
 ## Key points
 
 - Foundry, Bedrock and Gemini Enterprise Agent Platform are three answers to the same need.

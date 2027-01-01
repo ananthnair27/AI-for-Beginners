@@ -93,6 +93,8 @@ The two in bold don't depend on the model at all. Move as many rows as you can i
 - Checking the final answer, but not the inputs of tool calls
 - Nobody reading what was blocked
 
+For what the vendor does with the text you send, see [How vendors protect your data](../06-using-llms/14-how-vendors-protect-your-data.md).
+
 ## Key points
 
 - Everything the model reads needs checking, and so does everything it produces.

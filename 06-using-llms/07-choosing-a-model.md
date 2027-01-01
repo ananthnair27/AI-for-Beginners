@@ -81,6 +81,8 @@ Use code checks wherever you can, an LLM judge where you can't, and people to ch
 
 [Section 9](../09-evaluation/README.md) turns this into a full method.
 
+**Where it will run** narrows the choice as well. See [Where should the model run?](13-where-should-the-model-run.md)
+
 ## Key points
 
 - Define the job before looking at models.

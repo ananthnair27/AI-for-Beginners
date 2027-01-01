@@ -105,6 +105,9 @@ Getting reliable work out of a model.
 - [Structured output: answers a program can use](06-using-llms/09-structured-output.md): shape and truth
 - [Building an LLM application](06-using-llms/10-building-an-llm-application.md): everything around the call
 - [A prompt, improved step by step](06-using-llms/11-a-prompt-step-by-step.md): six versions, one repair at a time
+- [Can you change the weights, and should you?](06-using-llms/12-can-you-change-the-weights.md): twelve cases, and what is possible with open and closed models
+- [Where should the model run?](06-using-llms/13-where-should-the-model-run.md): on-premises, edge, hybrid or vendor hosted, and which models fit
+- [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md): storage, training, and how customers are kept apart
 
 ### [7. RAG in depth](07-rag/README.md)
 Answering from your own documents, and measuring how well.
@@ -261,6 +264,8 @@ python examples/01_rules_vs_learning.py
 | [23_llm_gateway.py](examples/23_llm_gateway.py) | Keys, budgets, cache and fallback in one place | [The LLM gateway](14-mlops-and-the-ai-platform/10-llm-gateway.md) |
 | [24_batching.py](examples/24_batching.py) | Why LLM servers let new requests in at any moment | [Inference](14-mlops-and-the-ai-platform/03-inference-architecture.md) |
 | [25_ml_coding.py](examples/25_ml_coding.py) | Ten classic interview algorithms, tested | [ML coding](15-big-tech-interviews/08-ml-coding.md) |
+| [26_where_to_run.py](examples/26_where_to_run.py) | Does a model fit, and is an own server cheaper than an API? | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) |
+| [27_tenant_isolation.py](examples/27_tenant_isolation.py) | Two customers, one service, and an attempt to cross the border | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
 
 The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, and an LLM gateway with guardrails. They don't need an API key either.
 
