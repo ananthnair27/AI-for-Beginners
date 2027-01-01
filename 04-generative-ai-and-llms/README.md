@@ -1,0 +1,48 @@
+# 4. Generative AI and LLMs
+
+How a large language model works, from raw text to a finished answer. This is the section that turns "it's magic" into "I see how that could work".
+
+**You need:** [section 3](../03-deep-learning/README.md), especially layers, backpropagation and why transformers replaced RNNs.
+
+## Lessons
+
+1. [Tokens and embeddings](01-tokens-and-embeddings.md): how text becomes numbers
+2. [Transformers and attention](02-transformers-and-attention.md): how words share meaning
+3. [How LLMs are trained](03-how-llms-are-trained.md): from raw text to helpful assistant
+4. [How LLMs write answers](04-how-llms-write-answers.md): choosing words, context, and why they make things up
+5. [Images and multimodal models](05-images-and-multimodal.md): beyond text
+
+## The whole journey in one picture
+
+```mermaid
+graph LR
+    A["Your text"] --> B["Tokens"]
+    B --> C["Embeddings"]
+    C --> D["Transformer layers"]
+    D --> E["Odds for the next token"]
+    E --> F["Pick one"]
+    F -->|"add it and repeat"| B
+    F --> G["Answer"]
+```
+
+## Check yourself
+
+<details><summary>Why can an LLM write an essay but struggle to count the letters in a word?</summary>
+
+It sees tokens, not letters. A word may be one or two chunks to it, so the individual letters aren't directly visible.
+</details>
+
+<details><summary>What does attention do?</summary>
+
+It lets each token look at the others, decide which are relevant, and mix in their information. That is how "bank" can come to mean a river bank.
+</details>
+
+<details><summary>What is the difference between a base model and a chat model?</summary>
+
+A base model only continues text. A chat model has had further training to follow instructions, hold a conversation, and decline harmful requests.
+</details>
+
+<details><summary>Does temperature 0 stop hallucinations?</summary>
+
+No. It makes the model choose its most likely answer each time, but the most likely answer can still be wrong.
+</details>

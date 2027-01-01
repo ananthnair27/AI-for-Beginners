@@ -1,0 +1,39 @@
+# Resources
+
+A short list on purpose. Each one is worth the time.
+
+## Start here
+
+- [Neural networks, by 3Blue1Brown](https://www.3blue1brown.com/topics/neural-networks): beautiful animated videos. The best first look at how networks learn.
+- [Transformer Explainer](https://poloclub.github.io/transformer-explainer/): a small GPT running in your browser, where you can watch attention happen.
+- [The Illustrated Transformer, by Jay Alammar](https://jalammar.github.io/illustrated-transformer/): the classic picture-led explanation.
+
+## Free courses
+
+- [Machine Learning Crash Course, by Google](https://developers.google.com/machine-learning/crash-course): solid foundations with exercises.
+- [Practical Deep Learning for Coders, by fast.ai](https://course.fast.ai/): build first, theory later.
+- [Hugging Face courses](https://huggingface.co/learn): LLMs, agents, diffusion and more.
+- [Neural Networks: Zero to Hero, by Andrej Karpathy](https://karpathy.ai/zero-to-hero.html): build a GPT from nothing, in code.
+
+## Papers that changed things
+
+| Paper | Year | Why it matters |
+| --- | --- | --- |
+| [Attention Is All You Need](https://arxiv.org/abs/1706.03762) | 2017 | Introduced the transformer |
+| [Language Models are Few-Shot Learners](https://arxiv.org/abs/2005.14165) | 2020 | GPT-3: one model, many tasks, from examples in the prompt |
+| [Retrieval-Augmented Generation](https://arxiv.org/abs/2005.11401) | 2020 | Gave RAG its name |
+| [Denoising Diffusion Probabilistic Models](https://arxiv.org/abs/2006.11239) | 2020 | Made diffusion practical for images |
+| [LoRA](https://arxiv.org/abs/2106.09685) | 2021 | Cheap fine-tuning |
+| [Chain-of-Thought Prompting](https://arxiv.org/abs/2201.11903) | 2022 | Showing the steps improves reasoning |
+| [InstructGPT](https://arxiv.org/abs/2203.02155) | 2022 | Turned a text predictor into an assistant with human feedback |
+| [ReAct](https://arxiv.org/abs/2210.03629) | 2022 | The think, act, observe pattern |
+
+## Building agents
+
+- [Building effective agents, by Anthropic](https://www.anthropic.com/engineering/building-effective-agents): when to use a workflow and when to use an agent.
+- [Model Context Protocol](https://modelcontextprotocol.io/): official documentation.
+- [OWASP GenAI Security Project](https://genai.owasp.org/): security risks and what to do about them.
+
+## More notes like these
+
+- [NCP-AAI study notes, by Paulina Grunwald](https://github.com/paulina-grunwald/nvidia-agentic-ai-NCP-AAI): goes much deeper into agents and NVIDIA's platform. A good next step after section 7.
