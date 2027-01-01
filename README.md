@@ -9,13 +9,18 @@ Learn AI from the ground up, in plain words. Start with "what is AI?" and finish
 ```mermaid
 graph TD
     A["1. The big picture"] --> B["2. Machine learning"]
-    B --> C["3. Deep learning"]
-    C --> D["4. Generative AI and LLMs"]
-    D --> E["5. Using LLMs"]
-    E --> F["6. Agentic AI"]
-    F --> G["7. Running AI for real"]
-    A --> H["8. Responsible AI: read any time"]
+    B --> C["3. Data engineering"]
+    C --> D["4. Deep learning"]
+    D --> E["5. Generative AI and LLMs"]
+    E --> F["6. Using LLMs"]
+    F --> G["7. RAG in depth"]
+    G --> H["8. Agentic AI"]
+    H --> I["9. Evaluating AI systems"]
+    I --> J["10. Running AI for real"]
+    A --> K["11. Responsible AI: read any time"]
 ```
+
+Want to know what's happening this month? See [AI right now](AI-RIGHT-NOW.md).
 
 ### [1. The big picture](01-the-big-picture/README.md)
 What the words mean and how they fit together.
@@ -27,63 +32,96 @@ What the words mean and how they fit together.
 - [How it all fits together](01-the-big-picture/06-how-it-fits-together.md)
 
 ### [2. Machine learning](02-machine-learning/README.md)
-How machines learn from examples.
+How machines learn from examples, and how to measure them.
 - [How a model learns](02-machine-learning/01-how-a-model-learns.md): loss and gradient descent
 - [Types of learning](02-machine-learning/02-types-of-learning.md): supervised, unsupervised, reinforcement, self-supervised
 - [From data to a working model](02-machine-learning/03-from-data-to-model.md): the lifecycle, leakage, drift
 - [Is the model any good?](02-machine-learning/04-evaluating-models.md): overfitting, precision, recall
+- [Metrics in depth](02-machine-learning/05-metrics-in-depth.md): AUC, calibration, regression, forecasting, ranking
+- [Comparing models fairly](02-machine-learning/06-comparing-models-fairly.md): fair tests, slicing, releasing in steps
 
-### [3. Deep learning](03-deep-learning/README.md)
+### [3. Data engineering](03-data-engineering/README.md)
+Where good data comes from, and why AI depends on it.
+- [Why data matters](03-data-engineering/01-why-data-matters.md): garbage in, garbage out
+- [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md): where data lives
+- [ETL and ELT](03-data-engineering/03-etl-and-elt.md): how pipelines work
+- [Batch and streaming](03-data-engineering/04-batch-and-streaming.md): on a schedule, or as it happens
+- [Organizing data for questions](03-data-engineering/05-data-modeling.md): facts, dimensions and history
+- [Quality, lineage and governance](03-data-engineering/06-quality-lineage-and-governance.md): including residency and sovereignty
+- [The tools](03-data-engineering/07-the-data-toolbox.md): what each one is for
+- [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md): why they matter more now
+- [Data for AI](03-data-engineering/09-data-for-ai.md): features, labels, documents
+- [Data terms in one place](03-data-engineering/10-data-terms.md): a reference
+
+### [4. Deep learning](04-deep-learning/README.md)
 What is inside a neural network.
-- [Neurons and layers](03-deep-learning/01-neurons-and-layers.md): weights and activation functions
-- [How a network learns](03-deep-learning/02-how-networks-learn.md): backpropagation, vanishing gradients
-- [Types of network](03-deep-learning/03-types-of-network.md): CNNs, RNNs, transformers
-- [Why AI runs on GPUs](03-deep-learning/04-why-gpus.md): hardware and memory
+- [Neurons and layers](04-deep-learning/01-neurons-and-layers.md): weights and activation functions
+- [How a network learns](04-deep-learning/02-how-networks-learn.md): backpropagation, vanishing gradients
+- [Types of network](04-deep-learning/03-types-of-network.md): CNNs, RNNs, transformers
+- [Why AI runs on GPUs](04-deep-learning/04-why-gpus.md): hardware and memory
 
-### [4. Generative AI and LLMs](04-generative-ai-and-llms/README.md)
+### [5. Generative AI and LLMs](05-generative-ai-and-llms/README.md)
 How a language model works, step by step.
-- [Tokens and embeddings](04-generative-ai-and-llms/01-tokens-and-embeddings.md): text as numbers
-- [Transformers and attention](04-generative-ai-and-llms/02-transformers-and-attention.md): how words share meaning
-- [How LLMs are trained](04-generative-ai-and-llms/03-how-llms-are-trained.md): pre-training, RLHF, reasoning models
-- [How LLMs write answers](04-generative-ai-and-llms/04-how-llms-write-answers.md): temperature, context, hallucination
-- [Images and multimodal models](04-generative-ai-and-llms/05-images-and-multimodal.md): diffusion and beyond
+- [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md): text as numbers
+- [Transformers and attention](05-generative-ai-and-llms/02-transformers-and-attention.md): how words share meaning
+- [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md): pre-training, RLHF, reasoning models
+- [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md): temperature, context, hallucination
+- [Images and multimodal models](05-generative-ai-and-llms/05-images-and-multimodal.md): diffusion and beyond
 
-### [5. Using LLMs](05-using-llms/README.md)
+### [6. Using LLMs](06-using-llms/README.md)
 Getting reliable work out of a model.
-- [Prompting](05-using-llms/01-prompting.md)
-- [RAG](05-using-llms/02-rag.md): answering from your documents
-- [Fine-tuning and shrinking models](05-using-llms/03-fine-tuning.md): LoRA, quantization, distillation
-- [Choosing and testing a model](05-using-llms/04-choosing-a-model.md)
+- [Prompting](06-using-llms/01-prompting.md)
+- [Retrieval-augmented generation (RAG)](06-using-llms/02-rag.md): answering from your documents
+- [Fine-tuning and shrinking models](06-using-llms/03-fine-tuning.md): LoRA, quantization, distillation
+- [Choosing and testing a model](06-using-llms/04-choosing-a-model.md)
 
-### [6. Agentic AI](06-agentic-ai/README.md)
+### [7. RAG in depth](07-rag/README.md)
+Answering from your own documents, and measuring how well.
+- [Preparing documents](07-rag/01-preparing-documents.md): parsing, chunking, embedding, indexing
+- [Finding the right passages](07-rag/02-finding-the-right-passages.md): hybrid search and reranking
+- [Advanced patterns](07-rag/03-advanced-patterns.md): agentic RAG, graphs, long context
+- [RAG metrics](07-rag/04-rag-metrics.md): recall, faithfulness and the rest, with worked examples
+- [Running and fixing RAG](07-rag/05-running-and-fixing-rag.md): what to do when answers are wrong
+
+### [8. Agentic AI](08-agentic-ai/README.md)
 From answering to doing.
-- [The agent loop](06-agentic-ai/01-the-agent-loop.md): think, act, observe
-- [Tools and MCP](06-agentic-ai/02-tools-and-mcp.md)
-- [Memory and context](06-agentic-ai/03-memory-and-context.md)
-- [Planning and reasoning](06-agentic-ai/04-planning-and-reasoning.md)
-- [Workflows and multi-agent systems](06-agentic-ai/05-workflows-and-multi-agent.md)
-- [Frameworks and a first project](06-agentic-ai/06-building-your-first-agent.md)
+- [The agent loop](08-agentic-ai/01-the-agent-loop.md): think, act, observe
+- [Tools and MCP](08-agentic-ai/02-tools-and-mcp.md)
+- [Memory and context](08-agentic-ai/03-memory-and-context.md)
+- [Planning and reasoning](08-agentic-ai/04-planning-and-reasoning.md)
+- [Workflows and multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md)
+- [Agent frameworks](08-agentic-ai/06-agent-frameworks.md): the main options, and how to choose
+- [Build your first agent](08-agentic-ai/07-building-your-first-agent.md)
 
-### [7. Running AI for real](07-production/README.md)
+### [9. Evaluating AI systems](09-evaluation/README.md)
+Knowing whether it works, instead of hoping.
+- [Building an evaluation](09-evaluation/01-building-an-evaluation.md): test sets, graders, confidence
+- [LLM metrics](09-evaluation/02-llm-metrics.md): which one for which task
+- [LLM as a judge](09-evaluation/03-llm-as-a-judge.md): clear questions, known biases
+- [Testing agents](09-evaluation/04-testing-agents.md): results, paths, reliability
+- [Benchmarks and tools](09-evaluation/05-benchmarks-and-tools.md): reading leaderboards, choosing software
+
+### [10. Running AI for real](10-production/README.md)
 From demo to something people can depend on.
-- [Testing agents](07-production/01-testing-agents.md)
-- [Speed and cost](07-production/02-speed-and-cost.md)
-- [Monitoring and tracing](07-production/03-monitoring-and-tracing.md)
-- [Security and guardrails](07-production/04-security-and-guardrails.md)
+- [Speed and cost](10-production/01-speed-and-cost.md)
+- [Monitoring and tracing](10-production/02-monitoring-and-tracing.md)
+- [Security and guardrails](10-production/03-security-and-guardrails.md)
 
-### [8. Responsible AI](08-responsible-ai/README.md)
+### [11. Responsible AI](11-responsible-ai/README.md)
 Fairness, privacy, rules and human control.
-- [Fairness, privacy and trust](08-responsible-ai/01-fairness-privacy-and-trust.md)
-- [Rules and oversight](08-responsible-ai/02-rules-and-oversight.md)
+- [Fairness, privacy and trust](11-responsible-ai/01-fairness-privacy-and-trust.md)
+- [Rules and oversight](11-responsible-ai/02-rules-and-oversight.md)
 
 ## Where to start
 
 | You are... | Start with |
 | --- | --- |
 | New to all of this | Section 1, then go in order |
-| A regular user of AI tools who wants better results | Section 1, then section 5 |
-| A developer who wants to build agents | Section 1 quickly, then sections 4, 5, 6 and 7 |
-| Deciding whether your organization should use AI | Sections 1 and 8, plus [choosing a model](05-using-llms/04-choosing-a-model.md) |
+| A regular user of AI tools who wants better results | Section 1, then section 6 |
+| A developer who wants to build agents | Section 1 quickly, then sections 5 to 10 |
+| Working with data, or wanting to | Sections 1, 2 and 3, then [data for AI](03-data-engineering/09-data-for-ai.md) |
+| Building search or a document assistant | Sections 5, 6 and 7 |
+| Deciding whether your organization should use AI | Sections 1 and 11, plus [choosing a model](06-using-llms/04-choosing-a-model.md) |
 
 ## How each lesson works
 
@@ -105,14 +143,19 @@ python examples/01_rules_vs_learning.py
 | --- | --- | --- |
 | [01_rules_vs_learning.py](examples/01_rules_vs_learning.py) | A hand-written spam rule against a learned one | [Machine learning](01-the-big-picture/02-what-is-machine-learning.md) |
 | [02_gradient_descent.py](examples/02_gradient_descent.py) | Learning a line from five points | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
-| [03_tiny_neural_network.py](examples/03_tiny_neural_network.py) | A neural network from scratch | [Neurons and layers](03-deep-learning/01-neurons-and-layers.md) |
-| [04_next_word_model.py](examples/04_next_word_model.py) | A miniature language model with temperature | [How LLMs write answers](04-generative-ai-and-llms/04-how-llms-write-answers.md) |
-| [05_self_attention.py](examples/05_self_attention.py) | How "bank" learns it's about a river | [Attention](04-generative-ai-and-llms/02-transformers-and-attention.md) |
-| [06_mini_rag.py](examples/06_mini_rag.py) | Finding the right document for a question | [RAG](05-using-llms/02-rag.md) |
-| [07_agent_loop.py](examples/07_agent_loop.py) | An agent with tools, limits and approval | [The agent loop](06-agentic-ai/01-the-agent-loop.md) |
+| [03_tiny_neural_network.py](examples/03_tiny_neural_network.py) | A neural network from scratch | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
+| [04_next_word_model.py](examples/04_next_word_model.py) | A miniature language model with temperature | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
+| [05_self_attention.py](examples/05_self_attention.py) | How "bank" learns it's about a river | [Attention](05-generative-ai-and-llms/02-transformers-and-attention.md) |
+| [06_mini_rag.py](examples/06_mini_rag.py) | Finding the right document for a question | [RAG](06-using-llms/02-rag.md) |
+| [07_agent_loop.py](examples/07_agent_loop.py) | An agent with tools, limits and approval | [The agent loop](08-agentic-ai/01-the-agent-loop.md) |
+| [08_classifier_metrics.py](examples/08_classifier_metrics.py) | Thresholds, AUC and calibration on a fraud model | [Metrics in depth](02-machine-learning/05-metrics-in-depth.md) |
+| [09_mini_etl.py](examples/09_mini_etl.py) | A data pipeline with quality checks and safe re-runs | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
+| [10_streaming_windows.py](examples/10_streaming_windows.py) | Counting events when some arrive late | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
+| [11_rag_metrics.py](examples/11_rag_metrics.py) | Scoring keyword, meaning and hybrid search | [RAG metrics](07-rag/04-rag-metrics.md) |
 
 ## Reference
 
+- [AI right now](AI-RIGHT-NOW.md): a dated snapshot of the field
 - [Glossary](GLOSSARY.md): every term in one place
 - [Resources](RESOURCES.md): papers, courses and tools worth your time
 - [What's new](WHATS-NEW.md): what has been added, and when
@@ -120,7 +163,7 @@ python examples/01_rules_vs_learning.py
 
 ## Keeping it current
 
-AI moves fast, but the foundations don't. Ideas in sections 1 to 4 should stay true for years. Anything likely to change is marked **Changing quickly** with the date it was last checked.
+AI moves fast, but the foundations don't. Ideas in sections 1 to 5 should stay true for years. Anything likely to change is marked **Changing quickly** with the date it was last checked.
 
 Found a mistake, or something unclear? Please open an issue.
 

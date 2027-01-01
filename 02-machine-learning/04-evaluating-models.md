@@ -59,6 +59,8 @@ Improving one usually costs you the other, so ask which mistake hurts more:
 2. **Break the score down by group.** 95% overall can hide 70% for one group of people.
 3. **Test it in real use.** In an **A/B test**, some users get the new model and the rest keep the old one. A better score offline doesn't always mean a better result for people.
 
+For AUC, calibration, forecasting, ranking and more, see [metrics in depth](05-metrics-in-depth.md).
+
 ## Key points
 
 - Judge a model on unseen data only.
@@ -67,4 +69,4 @@ Improving one usually costs you the other, so ask which mistake hurts more:
 
 ---
 
-**Next:** [section 3. Deep learning](../03-deep-learning/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Metrics in depth](05-metrics-in-depth.md) · [Section overview](README.md) · [Home](../README.md)

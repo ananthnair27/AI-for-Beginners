@@ -67,7 +67,7 @@ More autonomy brings more flexibility, along with more cost, delay, and ways to 
 - It works by repeating *think, act, observe*.
 - The power to act is also what makes it risky.
 
-[Section 6](../06-agentic-ai/README.md) builds one from scratch.
+[Section 8](../08-agentic-ai/README.md) builds one from scratch.
 
 ---
 

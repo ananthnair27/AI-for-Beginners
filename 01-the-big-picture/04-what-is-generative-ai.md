@@ -37,7 +37,7 @@ Do that one piece at a time and you get a sentence, an essay, or a program.
 
 **For images,** many models start with random static, like an untuned television, and remove the noise step by step until a picture matching your description appears. This is called *diffusion*.
 
-It is not copying and pasting from a database. The model stores patterns in its parameters. It can still sometimes reproduce passages it saw often in training, which is one reason copyright and privacy questions matter. See [section 8](../08-responsible-ai/README.md).
+It is not copying and pasting from a database. The model stores patterns in its parameters. It can still sometimes reproduce passages it saw often in training, which is one reason copyright and privacy questions matter. See [section 11](../11-responsible-ai/README.md).
 
 ## Two terms you'll hear constantly
 
@@ -73,7 +73,7 @@ The filter could only sort your mail. A generative model can read a long thread,
 - Text models work by predicting the next piece, over and over.
 - Output is *plausible* first. Whether it is true needs checking.
 
-[Section 4](../04-generative-ai-and-llms/README.md) explains how LLMs work inside.
+[Section 5](../05-generative-ai-and-llms/README.md) explains how LLMs work inside.
 
 ---
 

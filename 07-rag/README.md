@@ -1,0 +1,39 @@
+# 7. RAG in depth
+
+You know [the basic idea](../06-using-llms/02-rag.md): find the right passages, then let the model answer from them. A demo takes an afternoon. This section is about the distance between that demo and something people can trust.
+
+**You need:** [the RAG introduction](../06-using-llms/02-rag.md), and [tokens and embeddings](../05-generative-ai-and-llms/01-tokens-and-embeddings.md).
+
+## Lessons
+
+1. [Preparing documents](01-preparing-documents.md): parsing, chunking, embedding, indexing
+2. [Finding the right passages](02-finding-the-right-passages.md): keyword, meaning, hybrid, reranking
+3. [Advanced patterns](03-advanced-patterns.md): agentic RAG, graphs, images, long context
+4. [RAG metrics](04-rag-metrics.md): measuring each half separately
+5. [Running and fixing RAG](05-running-and-fixing-rag.md): what goes wrong, and what to do first
+
+## Is RAG still needed, now that models read so much?
+
+Yes, though the bar has moved. Many models now accept around a million tokens, so small collections can go straight into the prompt. RAG still wins when you have more than fits, when the cost of sending everything each time adds up, when documents change often, when different users may see different things, or when you need to cite sources. See [advanced patterns](03-advanced-patterns.md).
+
+## Check yourself
+
+<details><summary>Retrieval found the right passage, and the answer is still wrong. Which metric shows that?</summary>
+
+Faithfulness, or correctness of the answer. Retrieval metrics such as recall would look fine.
+</details>
+
+<details><summary>Why combine keyword and meaning search?</summary>
+
+They fail on different questions. Keyword search finds exact codes and names. Meaning search finds the same idea in different words.
+</details>
+
+<details><summary>Can an answer be perfectly faithful and still wrong?</summary>
+
+Yes. If the retrieved document is out of date, the model can repeat it faithfully. Faithfulness checks against the source, not against the world.
+</details>
+
+<details><summary>What does a reranker do?</summary>
+
+It rereads the first results, each one together with the question, and puts the best on top. It's more accurate than the first search and too slow to run on everything.
+</details>

@@ -10,6 +10,10 @@ How a machine learns from examples, and how you tell whether it has learned the 
 2. [Types of learning](02-types-of-learning.md)
 3. [From data to a working model](03-from-data-to-model.md)
 4. [Is the model any good?](04-evaluating-models.md)
+5. [Metrics in depth](05-metrics-in-depth.md)
+6. [Comparing models fairly](06-comparing-models-fairly.md)
+
+On a first read, you can skip lessons 5 and 6 and come back when you have a model to measure.
 
 ## Check yourself
 

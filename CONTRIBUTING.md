@@ -11,6 +11,7 @@ Corrections, clearer wording and new lessons are all welcome.
 | A good link | Add it to [RESOURCES.md](RESOURCES.md) with one line on why it's worth the time |
 | A new idea that fits an existing lesson | Add a short heading there |
 | A new idea that needs its own page | Write a new lesson |
+| News, such as a model release or a merger | Update [AI-RIGHT-NOW.md](AI-RIGHT-NOW.md), and only change a lesson if the idea itself changed |
 
 Put new material in the earliest section where the reader knows enough to follow it.
 
