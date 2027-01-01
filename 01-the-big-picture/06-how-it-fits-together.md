@@ -67,8 +67,8 @@ Real systems mix these. A support assistant might use ordinary code to check who
 - Agentic AI is a way of using models, not a smaller ring.
 - Pick the simplest layer that solves your problem.
 
-You now have the map. [Section 2](../02-machine-learning/README.md) starts filling it in.
+You now have the map. The next lesson helps you decide when to use AI at all, and [section 2](../02-machine-learning/README.md) starts filling in the details.
 
 ---
 
-**Next:** [section 2. Machine learning](../02-machine-learning/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Is AI the right tool?](07-is-ai-the-right-tool.md) · [Section overview](README.md) · [Home](../README.md)

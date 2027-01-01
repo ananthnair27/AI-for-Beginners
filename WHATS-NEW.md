@@ -2,6 +2,14 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: fifth update
+
+- **Deeper lessons in the older sections:** 18 new ones in sections 1, 2, 4, 5, 6 and 9. Nothing was renumbered.
+- **[Attention Is All You Need](05-generative-ai-and-llms/06-attention-is-all-you-need.md):** the paper, concept by concept, with an analogy for each.
+- **[Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md)** with scores from a real model, including the embarrassing ones.
+- **Two full projects** from start to finish: a [prediction model](02-machine-learning/09-a-project-start-to-finish.md) and an [evaluation](09-evaluation/09-a-full-evaluation.md).
+- Five new runnable examples, and 182 interview questions in total.
+
 ## January 2027: fourth update
 
 - New section on **guardrails and security**: attack vectors, layers of guardrails, input and output checks, staying on topic, guardrails for agents, red teaming, and tools.
@@ -50,6 +58,9 @@ These move fastest, so look at them first when updating.
 | Guardrail tools | [Tools and measuring](11-guardrails-and-security/08-tools-and-measuring.md) | January 2027 |
 | Red teaming tools | [Red teaming](11-guardrails-and-security/07-red-teaming.md) | January 2027 |
 | Ragas version and how it's called | [Ragas, hands on](07-rag/05-ragas-hands-on.md) | January 2027 |
+| Attention variants in new models | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) | January 2027 |
+| What providers enforce in schemas | [Structured output](06-using-llms/09-structured-output.md) | January 2027 |
+| Models for tables | [Trees, forests and boosting](02-machine-learning/07-trees-and-boosting.md) | January 2027 |
 | The meaning of "harness" | [What people mean by "harness"](08-agentic-ai/06-the-harness.md) | January 2027 |
 | Which models to fine-tune, and which services offer it | [How to fine-tune](06-using-llms/05-how-to-fine-tune.md) | January 2027 |
 | Foundry, Bedrock and Google's platform: names and parts | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) | January 2027 |

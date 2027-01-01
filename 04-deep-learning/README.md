@@ -10,6 +10,8 @@ What is inside a neural network, how it learns, and which shape of network suits
 2. [How a network learns](02-how-networks-learn.md)
 3. [Types of network](03-types-of-network.md)
 4. [CPU, GPU and TPU: the chips behind AI](04-why-gpus.md)
+5. [Training in practice](05-training-in-practice.md): reading the curves, and which knob to turn
+6. [Training on many GPUs](06-training-on-many-gpus.md): splitting the work, and surviving failures
 
 ## Check yourself
 

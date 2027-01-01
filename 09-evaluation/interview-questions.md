@@ -71,6 +71,27 @@ Run a small set on each pull request, and the full one before release. Block on 
 *Read more:* [Two viewpoints](two-viewpoints.md)
 </details>
 
+<details><summary>Version B passes 82% and version A 75% on the same 200 cases. Is B better?</summary>
+
+Look at the pairs. If B fixed 22 and broke 8, a sign test gives about 1.6% by luck, so it's probably better. Report the gain with a range, here about 1.5 to 12.5 points. Then read the 8 broken cases.
+
+*Read more:* [Is the difference real?](07-is-the-difference-real.md)
+</details>
+
+<details><summary>Your judge agrees with people 88% of the time. Good enough?</summary>
+
+Look at the two kinds of error. If most answers are good, always saying "pass" scores well. Check how many *bad* answers it catches, and use kappa. In one example, 88% agreement hid that it found only 6 of 15 bad answers.
+
+*Read more:* [Is the difference real?](07-is-the-difference-real.md)
+</details>
+
+<details><summary>What are the limits of testing with simulated users?</summary>
+
+They tend to be more polite, patient and wordy than people, so agents look better than they are. Use them to compare versions and find crashes, compare them with real conversations, and don't report the score as real success.
+
+*Read more:* [Conversations and live traffic](08-conversations-and-live-traffic.md)
+</details>
+
 ## Scenarios
 
 <details><summary>You inherit an LLM product with no tests. What do you do in the first week?</summary>
@@ -85,6 +106,13 @@ Read 50 to 100 real conversations and note what went wrong. Group the failures a
 Trust the users first. Compare the judge with human grades on the recent complaints. Perhaps it rewards long or polite answers, the test set no longer looks like real use, or the problem is something it never measures, such as speed. Then fix the evaluation before the product.
 
 *Read more:* [LLM as a judge](03-llm-as-a-judge.md)
+</details>
+
+<details><summary>Build an evaluation for a support assistant from nothing.</summary>
+
+Read 100 conversations and count the kinds of failure. Build 100 or so tagged cases, with some locked away. Use a code check for each failure where possible, and a judge that you've tested on bad answers. Agree on the release gate beforehand. Then release in steps, and measure repeat contacts.
+
+*Read more:* [A full evaluation](09-a-full-evaluation.md)
 </details>
 
 ---

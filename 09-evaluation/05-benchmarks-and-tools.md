@@ -83,4 +83,4 @@ A spreadsheet and a short script are a fine start. When you outgrow them:
 
 ---
 
-**Next:** [section 10. Running AI for real](../10-production/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Test sets that find problems](06-test-sets-that-find-problems.md) · [Section overview](README.md) · [Home](../README.md)

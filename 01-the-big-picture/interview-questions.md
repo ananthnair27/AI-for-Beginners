@@ -57,6 +57,13 @@ They're trained to continue text in a plausible way, and plausible isn't the sam
 *Read more:* [How LLMs write answers](../05-generative-ai-and-llms/04-how-llms-write-answers.md)
 </details>
 
+<details><summary>What have the past waves of AI taught us?</summary>
+
+Progress comes when methods, data and hardware are ready together. Each wave promised too much and left something useful. And general methods with more computing power have tended to beat handmade cleverness, which Rich Sutton called the bitter lesson.
+
+*Read more:* [A short history of AI](08-a-short-history.md)
+</details>
+
 ## Scenarios
 
 <details><summary>A manager says "we need AI for this". How do you respond?</summary>
@@ -66,11 +73,18 @@ Ask what problem they want solved, how they'd measure success, and what a mistak
 *Read more:* [How it all fits together](06-how-it-fits-together.md)
 </details>
 
-<details><summary>Would you use rules, machine learning or generative AI for each: validating a postcode, predicting which customers will leave, drafting replies to complaints?</summary>
+<details><summary>Would you use rules, machine learning or generative AI for each: validating a postal code, predicting which customers will leave, drafting replies to complaints?</summary>
 
-Rules for the postcode, because the format is known. Machine learning for customers leaving, because the pattern is hidden in past data. Generative AI for the drafts, because the output is new text, with a person checking before it's sent.
+Rules for the postal code, because the format is known. Machine learning for customers leaving, because the pattern is hidden in past data. Generative AI for the drafts, because the output is new text, with a person checking before it's sent.
 
 *Read more:* [What is machine learning?](02-what-is-machine-learning.md)
+</details>
+
+<details><summary>How do you work out whether an AI feature is worth building?</summary>
+
+Estimate how often the task happens, its cost today, the share of results that are usable, the time to check them, and the running cost. Then find the number that decides it, usually the usable share, and measure that first on 20 to 50 real cases.
+
+*Read more:* [Is AI the right tool?](07-is-ai-the-right-tool.md)
 </details>
 
 ---

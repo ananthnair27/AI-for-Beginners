@@ -12,6 +12,8 @@ What the words mean, and how they fit inside each other. Start here even if you 
 4. [What is generative AI?](04-what-is-generative-ai.md)
 5. [What is agentic AI?](05-what-is-agentic-ai.md)
 6. [How it all fits together](06-how-it-fits-together.md)
+7. [Is AI the right tool?](07-is-ai-the-right-tool.md): seven questions, and a calculation
+8. [A short history of AI](08-a-short-history.md): five waves, and what each left behind
 
 ## One example, five times
 

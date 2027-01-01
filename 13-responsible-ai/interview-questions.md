@@ -15,7 +15,7 @@ From data that reflects past unfairness or leaves people out, from labels that c
 
 <details><summary>If you remove gender and ethnicity from the data, is the model fair?</summary>
 
-Not necessarily. Other features, such as a postcode or a school, can stand in for them. You need to measure results for each group, which may mean keeping that data, protected, for testing.
+Not necessarily. Other features, such as a postal code or a school, can stand in for them. You need to measure results for each group, which may mean keeping that data, protected, for testing.
 
 *Read more:* [Fairness, privacy and trust](01-fairness-privacy-and-trust.md)
 </details>

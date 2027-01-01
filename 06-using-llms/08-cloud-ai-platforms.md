@@ -104,4 +104,4 @@ Other routes: **Hugging Face** and specialist hosts for open models, **Snowflake
 
 ---
 
-**Next:** [section 7. RAG in depth](../07-rag/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Structured output: answers a program can use](09-structured-output.md) · [Section overview](README.md) · [Home](../README.md)

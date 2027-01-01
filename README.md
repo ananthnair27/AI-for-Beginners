@@ -37,6 +37,8 @@ What the words mean and how they fit together.
 - [What is generative AI?](01-the-big-picture/04-what-is-generative-ai.md)
 - [What is agentic AI?](01-the-big-picture/05-what-is-agentic-ai.md)
 - [How it all fits together](01-the-big-picture/06-how-it-fits-together.md)
+- [Is AI the right tool?](01-the-big-picture/07-is-ai-the-right-tool.md): seven questions, and a calculation
+- [A short history of AI](01-the-big-picture/08-a-short-history.md): five waves, and what each left behind
 
 ### [2. Machine learning](02-machine-learning/README.md)
 How machines learn from examples, and how to measure them.
@@ -46,6 +48,9 @@ How machines learn from examples, and how to measure them.
 - [Is the model any good?](02-machine-learning/04-evaluating-models.md): overfitting, precision, recall
 - [Metrics in depth](02-machine-learning/05-metrics-in-depth.md): AUC, calibration, regression, forecasting, ranking
 - [Comparing models fairly](02-machine-learning/06-comparing-models-fairly.md): fair tests, slicing, releasing in steps
+- [Trees, forests and boosting](02-machine-learning/07-trees-and-boosting.md): the workhorses for data in tables
+- [Preparing the columns](02-machine-learning/08-preparing-the-columns.md): feature engineering, rare events, and the peeking trap
+- [A project, start to finish](02-machine-learning/09-a-project-start-to-finish.md): from a wish to the third month
 
 ### [3. Data engineering](03-data-engineering/README.md)
 Where good data comes from, and why AI depends on it.
@@ -69,6 +74,8 @@ What is inside a neural network.
 - [How a network learns](04-deep-learning/02-how-networks-learn.md): backpropagation, vanishing gradients
 - [Types of network](04-deep-learning/03-types-of-network.md): CNNs, RNNs, transformers
 - [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md): which does what, and memory
+- [Training in practice](04-deep-learning/05-training-in-practice.md): reading the curves, and which knob to turn
+- [Training on many GPUs](04-deep-learning/06-training-on-many-gpus.md): splitting the work, and surviving failures
 
 ### [5. Generative AI and LLMs](05-generative-ai-and-llms/README.md)
 How a language model works, step by step.
@@ -77,6 +84,10 @@ How a language model works, step by step.
 - [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md): pre-training, RLHF, reasoning models
 - [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md): temperature, context, hallucination
 - [Images and multimodal models](05-generative-ai-and-llms/05-images-and-multimodal.md): diffusion and beyond
+- [The paper: "Attention Is All You Need"](05-generative-ai-and-llms/06-attention-is-all-you-need.md): each concept, with an analogy
+- [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md): real examples, and where it goes wrong
+- [The numbers behind an LLM](05-generative-ai-and-llms/08-the-numbers-behind-an-llm.md): size, memory and speed by multiplication
+- [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md): what has changed since 2017
 
 ### [6. Using LLMs](06-using-llms/README.md)
 Getting reliable work out of a model.
@@ -88,6 +99,9 @@ Getting reliable work out of a model.
 - [Hugging Face](06-using-llms/06-hugging-face.md): where it fits in
 - [Choosing and testing a model](06-using-llms/07-choosing-a-model.md)
 - [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md): Microsoft Foundry, Amazon Bedrock and Google's equivalent
+- [Structured output: answers a program can use](06-using-llms/09-structured-output.md): shape and truth
+- [Building an LLM application](06-using-llms/10-building-an-llm-application.md): everything around the call
+- [A prompt, improved step by step](06-using-llms/11-a-prompt-step-by-step.md): six versions, one repair at a time
 
 ### [7. RAG in depth](07-rag/README.md)
 Answering from your own documents, and measuring how well.
@@ -120,6 +134,10 @@ Knowing whether it works, instead of hoping.
 - [LLM as a judge](09-evaluation/03-llm-as-a-judge.md): clear questions, known biases
 - [Testing agents](09-evaluation/04-testing-agents.md): results, paths, reliability, a scorecard
 - [Benchmarks and tools](09-evaluation/05-benchmarks-and-tools.md): reading leaderboards, choosing software
+- [Test sets that find problems](09-evaluation/06-test-sets-that-find-problems.md): the grid, tags, and made-up cases
+- [Is the difference real?](09-evaluation/07-is-the-difference-real.md): comparing in pairs, and checking the judge
+- [Conversations and live traffic](09-evaluation/08-conversations-and-live-traffic.md): simulated users, sampling, A/B tests
+- [A full evaluation, start to finish](09-evaluation/09-a-full-evaluation.md): one example through every step
 
 ### [10. Running AI for real](10-production/README.md)
 From demo to something people can depend on.
@@ -203,6 +221,11 @@ python examples/01_rules_vs_learning.py
 | [15_red_team.py](examples/15_red_team.py) | Attacks scored against a weak and a stronger defense | [Red teaming](11-guardrails-and-security/07-red-teaming.md) |
 | [16_error_budget.py](examples/16_error_budget.py) | How fast a service uses up its error budget | [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md) |
 | [17_index_sync.py](examples/17_index_sync.py) | Keeping a search index in step with changing documents | [Pipelines for RAG and agents](03-data-engineering/10-pipelines-for-rag-and-agents.md) |
+| [18_bpe_tokenizer.py](examples/18_bpe_tokenizer.py) | Building a tokenizer by merging common neighbors | [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md) |
+| [19_llm_numbers.py](examples/19_llm_numbers.py) | Where an LLM's parameters and memory go | [The numbers behind an LLM](05-generative-ai-and-llms/08-the-numbers-behind-an-llm.md) |
+| [20_compare_two_versions.py](examples/20_compare_two_versions.py) | Whether a better score is luck, and whether a judge can be trusted | [Is the difference real?](09-evaluation/07-is-the-difference-real.md) |
+| [21_boosted_trees.py](examples/21_boosted_trees.py) | Small trees repairing each other's errors | [Trees, forests and boosting](02-machine-learning/07-trees-and-boosting.md) |
+| [22_structured_output.py](examples/22_structured_output.py) | Checking a model's reply, and explaining what was wrong | [Structured output](06-using-llms/09-structured-output.md) |
 
 ## Reference
 
