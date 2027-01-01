@@ -1,0 +1,27 @@
+# 8. Responsible AI
+
+Whether you *should*, as well as whether you can. These questions apply to everything in the earlier sections, from a simple classifier to a team of agents.
+
+**You need:** [section 1](../01-the-big-picture/README.md). The rest helps, but you can read this at any time.
+
+## Lessons
+
+1. [Fairness, privacy and trust](01-fairness-privacy-and-trust.md)
+2. [Rules and oversight](02-rules-and-oversight.md)
+
+## Check yourself
+
+<details><summary>If you remove gender from the data, is the model fair to all genders?</summary>
+
+Not necessarily. Other details, such as a job title, a school or a hobby, can stand in for gender. These are called proxies. You need to test the results for each group.
+</details>
+
+<details><summary>What is automation bias?</summary>
+
+The habit of trusting a computer's suggestion too easily, even when there are signs that it's wrong.
+</details>
+
+<details><summary>Does having a person approve each decision make a system safe?</summary>
+
+Only if that person has the time, information and authority to say no. Otherwise it's a rubber stamp.
+</details>
