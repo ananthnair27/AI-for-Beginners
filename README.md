@@ -41,6 +41,7 @@ What the words mean and how they fit together.
 - [How it all fits together](01-the-big-picture/06-how-it-fits-together.md)
 - [Is AI the right tool?](01-the-big-picture/07-is-ai-the-right-tool.md): seven questions, and a calculation
 - [A short history of AI](01-the-big-picture/08-a-short-history.md): five waves, and what each left behind
+- [From software to a team of agents](01-the-big-picture/09-from-software-to-agent-teams.md): one picture, and AI agents against agentic AI
 
 ### [2. Machine learning](02-machine-learning/README.md)
 How machines learn from examples, and how to measure them.

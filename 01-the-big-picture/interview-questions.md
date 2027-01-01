@@ -27,6 +27,13 @@ Narrow AI does one job or a limited range of jobs. AGI would handle most intelle
 *Read more:* [What is AI?](01-what-is-ai.md)
 </details>
 
+<details><summary>What is the difference between an AI agent and agentic AI?</summary>
+
+An AI agent is a thing: a model with tools, memory and a loop that does a job. Agentic AI is the way of working around it: goals, one or more agents, shared memory, rules, checks and people. A cook and a restaurant. It isn't the same as multi-agent, which only says how many agents there are. The terms are used loosely, so say what you mean.
+
+*Read more:* [From software to a team of agents](09-from-software-to-agent-teams.md)
+</details>
+
 <details><summary>What makes a system "agentic"?</summary>
 
 It pursues a goal by choosing actions, using tools, looking at the results, and deciding what to do next. It's a scale, and not a yes or no. The ability to act is also what makes it riskier than a chatbot.

@@ -102,4 +102,4 @@ Whatever happens to the prices of shares, the useful parts will stay, as they di
 
 ---
 
-**Next:** [section 2. Machine learning](../02-machine-learning/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [From software to a team of agents](09-from-software-to-agent-teams.md) · [Section overview](README.md) · [Home](../README.md)
