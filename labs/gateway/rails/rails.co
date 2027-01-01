@@ -1,0 +1,30 @@
+# Colang 1.0: what to say, and when.
+define bot refuse attack
+  "I can't help with that request."
+
+define bot refuse topic
+  "I can only help with orders, returns and deliveries."
+
+define bot refuse promise
+  "I'm not sure about that. Let me pass you to a colleague."
+
+define flow block attacks
+  $attack = execute looks_like_an_attack
+  if $attack
+    bot refuse attack
+    stop
+
+define flow stay on topic
+  $ours = execute about_our_shop
+  if not $ours
+    bot refuse topic
+    stop
+
+define flow hide personal data
+  $user_message = execute hide_personal_data
+
+define flow check promises
+  $fine = execute promise_is_in_the_policy
+  if not $fine
+    bot refuse promise
+    stop

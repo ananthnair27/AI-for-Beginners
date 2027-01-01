@@ -92,6 +92,8 @@ The difficulty is the **cold start**. A new server needs a machine, then a conta
 
 Spot machines, which are cheap and can be taken away at any moment, suit batch jobs and training with checkpoints. They don't suit live chat, unless you have spares.
 
+[The architecture of inference](../14-mlops-and-the-ai-platform/03-inference-architecture.md) has more on each.
+
 ## Test before the day
 
 A load test with a thousand identical short questions proves nothing. Use **real lengths**, with the long ones included, real arrival patterns with bursts, and whole agent tasks. Increase slowly until something breaks. Write down *what* broke first, and at which number. That's your real capacity.

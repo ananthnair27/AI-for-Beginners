@@ -1,0 +1,32 @@
+# A gateway with pretend models, so you can try it without any API key.
+# For real use, delete mock_response and set model and api_key as in the lesson.
+model_list:
+  - model_name: assistant                 # the name that applications use
+    litellm_params:
+      model: openai/main-model
+      api_key: os.environ/MAIN_PROVIDER_KEY
+      mock_response: "You can return a laptop within 14 days."
+  - model_name: assistant-backup          # another provider, for bad days
+    litellm_params:
+      model: openai/backup-model
+      api_key: os.environ/BACKUP_PROVIDER_KEY
+      mock_response: "(backup) You can return a laptop within 14 days."
+
+router_settings:
+  num_retries: 1
+  timeout: 30
+  fallbacks:
+    - assistant: [assistant-backup]
+
+litellm_settings:
+  callbacks: ["prometheus"]               # numbers at /metrics
+
+guardrails:
+  - guardrail_name: company-rules
+    litellm_params:
+      guardrail: company_rules.CompanyRules
+      mode: [pre_call, post_call]         # check the question, then the answer
+      default_on: true                    # no application can forget it
+
+general_settings:
+  master_key: os.environ/LITELLM_MASTER_KEY

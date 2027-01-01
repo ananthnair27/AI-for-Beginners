@@ -83,4 +83,4 @@ A light record is enough for most projects:
 
 ---
 
-**That's the whole path.** Try the [first project](../08-agentic-ai/11-building-your-first-agent.md), or see [AI right now](../AI-RIGHT-NOW.md). · [Section overview](README.md) · [Home](../README.md)
+**Next:** [section 14. MLOps and the AI platform](../14-mlops-and-the-ai-platform/README.md) · [Section overview](README.md) · [Home](../README.md)

@@ -1,6 +1,6 @@
 # AI for Beginners
 
-Learn AI from the ground up, in plain words. Start with "what is AI?" and finish by understanding how AI agents are built, tested, defended and kept running. Each section builds on the one before it.
+Learn AI from the ground up, in plain words. Start with "what is AI?" and finish by understanding how AI agents are built, tested, defended and kept running, and how to explain all of it in an interview. Each section builds on the one before it.
 
 **For anyone who is curious.** You don't need math, code or any background to begin. There are small Python examples along the way, and you can skip them without losing the thread.
 
@@ -19,10 +19,12 @@ graph TD
     I --> J["10. Running AI for real"]
     J --> K["11. Guardrails and security"]
     K --> L["12. SRE for AI"]
+    L --> N["14. MLOps and the AI platform"]
+    N --> O["15. Interviews at big tech level"]
     A --> M["13. Responsible AI: read any time"]
 ```
 
-Every section also has:
+Sections 1 to 14 also have:
 
 - **[Two viewpoints](TWO-VIEWPOINTS.md):** how a software developer builds these ideas, and how a platform engineer runs them
 - **[Interview questions](INTERVIEW-PREP.md)** with model answers
@@ -172,6 +174,34 @@ Fairness, privacy, rules and human control.
 - [Fairness, privacy and trust](13-responsible-ai/01-fairness-privacy-and-trust.md)
 - [Rules and oversight](13-responsible-ai/02-rules-and-oversight.md)
 
+### [14. MLOps and the AI platform](14-mlops-and-the-ai-platform/README.md)
+The machinery behind AI: training, serving, gateways and observability.
+- [What is MLOps?](14-mlops-and-the-ai-platform/01-what-is-mlops.md): the loop, three levels, LLMOps
+- [The architecture of training](14-mlops-and-the-ai-platform/02-training-architecture.md): data, GPUs, schedulers, checkpoints
+- [The architecture of inference](14-mlops-and-the-ai-platform/03-inference-architecture.md): batch and online, ranking in stages, LLM serving
+- [MLflow: the lab notebook](14-mlops-and-the-ai-platform/04-mlflow.md): experiments, registry, aliases
+- [Kubeflow: the workshop](14-mlops-and-the-ai-platform/05-kubeflow.md): its tools, pipelines, and when not to use it
+- [One model through everything](14-mlops-and-the-ai-platform/06-one-model-through-everything.md): MLflow, Kubeflow, KServe and monitoring in one story
+- [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md): signals, OpenTelemetry, the collector
+- [Prometheus and Grafana](14-mlops-and-the-ai-platform/08-prometheus-and-grafana.md): PromQL, dashboards, alerts
+- [Jaeger and Langfuse: two ways to see a request](14-mlops-and-the-ai-platform/09-jaeger-and-langfuse.md): with a real trace
+- [The LLM gateway](14-mlops-and-the-ai-platform/10-llm-gateway.md): with a small one to run, and LiteLLM
+- [Responsible AI in the gateway, and NVIDIA NeMo](14-mlops-and-the-ai-platform/11-responsible-ai-and-nemo.md): promises turned into checks
+- [Observability best practices](14-mlops-and-the-ai-platform/12-observability-best-practices.md): twenty rules, and a stack to run
+
+### [15. Interviews at big tech level](15-big-tech-interviews/README.md)
+Preparing for companies such as Meta and Google.
+- [How these interviews work](15-big-tech-interviews/01-how-these-interviews-work.md): rounds, levels, and why good people fail
+- [A method for ML system design](15-big-tech-interviews/02-a-method-for-ml-system-design.md): step by step, with a clock
+- [Estimating out loud](15-big-tech-interviews/03-estimating-out-loud.md): seven exercises
+- [Design: a ranked feed](15-big-tech-interviews/04-design-a-ranked-feed.md): the best-known question, in full
+- [Design: a chat assistant for millions](15-big-tech-interviews/05-design-a-chat-assistant.md): like ChatGPT, with the numbers
+- [Design: an assistant for company documents](15-big-tech-interviews/06-design-a-company-assistant.md): RAG, rights and actions
+- [Six more designs, in brief](15-big-tech-interviews/07-six-more-designs.md): harm, fraud, ads, gateway, training platform, coding agent
+- [ML coding](15-big-tech-interviews/08-ml-coding.md): ten algorithms from memory, and find the bug
+- [Depth: when they keep asking why](15-big-tech-interviews/09-depth-when-they-keep-asking.md): five ladders of questions
+- [Your stories, and a plan for eight weeks](15-big-tech-interviews/10-your-stories-and-a-plan.md): behavior, a project, and eight weeks
+
 ## Where to start
 
 | You are... | Start with |
@@ -179,11 +209,12 @@ Fairness, privacy, rules and human control.
 | New to all of this | Section 1, then go in order |
 | A regular user of AI tools who wants better results | Section 1, then section 6 |
 | A developer who wants to build agents | Section 1 quickly, then sections 5 to 11 |
-| A platform engineer or SRE | Section 1, [the two viewpoints](TWO-VIEWPOINTS.md), [the harness](08-agentic-ai/06-the-harness.md), then sections 10 to 12 |
+| A platform engineer or SRE | Section 1, [the two viewpoints](TWO-VIEWPOINTS.md), [the harness](08-agentic-ai/06-the-harness.md), then sections 10 to 12 and 14 |
 | Responsible for security | Section 8, then section 11 |
 | Working with data, or wanting to | Sections 1, 2 and 3, then [data for AI](03-data-engineering/09-data-for-ai.md) |
 | Building search or a document assistant | Sections 5, 6 and 7 |
-| Preparing for an interview | [Interview prep](INTERVIEW-PREP.md) |
+| An MLOps or ML infrastructure engineer, or becoming one | Sections 2 and 4, then 10, 12 and 14 |
+| Preparing for an interview | [Interview prep](INTERVIEW-PREP.md), then [section 15](15-big-tech-interviews/README.md) |
 | Deciding whether your organization should use AI | Sections 1 and 13, plus [choosing a model](06-using-llms/07-choosing-a-model.md) |
 
 ## How each lesson works
@@ -226,6 +257,11 @@ python examples/01_rules_vs_learning.py
 | [20_compare_two_versions.py](examples/20_compare_two_versions.py) | Whether a better score is luck, and whether a judge can be trusted | [Is the difference real?](09-evaluation/07-is-the-difference-real.md) |
 | [21_boosted_trees.py](examples/21_boosted_trees.py) | Small trees repairing each other's errors | [Trees, forests and boosting](02-machine-learning/07-trees-and-boosting.md) |
 | [22_structured_output.py](examples/22_structured_output.py) | Checking a model's reply, and explaining what was wrong | [Structured output](06-using-llms/09-structured-output.md) |
+| [23_llm_gateway.py](examples/23_llm_gateway.py) | Keys, budgets, cache and fallback in one place | [The LLM gateway](14-mlops-and-the-ai-platform/10-llm-gateway.md) |
+| [24_batching.py](examples/24_batching.py) | Why LLM servers let new requests in at any moment | [Inference](14-mlops-and-the-ai-platform/03-inference-architecture.md) |
+| [25_ml_coding.py](examples/25_ml_coding.py) | Ten classic interview algorithms, tested | [ML coding](15-big-tech-interviews/08-ml-coding.md) |
+
+The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, and an LLM gateway with guardrails. They don't need an API key either.
 
 ## Reference
 

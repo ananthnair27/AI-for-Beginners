@@ -1,6 +1,6 @@
 # Interview prep
 
-182 questions with short model answers, grouped by section. Each set goes from basics, to deeper questions, to scenarios. The questions were written for this repository. They cover common topics and aren't taken from any company's interviews.
+201 questions with short model answers, grouped by section. Each set goes from basics, to deeper questions, to scenarios. The questions were written for this repository. They cover common topics and aren't taken from any company's interviews.
 
 ## The questions
 
@@ -19,15 +19,18 @@
 | 11. Guardrails and security | [15 questions](11-guardrails-and-security/interview-questions.md) |
 | 12. SRE for AI | [13 questions](12-sre-for-ai/interview-questions.md) |
 | 13. Responsible AI | [10 questions](13-responsible-ai/interview-questions.md) |
+| 14. MLOps and the AI platform | [19 questions](14-mlops-and-the-ai-platform/interview-questions.md) |
+
+**Aiming at a company like Meta or Google?** [Section 15](15-big-tech-interviews/README.md) goes further: how the interviews work, a method for system design, nine worked designs, ML coding, depth questions, and a plan for eight weeks.
 
 ## Where to focus
 
 | Role | Start with sections |
 | --- | --- |
-| AI or GenAI engineer | 5 to 11 |
-| ML engineer or data scientist | 2, 4, 5 and 9 |
+| AI or GenAI engineer | 5 to 11, then 14 |
+| ML engineer or data scientist | 2, 4, 5, 9 and 14 |
 | Data engineer | 3, then 7 and 12 |
-| Platform, MLOps or SRE engineer | 4, 8, 10, 11 and 12 |
+| Platform, MLOps or SRE engineer | 4, 8, 10, 11, 12 and 14 |
 | AI security engineer | 8 and 11 |
 | Product manager or analyst | 1, 6, 9 and 13 |
 
@@ -54,7 +57,7 @@ Work through these in order, out loud:
 
 Interviewers may ask the same question from two sides: how you'd *build* it, and how you'd *run* it. [The two viewpoints](TWO-VIEWPOINTS.md) helps you to answer both.
 
-**Practice on these:** a support assistant that answers from company documents, an agent that books travel, a system that sorts insurance claims, and a tool that reviews code.
+**Practice on these:** a support assistant that answers from company documents, an agent that books travel, a system that sorts insurance claims, and a tool that reviews code. Section 15 has [worked answers to others](15-big-tech-interviews/07-six-more-designs.md).
 
 ## How to practice
 
