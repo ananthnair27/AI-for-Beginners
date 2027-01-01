@@ -27,6 +27,8 @@ Start with the decision you want to improve. "Use AI on our customer data" isn't
 
 Ask where it came from, whether you're allowed to use it, and who is missing from it.
 
+[Section 3](../03-data-engineering/README.md) explains how data gets collected, moved and looked after.
+
 ### 3. Explore and clean
 
 Look at the data before you model it. This is called **exploratory data analysis (EDA)**. Typical findings:

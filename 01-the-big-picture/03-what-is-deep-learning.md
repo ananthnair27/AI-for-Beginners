@@ -72,7 +72,7 @@ The ML filter counted words. A deep model reads the message in order, so it can 
 - Its main advantage is learning features from raw data.
 - It wins on images, sound and language, and often doesn't on tables.
 
-Want the mechanics? [Section 3](../03-deep-learning/README.md) opens up the network.
+Want the mechanics? [Section 4](../04-deep-learning/README.md) opens up the network.
 
 ---
 

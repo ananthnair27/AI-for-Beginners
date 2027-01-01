@@ -34,6 +34,17 @@ A short list on purpose. Each one is worth the time.
 - [Model Context Protocol](https://modelcontextprotocol.io/): official documentation.
 - [OWASP GenAI Security Project](https://genai.owasp.org/): security risks and what to do about them.
 
+## Data engineering
+
+- [Fundamentals of Data Engineering](https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/), by Joe Reis and Matt Housley: a book that teaches the ideas and not one tool.
+- [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp): a free, hands-on course.
+
+## Evaluation and RAG
+
+- [Contextual retrieval](https://www.anthropic.com/engineering/contextual-retrieval): a clear write-up with measured results.
+- [Ragas metrics](https://docs.ragas.io/en/stable/concepts/metrics/available_metrics/): definitions for RAG and agent metrics.
+- [Interpretable Machine Learning](https://christophm.github.io/interpretable-ml-book/), by Christoph Molnar: a free book on explaining models.
+
 ## More notes like these
 
-- [NCP-AAI study notes, by Paulina Grunwald](https://github.com/paulina-grunwald/nvidia-agentic-ai-NCP-AAI): goes much deeper into agents and NVIDIA's platform. A good next step after section 7.
+- [NCP-AAI study notes, by Paulina Grunwald](https://github.com/paulina-grunwald/nvidia-agentic-ai-NCP-AAI): goes much deeper into agents and NVIDIA's platform. A good next step after section 10.

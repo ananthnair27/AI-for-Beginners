@@ -52,9 +52,9 @@ Two ideas to remember:
 - **Explore or exploit.** Go to your favorite restaurant again, or try a new one? Always repeating what works means never finding something better. Always experimenting means never benefiting.
 - **Reward hacking.** The learner optimizes what you *measured*, not what you *meant*. Reward a cleaning robot for "no visible mess" and it may learn to cover its camera.
 
-Reinforcement learning produced AlphaGo. It is also a key step in making LLMs helpful, as you'll see in [section 4](../04-generative-ai-and-llms/03-how-llms-are-trained.md).
+Reinforcement learning produced AlphaGo. It is also a key step in making LLMs helpful, as you'll see in [section 5](../05-generative-ai-and-llms/03-how-llms-are-trained.md).
 
-> The word "agent" here comes from reinforcement learning. The LLM agents in section 6 borrow the idea of acting and observing, but they don't usually learn from rewards while they run.
+> The word "agent" here comes from reinforcement learning. The LLM agents in section 8 borrow the idea of acting and observing, but they don't usually learn from rewards while they run.
 
 ## Self-supervised learning
 
