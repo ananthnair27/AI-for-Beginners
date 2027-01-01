@@ -38,7 +38,7 @@ One number hides the interesting part. **Slice** the results:
 - by new and old customers
 - by time of year
 
-A model at 92% overall might be at 60% for new customers, the ones you most want to keep. Slicing is also how you find [unfair treatment](../11-responsible-ai/01-fairness-privacy-and-trust.md).
+A model at 92% overall might be at 60% for new customers, the ones you most want to keep. Slicing is also how you find [unfair treatment](../13-responsible-ai/01-fairness-privacy-and-trust.md).
 
 Then read 50 mistakes yourself. You'll often find that some of the *labels* are wrong.
 

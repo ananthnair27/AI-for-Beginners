@@ -1,6 +1,6 @@
 # AI for Beginners
 
-Learn AI from the ground up, in plain words. Start with "what is AI?" and finish by understanding how AI agents are built, tested and kept safe. Each section builds on the one before it.
+Learn AI from the ground up, in plain words. Start with "what is AI?" and finish by understanding how AI agents are built, tested, defended and kept running. Each section builds on the one before it.
 
 **For anyone who is curious.** You don't need math, code or any background to begin. There are small Python examples along the way, and you can skip them without losing the thread.
 
@@ -17,8 +17,15 @@ graph TD
     G --> H["8. Agentic AI"]
     H --> I["9. Evaluating AI systems"]
     I --> J["10. Running AI for real"]
-    A --> K["11. Responsible AI: read any time"]
+    J --> K["11. Guardrails and security"]
+    K --> L["12. SRE for AI"]
+    A --> M["13. Responsible AI: read any time"]
 ```
+
+Every section also has:
+
+- **[Two viewpoints](TWO-VIEWPOINTS.md):** how a software developer builds these ideas, and how a platform engineer runs them
+- **[Interview questions](INTERVIEW-PREP.md)** with model answers
 
 Want to know what's happening this month? See [AI right now](AI-RIGHT-NOW.md).
 
@@ -51,7 +58,10 @@ Where good data comes from, and why AI depends on it.
 - [The tools](03-data-engineering/07-the-data-toolbox.md): what each one is for
 - [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md): why they matter more now
 - [Data for AI](03-data-engineering/09-data-for-ai.md): features, labels, documents
-- [Data terms in one place](03-data-engineering/10-data-terms.md): a reference
+- [Pipelines for RAG and agents](03-data-engineering/10-pipelines-for-rag-and-agents.md): keeping an index correct and fresh
+- [Preparing training data](03-data-engineering/11-preparing-training-data.md): cleaning, splitting, labeling
+- [Watching data for AI](03-data-engineering/12-watching-data-for-ai.md): checks, drift and alarms
+- [Data terms in one place](03-data-engineering/13-data-terms.md): a reference
 
 ### [4. Deep learning](04-deep-learning/README.md)
 What is inside a neural network.
@@ -85,7 +95,8 @@ Answering from your own documents, and measuring how well.
 - [Finding the right passages](07-rag/02-finding-the-right-passages.md): hybrid search and reranking
 - [Advanced patterns](07-rag/03-advanced-patterns.md): agentic RAG, graphs, long context
 - [RAG metrics](07-rag/04-rag-metrics.md): recall, faithfulness and the rest, with worked examples
-- [Running and fixing RAG](07-rag/05-running-and-fixing-rag.md): what to do when answers are wrong
+- [Ragas, hands on](07-rag/05-ragas-hands-on.md): scoring a RAG system with a popular library
+- [Running and fixing RAG](07-rag/06-running-and-fixing-rag.md): what to do when answers are wrong
 
 ### [8. Agentic AI](08-agentic-ai/README.md)
 From answering to doing.
@@ -94,12 +105,13 @@ From answering to doing.
 - [Memory and context](08-agentic-ai/03-memory-and-context.md)
 - [Planning and reasoning](08-agentic-ai/04-planning-and-reasoning.md)
 - [Workflows and multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md)
-- [Agent frameworks](08-agentic-ai/06-agent-frameworks.md): the main options, and how to choose
-- [LangChain, LangGraph, LangSmith and Langfuse](08-agentic-ai/07-langchain-langgraph-langfuse.md): who does what
-- [Server-side and client-side agents](08-agentic-ai/08-server-side-and-client-side-agents.md): where things run
-- [Human in, on and out of the loop](08-agentic-ai/09-human-in-the-loop.md): how much freedom to give
-- [Build your first agent](08-agentic-ai/10-building-your-first-agent.md)
-- [Agent concepts in one place](08-agentic-ai/11-agent-concepts.md): a reference
+- [What people mean by "harness"](08-agentic-ai/06-the-harness.md): everything around the model
+- [Agent frameworks](08-agentic-ai/07-agent-frameworks.md): the main options, and how to choose
+- [LangChain, LangGraph, LangSmith and Langfuse](08-agentic-ai/08-langchain-langgraph-langfuse.md): who does what
+- [Server-side and client-side agents](08-agentic-ai/09-server-side-and-client-side-agents.md): where things run
+- [Human in, on and out of the loop](08-agentic-ai/10-human-in-the-loop.md): how much freedom to give
+- [Build your first agent](08-agentic-ai/11-building-your-first-agent.md)
+- [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md): a reference
 
 ### [9. Evaluating AI systems](09-evaluation/README.md)
 Knowing whether it works, instead of hoping.
@@ -114,13 +126,33 @@ From demo to something people can depend on.
 - [Speed and cost](10-production/01-speed-and-cost.md)
 - [Cost control and budgets](10-production/02-cost-control-and-budgets.md): limits that really stop an agent
 - [Monitoring and tracing](10-production/03-monitoring-and-tracing.md)
-- [Security and guardrails](10-production/04-security-and-guardrails.md)
-- [Containers and Kubernetes](10-production/05-containers-and-kubernetes.md): what they are, and whether you need them
+- [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md): what they are, and whether you need them
 
-### [11. Responsible AI](11-responsible-ai/README.md)
+### [11. Guardrails and security](11-guardrails-and-security/README.md)
+How AI systems are attacked, and how to keep them safe and on task.
+- [Why AI needs guardrails](11-guardrails-and-security/01-why-ai-needs-guardrails.md): prompt injection and the root problem
+- [Attack vectors](11-guardrails-and-security/02-attack-vectors.md): every way in, with real cases
+- [Layers of guardrails](11-guardrails-and-security/03-layers-of-guardrails.md): what goes where
+- [Input and output checks](11-guardrails-and-security/04-input-and-output-checks.md)
+- [Staying on topic](11-guardrails-and-security/05-staying-on-topic.md): refusing unrelated questions, answering from the sources
+- [Guardrails for agents](11-guardrails-and-security/06-guardrails-for-agents.md): tools, permissions, memory and MCP
+- [Red teaming](11-guardrails-and-security/07-red-teaming.md): attacking your own system
+- [Tools and measuring](11-guardrails-and-security/08-tools-and-measuring.md)
+
+### [12. SRE for AI](12-sre-for-ai/README.md)
+Keeping AI dependable, when "up" doesn't mean "right".
+- [What SRE means for AI](12-sre-for-ai/01-what-sre-means-for-ai.md)
+- [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md): including quality
+- [Surviving failures](12-sre-for-ai/03-surviving-failures.md): timeouts, fallbacks, losing a provider
+- [Changing things safely](12-sre-for-ai/04-changing-things-safely.md): prompts, models and indexes
+- [Capacity and GPUs](12-sre-for-ai/05-capacity-and-gpus.md)
+- [Incidents](12-sre-for-ai/06-incidents.md): including a runbook
+- [Production readiness checklist](12-sre-for-ai/07-production-readiness.md)
+
+### [13. Responsible AI](13-responsible-ai/README.md)
 Fairness, privacy, rules and human control.
-- [Fairness, privacy and trust](11-responsible-ai/01-fairness-privacy-and-trust.md)
-- [Rules and oversight](11-responsible-ai/02-rules-and-oversight.md)
+- [Fairness, privacy and trust](13-responsible-ai/01-fairness-privacy-and-trust.md)
+- [Rules and oversight](13-responsible-ai/02-rules-and-oversight.md)
 
 ## Where to start
 
@@ -128,16 +160,19 @@ Fairness, privacy, rules and human control.
 | --- | --- |
 | New to all of this | Section 1, then go in order |
 | A regular user of AI tools who wants better results | Section 1, then section 6 |
-| A developer who wants to build agents | Section 1 quickly, then sections 5 to 10 |
+| A developer who wants to build agents | Section 1 quickly, then sections 5 to 11 |
+| A platform engineer or SRE | Section 1, [the two viewpoints](TWO-VIEWPOINTS.md), [the harness](08-agentic-ai/06-the-harness.md), then sections 10 to 12 |
+| Responsible for security | Section 8, then section 11 |
 | Working with data, or wanting to | Sections 1, 2 and 3, then [data for AI](03-data-engineering/09-data-for-ai.md) |
 | Building search or a document assistant | Sections 5, 6 and 7 |
-| Deciding whether your organization should use AI | Sections 1 and 11, plus [choosing a model](06-using-llms/07-choosing-a-model.md) |
+| Preparing for an interview | [Interview prep](INTERVIEW-PREP.md) |
+| Deciding whether your organization should use AI | Sections 1 and 13, plus [choosing a model](06-using-llms/07-choosing-a-model.md) |
 
 ## How each lesson works
 
 Most lessons have the same parts: the idea in one line, an everyday analogy, **where that analogy breaks**, how it really works, and the key points. Analogies are good for getting started and misleading if pushed too far, so the limits are spelled out.
 
-Each section's own page has questions to check yourself with.
+Each section's own page has questions to check yourself with, and a longer set of interview questions.
 
 ## Run the examples
 
@@ -164,10 +199,16 @@ python examples/01_rules_vs_learning.py
 | [11_rag_metrics.py](examples/11_rag_metrics.py) | Scoring keyword, meaning and hybrid search | [RAG metrics](07-rag/04-rag-metrics.md) |
 | [12_agent_budget.py](examples/12_agent_budget.py) | A budget that stops a runaway agent | [Cost control and budgets](10-production/02-cost-control-and-budgets.md) |
 | [13_lora_by_hand.py](examples/13_lora_by_hand.py) | Teaching a frozen layer with a small add-on | [Fine-tuning](06-using-llms/04-fine-tuning.md) |
+| [14_layered_guardrails.py](examples/14_layered_guardrails.py) | One request passing through each layer of checks | [Layers of guardrails](11-guardrails-and-security/03-layers-of-guardrails.md) |
+| [15_red_team.py](examples/15_red_team.py) | Attacks scored against a weak and a stronger defense | [Red teaming](11-guardrails-and-security/07-red-teaming.md) |
+| [16_error_budget.py](examples/16_error_budget.py) | How fast a service uses up its error budget | [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md) |
+| [17_index_sync.py](examples/17_index_sync.py) | Keeping a search index in step with changing documents | [Pipelines for RAG and agents](03-data-engineering/10-pipelines-for-rag-and-agents.md) |
 
 ## Reference
 
 - [AI right now](AI-RIGHT-NOW.md): a dated snapshot of the field
+- [The two viewpoints](TWO-VIEWPOINTS.md): software developer and platform engineer
+- [Interview prep](INTERVIEW-PREP.md): questions and model answers for every section
 - [Glossary](GLOSSARY.md): every term in one place
 - [Resources](RESOURCES.md): papers, courses and tools worth your time
 - [What's new](WHATS-NEW.md): what has been added, and when

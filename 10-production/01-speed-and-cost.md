@@ -34,6 +34,16 @@ Agents surprise people here. Every step usually sends the *whole history again*.
 
 That isn't 10 times the first call. It's more than 30 times.
 
+Each step carries all the earlier ones:
+
+```mermaid
+graph LR
+    A["Step 1<br/>2,000 tokens"] --> B["Step 2<br/>3,000 tokens"]
+    B --> C["Step 3<br/>4,000 tokens"]
+    C --> D["..."]
+    D --> E["Step 10<br/>11,000 tokens"]
+```
+
 ## Ways to save
 
 Roughly in the order to try them:

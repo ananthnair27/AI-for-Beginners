@@ -73,6 +73,16 @@ Prefer **cost per successful task** to cost per call. A cheap model that needs f
 
 That third question is **Goodhart's law**: when a measure becomes a target, it stops being a good measure. Reward short answers, and you'll get useless ones.
 
+```mermaid
+graph TD
+    A{"Is there one right answer?"} -->|Yes| B["Exact match, or code checks"]
+    A -->|No| C{"Do you have a reference text?"}
+    C -->|Yes| D["Compare the facts in it, not just the words"]
+    C -->|No| E{"Are there sources?"}
+    E -->|Yes| F["Faithfulness"]
+    E -->|No| G["Yes or no checks, with a judge or people"]
+```
+
 ## Key points
 
 - Match the metric to the task.

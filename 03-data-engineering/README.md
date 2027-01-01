@@ -15,7 +15,10 @@ Every model in this repository is built on data that somebody had to collect, cl
 7. [The tools](07-the-data-toolbox.md): what each one is for
 8. [Snowflake and Databricks](08-snowflake-and-databricks.md): why everyone talks about them
 9. [Data for AI](09-data-for-ai.md): what changes when the reader is a model
-10. [Data terms in one place](10-data-terms.md): a reference to come back to
+10. [Pipelines for RAG and agents](10-pipelines-for-rag-and-agents.md): keeping an index correct, fresh and private
+11. [Preparing training data](11-preparing-training-data.md): cleaning, splitting, labeling
+12. [Watching data for AI](12-watching-data-for-ai.md): checks, drift and alarms
+13. [Data terms in one place](13-data-terms.md): a reference to come back to
 
 ## The whole journey in one picture
 
@@ -58,3 +61,11 @@ Where it's stored is residency. Which country's laws can reach it is sovereignty
 
 Because it will be re-run. Jobs fail halfway and get repeated, and an idempotent pipeline gives the same result however many times it runs, with no duplicates.
 </details>
+
+## How is it built?
+
+[Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.
+
+## Going to an interview?
+
+Try the [interview questions for this section](interview-questions.md). They go further than the ones above.

@@ -40,6 +40,12 @@ A short list on purpose. Each one is worth the time.
 - [Model Context Protocol](https://modelcontextprotocol.io/): official documentation.
 - [OWASP GenAI Security Project](https://genai.owasp.org/): security risks and what to do about them.
 
+## Security and reliability
+
+- [Design patterns for securing LLM agents](https://arxiv.org/abs/2506.08837): six ways to build agents that resist prompt injection.
+- [Google's SRE books](https://sre.google/books/): free online, and the source of most ideas in the SRE section.
+- [The anatomy of an agent harness, by LangChain](https://www.langchain.com/blog/the-anatomy-of-an-agent-harness): why each part of a harness exists.
+
 ## Data engineering
 
 - [Fundamentals of Data Engineering](https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/), by Joe Reis and Matt Housley: a book that teaches the ideas and not one tool.

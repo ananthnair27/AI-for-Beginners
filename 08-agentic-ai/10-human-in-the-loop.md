@@ -53,7 +53,7 @@ graph TD
 
 ### In the loop
 
-The agent must be able to **pause**, perhaps for days, and then continue. That needs saved state, which is why [LangGraph and similar tools](07-langchain-langgraph-langfuse.md) put so much effort into it.
+The agent must be able to **pause**, perhaps for days, and then continue. That needs saved state, which is why [LangGraph and similar tools](08-langchain-langgraph-langfuse.md) put so much effort into it.
 
 A person can do more than click yes or no: **approve**, **edit** the action, **reject** with a reason the agent can use, or **answer** a question the agent asked.
 
@@ -82,7 +82,7 @@ Decide what happens if nobody answers. The safe default is that the action does 
 ## Three ways it goes wrong
 
 - **Approval fatigue.** After fifty harmless requests, people click yes without reading. Ask less often, about things that matter. If 99% are approved, that action may belong on the loop.
-- **Automation bias.** People [trust a confident machine](../11-responsible-ai/01-fairness-privacy-and-trust.md). Show the evidence and the uncertainty, and now and then slip in a known mistake to see if anyone catches it.
+- **Automation bias.** People [trust a confident machine](../13-responsible-ai/01-fairness-privacy-and-trust.md). Show the evidence and the uncertainty, and now and then slip in a known mistake to see if anyone catches it.
 - **The impossible watcher.** Nobody can supervise a hundred agents acting every second. If one person can't follow it, it is out of the loop in practice, whatever the policy says.
 
 ## Earning more freedom
@@ -94,7 +94,7 @@ Decide what happens if nobody answers. The safe default is that the action does 
 
 Move one action at a time. Return to an earlier stage after any big change to the model, prompt or tools.
 
-For some uses, such as hiring or credit, [the law requires human oversight](../11-responsible-ai/02-rules-and-oversight.md).
+For some uses, such as hiring or credit, [the law requires human oversight](../13-responsible-ai/02-rules-and-oversight.md).
 
 ## Key points
 
@@ -104,4 +104,4 @@ For some uses, such as hiring or credit, [the law requires human oversight](../1
 
 ---
 
-**Next:** [Build your first agent](10-building-your-first-agent.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Build your first agent](11-building-your-first-agent.md) · [Section overview](README.md) · [Home](../README.md)

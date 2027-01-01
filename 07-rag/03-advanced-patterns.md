@@ -34,6 +34,16 @@ Set a limit on the number of searches. And fix your basic search first, because 
 
 Add a check after retrieval: *do these passages actually help?* If not, rewrite the question, try another source, or admit that you don't know. It's a small addition with a big effect on trust.
 
+```mermaid
+graph LR
+    A["Question"] --> B["Search"]
+    B --> C{"Are the results good enough?"}
+    C -->|Yes| D["Answer"]
+    C -->|"Unclear"| E["Rewrite the question"]
+    E --> B
+    C -->|"No, after a few tries"| F["Another source, or say I don't know"]
+```
+
 ## GraphRAG
 
 Search finds passages that look like the question. Some questions don't look like any passage:

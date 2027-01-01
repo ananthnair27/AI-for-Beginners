@@ -99,7 +99,7 @@ It accepts [OpenTelemetry](../10-production/03-monitoring-and-tracing.md) data, 
 | --- | --- |
 | Learning | Write [the loop](01-the-agent-loop.md) by hand first |
 | One prompt, or a short chain | The model maker's own library is enough |
-| A standard agent with tools | LangChain, or any [other framework](06-agent-frameworks.md) |
+| A standard agent with tools | LangChain, or any [other framework](07-agent-frameworks.md) |
 | Branches, approvals, work that lasts days | LangGraph |
 | Anything with real users | Tracing, with Langfuse, LangSmith or similar |
 
@@ -113,4 +113,4 @@ It accepts [OpenTelemetry](../10-production/03-monitoring-and-tracing.md) data, 
 
 ---
 
-**Next:** [Server-side and client-side agents](08-server-side-and-client-side-agents.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Server-side and client-side agents](09-server-side-and-client-side-agents.md) · [Section overview](README.md) · [Home](../README.md)

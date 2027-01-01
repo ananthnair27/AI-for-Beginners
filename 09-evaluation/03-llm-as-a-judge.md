@@ -63,6 +63,17 @@ Also check how often *people* agree with each other. If two experts agree on onl
 
 Repeat this when you change the judge's model or prompt, since that changes your ruler.
 
+```mermaid
+graph LR
+    A["50 to 100 answers"] --> B["People grade them"]
+    A --> C["The judge grades them"]
+    B --> D{"Do they agree?"}
+    C --> D
+    D -->|"Often enough"| E["Use the judge at scale"]
+    D -->|No| F["Improve the question you ask it"]
+    F --> C
+```
+
 ## When not to use one
 
 - **Code can check it.** Valid JSON, a correct sum, a date format.

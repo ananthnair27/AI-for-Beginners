@@ -6,6 +6,15 @@
 
 A public test that many models take, so that they can be compared. Like school exams, they're useful, imperfect, and open to cramming.
 
+Where a benchmark belongs in your decision:
+
+```mermaid
+graph LR
+    A["Hundreds of models"] -->|"benchmarks"| B["A shortlist of 3 or 4"]
+    B -->|"your own test set"| C["One choice"]
+    C -->|"real users"| D["Proof"]
+```
+
 ## Well-known ones
 
 | Area | Benchmark | What it tests |

@@ -1,0 +1,85 @@
+# Agentic AI: two viewpoints
+
+> **In one line:** [The harness lesson](06-the-harness.md) compares the two views part by part. This page adds the other concepts of the section.
+
+New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does what, and why.
+
+## Who builds what
+
+| Concept | Software developer | Platform engineer |
+| --- | --- | --- |
+| **Agent loop** | Decides when to stop, and what to do on errors | Runs it in workers fed by a queue, and restarts them |
+| **Tools and MCP** | Writes tools with clear names and errors | Runs an approved catalog of MCP servers, with versions and owners |
+| **Memory** | Decides what's worth remembering | Runs the store: separate for each user, encrypted, with an expiry date |
+| **Multi-agent** | Splits the work, and defines messages | Gives each agent an identity, and traces across all of them |
+| **LangGraph checkpoints** | Designs the state, and makes steps repeatable | Runs the database that holds the checkpoints |
+| **Server or client side** | Decides what runs on the device | Keeps keys on the server, and offers a safe way in |
+| **Human approval** | Writes the message the person sees | Delivers it by chat or email, records the answer, and handles timeouts |
+| **Sandbox** | Lists the packages and files needed | Starts a fresh one in seconds, closed to the network, then destroys it |
+
+## How it fits together
+
+```mermaid
+graph TD
+    U["User"] --> API["Developer: API"]
+    API --> Q["Platform: queue"]
+    Q --> W["Developer's agent, in the platform's workers"]
+    W --> GW["Platform: model gateway"]
+    W --> TG["Platform: tool gateway"]
+    W --> SB["Platform: sandbox"]
+    W --> DB[("Checkpoints")]
+    W -.-> TR["Platform: traces"]
+    TG --> X["Company systems"]
+```
+
+## The same thing, from both sides
+
+**The developer's half: a tool that is hard to misuse:**
+
+```python
+@tool
+def refund(order_id: str, reason: str) -> str:
+    """Refund one order of the current customer. Use only after look_up_order.
+    Amounts over $100 are sent to a person for approval."""
+    order = orders.get(order_id, owner=current_user())     # not any order
+    if order.amount > 100:
+        return ask_person("refund", order, reason)
+    payments.refund(order.id, key=f"refund-{order.id}")    # safe to repeat
+    return f"Refunded ${order.amount} for order {order.id}."
+```
+
+**The platform engineer's half: the agent can reach two places, and no others:**
+
+```yaml
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: refund-agent-egress
+spec:
+  podSelector:
+    matchLabels: {app: refund-agent}
+  policyTypes: [Egress]
+  egress:
+    - to:
+        - podSelector:
+            matchLabels: {app: ai-gateway}
+        - podSelector:
+            matchLabels: {app: tool-gateway}
+    - to:                                  # name lookups
+        - namespaceSelector: {}
+          podSelector:
+            matchLabels: {k8s-app: kube-dns}
+      ports:
+        - {protocol: UDP, port: 53}
+        - {protocol: TCP, port: 53}
+```
+
+*These are sketches with invented names, to show the split. They haven't been run.*
+
+## Agree on this first
+
+What happens when a worker stops in the middle. The developer saves after each step, and the platform gives it time to do so.
+
+---
+
+[Section overview](README.md) · [All viewpoints](../TWO-VIEWPOINTS.md) · [Home](../README.md)

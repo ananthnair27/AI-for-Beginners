@@ -9,7 +9,7 @@ You don't need to read this from top to bottom. Come back when a term puzzles yo
 | Concept | Plain meaning |
 | --- | --- |
 | [**Agent loop**](01-the-agent-loop.md) | Think, act, observe, repeat |
-| [**Harness**](01-the-agent-loop.md) | The code around the model: loop, tools, limits, memory |
+| [**Harness**](06-the-harness.md) | The code around the model: loop, tools, limits, memory |
 | [**Tool**](02-tools-and-mcp.md) | Something the model can ask your code to do |
 | [**MCP**](02-tools-and-mcp.md) | The common plug between agents and tools |
 | [**Skill**](02-tools-and-mcp.md) | A folder of instructions loaded when needed |
@@ -47,13 +47,13 @@ You don't need to read this from top to bottom. Come back when a term puzzles yo
 
 | Concept | Plain meaning |
 | --- | --- |
-| [**Guardrail**](../10-production/04-security-and-guardrails.md) | A check on what goes in or out |
-| [**Prompt injection**](../10-production/04-security-and-guardrails.md) | Text that tries to hijack the agent |
+| [**Guardrail**](../11-guardrails-and-security/03-layers-of-guardrails.md) | A check on what goes in or out |
+| [**Prompt injection**](../11-guardrails-and-security/01-why-ai-needs-guardrails.md) | Text that tries to hijack the agent |
 | **Least privilege** | Only the access the job needs |
 | **Sandbox** | A closed-off space where mistakes can't spread |
 | **Agent identity** | The agent has its own login, so you can limit it, see what *it* did, and switch it off |
 | **Policy** | Rules enforced in code outside the model, such as "no refunds over $100" |
-| [**Human in, on, out of the loop**](09-human-in-the-loop.md) | Who approves, watches or checks |
+| [**Human in, on, out of the loop**](10-human-in-the-loop.md) | Who approves, watches or checks |
 | **Kill switch** | Stops it at once |
 | **Gateway** | One door that all model or tool calls pass through, for limits, logs and keys |
 

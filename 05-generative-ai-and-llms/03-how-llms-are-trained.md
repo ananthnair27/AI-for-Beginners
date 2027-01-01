@@ -66,6 +66,16 @@ Some models are trained further to work through a problem before answering. A co
 
 These models use extra tokens to "think" first. That makes them better at hard, multi-step problems, and also slower and more expensive. Spending more effort at answer time is called **test-time compute**.
 
+All the stages in order:
+
+```mermaid
+graph LR
+    A["Huge amount of text"] --> B["Pre-training"] --> C["Base model: continues text"]
+    C --> D["Supervised fine-tuning"] --> E["Follows instructions"]
+    E --> F["Preference training"] --> G["Chat model"]
+    G --> H["Reinforcement learning on checkable problems"] --> I["Reasoning model"]
+```
+
 ## Open and closed
 
 | Kind | What you get | Trade-off |

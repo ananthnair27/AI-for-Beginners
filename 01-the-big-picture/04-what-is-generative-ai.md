@@ -14,6 +14,12 @@ Generative AI *makes*. It returns something complicated: a paragraph, a picture,
 | Photo of a dog | "Dog, 97% likely" | Draws a dog that never existed |
 | Email | "Spam" | Writes the reply |
 
+```mermaid
+graph LR
+    A["Photo"] --> B["Discriminative model"] --> C["Label: cat"]
+    D["The words: a cat on a sofa"] --> E["Generative model"] --> F["A new picture"]
+```
+
 ## An analogy: the critic and the musician
 
 A music critic can hear four bars and say "that's blues". A blues musician can play a new solo that nobody has heard before, yet everyone recognizes as blues.
@@ -37,7 +43,7 @@ Do that one piece at a time and you get a sentence, an essay, or a program.
 
 **For images,** many models start with random static, like an untuned television, and remove the noise step by step until a picture matching your description appears. This is called *diffusion*.
 
-It is not copying and pasting from a database. The model stores patterns in its parameters. It can still sometimes reproduce passages it saw often in training, which is one reason copyright and privacy questions matter. See [section 11](../11-responsible-ai/README.md).
+It is not copying and pasting from a database. The model stores patterns in its parameters. It can still sometimes reproduce passages it saw often in training, which is one reason copyright and privacy questions matter. See [section 11](../13-responsible-ai/README.md).
 
 ## Two terms you'll hear constantly
 

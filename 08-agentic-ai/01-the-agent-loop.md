@@ -62,7 +62,7 @@ The model in that script is a scripted stand-in, so you can run it with no API k
 
 ## The parts that keep it safe
 
-The code around the model matters as much as the model. People call it the **harness**.
+The code around the model matters as much as the model. People call it the [**harness**](06-the-harness.md).
 
 | Part | Why it's there |
 | --- | --- |

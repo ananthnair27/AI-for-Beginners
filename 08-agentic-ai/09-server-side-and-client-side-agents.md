@@ -97,7 +97,7 @@ Many products mix them. A phone app shows the chat and uses the camera (client),
 
 - **On a device:** ask before changing files or running commands, limit it to one folder, and use a **sandbox**, a closed-off space where mistakes can't spread.
 - **On a server:** keep each user's session apart, give the agent the *user's* permissions and not an administrator's, and set [budgets](../10-production/02-cost-control-and-budgets.md).
-- **Anywhere:** expect [prompt injection](../10-production/04-security-and-guardrails.md).
+- **Anywhere:** expect [prompt injection](../11-guardrails-and-security/02-attack-vectors.md).
 
 ## Key points
 
@@ -107,4 +107,4 @@ Many products mix them. A phone app shows the chat and uses the camera (client),
 
 ---
 
-**Next:** [Human in, on and out of the loop](09-human-in-the-loop.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Human in, on and out of the loop](10-human-in-the-loop.md) · [Section overview](README.md) · [Home](../README.md)

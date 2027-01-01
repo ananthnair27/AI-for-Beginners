@@ -36,3 +36,11 @@ It is overfitting. It has memorized the training examples instead of learning a 
 
 It is 99.9% accurate and useless. Its recall is zero, because it catches no fraud at all. This is why accuracy alone misleads when one class is rare.
 </details>
+
+## How is it built?
+
+[Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.
+
+## Going to an interview?
+
+Try the [interview questions for this section](interview-questions.md). They go further than the ones above.

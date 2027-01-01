@@ -18,6 +18,16 @@ Think of three students preparing for an exam:
 
 **Regularization** means discouraging the model from becoming needlessly complicated, for instance by penalizing very large weights.
 
+Compare two scores to see which problem you have:
+
+```mermaid
+graph TD
+    A{"Good on the training data?"} -->|No| B["Underfitting: a stronger model, better features"]
+    A -->|Yes| C{"Good on new data too?"}
+    C -->|No| D["Overfitting: more data, a simpler model, stop earlier"]
+    C -->|Yes| E["Good: now check the kinds of mistake"]
+```
+
 ## Why accuracy misleads
 
 Accuracy is the share of answers that are right. It sounds like all you need, until one class is rare. If 1 in 1,000 transactions is fraud, a "model" that always says "fine" is 99.9% accurate and catches nobody.

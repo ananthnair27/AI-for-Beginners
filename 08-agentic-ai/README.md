@@ -11,12 +11,13 @@ Turning a model that answers into a system that gets things done. Each lesson ad
 3. [Memory and context](03-memory-and-context.md): the notebook
 4. [Planning and reasoning](04-planning-and-reasoning.md): the strategy
 5. [Workflows and multi-agent systems](05-workflows-and-multi-agent.md): the team
-6. [Agent frameworks](06-agent-frameworks.md): what they give you, and how to choose
-7. [LangChain, LangGraph, LangSmith and Langfuse](07-langchain-langgraph-langfuse.md): who does what
-8. [Server-side and client-side agents](08-server-side-and-client-side-agents.md): where the loop and the tools run
-9. [Human in, on and out of the loop](09-human-in-the-loop.md): how much freedom to give
-10. [Build your first agent](10-building-your-first-agent.md): putting it together
-11. [Agent concepts in one place](11-agent-concepts.md): a reference
+6. [What people mean by "harness"](06-the-harness.md): everything around the model
+7. [Agent frameworks](07-agent-frameworks.md): what they give you, and how to choose
+8. [LangChain, LangGraph, LangSmith and Langfuse](08-langchain-langgraph-langfuse.md): who does what
+9. [Server-side and client-side agents](09-server-side-and-client-side-agents.md): where the loop and the tools run
+10. [Human in, on and out of the loop](10-human-in-the-loop.md): how much freedom to give
+11. [Build your first agent](11-building-your-first-agent.md): putting it together
+12. [Agent concepts in one place](12-agent-concepts.md): a reference
 
 ## Check yourself
 
@@ -54,3 +55,11 @@ It depends on the amount. Large refunds need approval first (in). Small ones can
 
 About 60% of the time, if failures are independent and nothing recovers from them (0.95 multiplied by itself ten times). This is why short loops, checks and error recovery matter so much.
 </details>
+
+## How is it built?
+
+[Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.
+
+## Going to an interview?
+
+Try the [interview questions for this section](interview-questions.md). They go further than the ones above.

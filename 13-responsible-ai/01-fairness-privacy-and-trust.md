@@ -25,6 +25,17 @@ A model is like a mirror held up to its data. If the past was unfair, the reflec
 - Include people who will be affected, early on.
 - Decide what "fair" means here. Different mathematical definitions can conflict, so it's a choice about values, not only a calculation.
 
+Bias can enter at each step, and then it feeds itself:
+
+```mermaid
+graph LR
+    A["The world, as it was"] --> B["Data: who is missing?"]
+    B --> C["Labels: whose opinion?"]
+    C --> D["Goal: what do we reward?"]
+    D --> E["Use: who decides, and who can appeal?"]
+    E -->|"its decisions become new data"| A
+```
+
 ## Privacy
 
 - **Collect less.** Data you don't have can't leak.

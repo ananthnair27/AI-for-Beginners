@@ -16,6 +16,16 @@ Nobody asks "what's the best vehicle?" It depends on whether you're moving house
 4. **Test on your own examples.**
 5. **Choose the cheapest one that passes.** Then repeat when new models appear.
 
+```mermaid
+graph LR
+    A["Write down the need"] --> B["Shortlist 3 or 4"]
+    B --> C["Read the model cards"]
+    C --> D["Test on your examples"]
+    D --> E{"Which pass?"}
+    E --> F["Take the cheapest and fastest one"]
+    F -.->|"when new models appear"| B
+```
+
 ## What to compare
 
 | Question | Why it matters |
@@ -79,4 +89,4 @@ Use code checks wherever you can, an LLM judge where you can't, and people to ch
 
 ---
 
-**Next:** [AI cloud platforms](08-cloud-ai-platforms.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [AI cloud platforms: Microsoft, Amazon and Google](08-cloud-ai-platforms.md) · [Section overview](README.md) · [Home](../README.md)

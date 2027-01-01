@@ -48,3 +48,11 @@ No. A network that labels an X-ray as healthy or not is deep learning, but it on
 
 Not if it only replies. It becomes an agent when it can choose and take actions toward a goal, such as looking up your leave balance and filing the request.
 </details>
+
+## How is it built?
+
+[Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.
+
+## Going to an interview?
+
+Try the [interview questions for this section](interview-questions.md). They go further than the ones above.

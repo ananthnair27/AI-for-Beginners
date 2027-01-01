@@ -44,6 +44,12 @@ Don't insist on one exact path, because agents often find a good route you didn'
 
 When a whole task fails, the lower levels tell you where to look.
 
+```mermaid
+graph TD
+    A["Whole task: few tests, slow, realistic"] --> B["Steps: did it choose well here?"]
+    B --> C["Parts: many tests, fast, cheap"]
+```
+
 ## Building a test set
 
 - Start with 20 to 30 tasks taken from real use.

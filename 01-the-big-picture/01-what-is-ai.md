@@ -31,6 +31,17 @@ It struggles when the rules are hard to put into words. Try writing exact rules 
 
 Show the machine many examples and let it work out the pattern. This is **machine learning**, and it is the [next lesson](02-what-is-machine-learning.md). Nearly everything people call AI today is built this way.
 
+Side by side, the two ways look like this:
+
+```mermaid
+graph LR
+    A["A person writes the rules"] --> P1["Program"]
+    X1["New email"] --> P1 --> Y1["Spam or not"]
+    B["Thousands of examples with answers"] --> T["Training"]
+    T --> P2["Model"]
+    X2["New email"] --> P2 --> Y2["Spam or not"]
+```
+
 ## Narrow and general
 
 | | Meaning | Does it exist? |

@@ -75,6 +75,8 @@ Labeling passages by hand is slow. Tools such as [Ragas](https://docs.ragas.io/e
 - **Noise sensitivity:** how often do irrelevant passages lead to wrong claims?
 - **Context entities recall:** were the important names and things retrieved?
 
+The [next lesson](05-ragas-hands-on.md) uses it on real examples.
+
 Different tools use the same name for slightly different formulas, so don't compare scores between tools. Check the [judge against people](../09-evaluation/03-llm-as-a-judge.md) before you rely on it.
 
 ## Reading the pattern
@@ -113,4 +115,4 @@ What's a good score? There's no universal number. Start with today's score, deci
 
 ---
 
-**Next:** [Running and fixing RAG](05-running-and-fixing-rag.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Ragas, hands on](05-ragas-hands-on.md) · [Section overview](README.md) · [Home](../README.md)

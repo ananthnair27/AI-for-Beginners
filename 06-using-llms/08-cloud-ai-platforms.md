@@ -56,10 +56,24 @@ Once you know one platform, you can find your way around the others:
 | **Model catalog** | One API for many models | [Choosing a model](07-choosing-a-model.md) |
 | **Fine-tuning** | Train on your examples | [How to fine-tune](05-how-to-fine-tune.md) |
 | **Knowledge** | Managed RAG | [RAG in depth](../07-rag/README.md) |
-| **Agent runtime** | Runs agents, keeps sessions apart | [Server-side agents](../08-agentic-ai/08-server-side-and-client-side-agents.md) |
-| **Guardrails** | Filters inputs and outputs | [Security](../10-production/04-security-and-guardrails.md) |
+| **Agent runtime** | Runs agents, keeps sessions apart | [Server-side agents](../08-agentic-ai/09-server-side-and-client-side-agents.md) |
+| **Guardrails** | Filters inputs and outputs | [Layers of guardrails](../11-guardrails-and-security/03-layers-of-guardrails.md) |
 | **Evaluation and tracing** | Scores and recordings | [Evaluation](../09-evaluation/README.md) |
-| **Identity and policy** | Who and what may do which thing | [Agent concepts](../08-agentic-ai/11-agent-concepts.md) |
+| **Identity and policy** | Who and what may do which thing | [Agent concepts](../08-agentic-ai/12-agent-concepts.md) |
+
+How the parts fit together, on any of the three:
+
+```mermaid
+graph TD
+    U["Your app"] --> ID["Identity and policy"]
+    ID --> AG["Agent runtime"]
+    AG --> GR["Guardrails"]
+    GR --> MC["Model catalog"]
+    AG --> KB["Knowledge: managed RAG"]
+    AG --> TG["Tools"]
+    FT["Fine-tuning"] --> MC
+    AG -.-> OB["Evaluation and tracing"]
+```
 
 ## Cloud platform, or straight to the model maker?
 
@@ -71,7 +85,7 @@ Once you know one platform, you can find your way around the others:
 | Private network, company login, choice of region | Varies | A main strength |
 | Good for | Learning, small products | Companies already on that cloud |
 
-Other routes: **Hugging Face** and specialist hosts for open models, **Snowflake and Databricks** if [your data already lives there](../03-data-engineering/08-snowflake-and-databricks.md), or your own servers with [Kubernetes](../10-production/05-containers-and-kubernetes.md).
+Other routes: **Hugging Face** and specialist hosts for open models, **Snowflake and Databricks** if [your data already lives there](../03-data-engineering/08-snowflake-and-databricks.md), or your own servers with [Kubernetes](../10-production/04-containers-and-kubernetes.md).
 
 ## How to choose
 

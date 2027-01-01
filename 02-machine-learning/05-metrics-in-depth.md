@@ -112,6 +112,20 @@ For recommendations, also check **coverage** (how much of the catalog is ever sh
 | Search, recommendations | nDCG@k, recall@k |
 | Clustering | Silhouette, and a human look |
 
+The same choice as a picture:
+
+```mermaid
+graph TD
+    A{"What does it predict?"} -->|"A category"| B{"Are the classes balanced?"}
+    B -->|Yes| B1["F1, ROC AUC"]
+    B -->|"No, one is rare"| B2["Precision, recall, PR AUC"]
+    A -->|"A number"| C{"Are big misses much worse?"}
+    C -->|Yes| C1["RMSE"]
+    C -->|No| C2["MAE"]
+    A -->|"An order"| D["nDCG, MRR"]
+    A -->|"Groups, no answers"| E["Silhouette score, and your own eyes"]
+```
+
 ## Key points
 
 - The threshold is a business decision, not a default.

@@ -36,9 +36,22 @@ Write 15 questions with the lesson each answer should come from. Score the agent
 
 ### Stage 5: rebuild it
 
-Now build the same thing with one of the [frameworks](06-agent-frameworks.md). You'll see what it does for you, and what it hides.
+Now build the same thing with one of the [frameworks](07-agent-frameworks.md). You'll see what it does for you, and what it hides.
 
 **Done when:** you can say, in one sentence, whether the framework was worth it here.
+
+The finished project:
+
+```mermaid
+graph LR
+    U["You"] --> L["Agent loop"]
+    L --> S["search_notes"]
+    L --> R["read_lesson"]
+    L --> P["save_progress"]
+    P --> F[("progress file")]
+    L --> A["Answer, with the lesson it used"]
+    T["15 test questions"] -.-> L
+```
 
 ## Beginner mistakes to skip
 
@@ -55,4 +68,4 @@ Now build the same thing with one of the [frameworks](06-agent-frameworks.md). Y
 
 ---
 
-**Next:** [Agent concepts in one place](11-agent-concepts.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Agent concepts in one place](12-agent-concepts.md) · [Section overview](README.md) · [Home](../README.md)

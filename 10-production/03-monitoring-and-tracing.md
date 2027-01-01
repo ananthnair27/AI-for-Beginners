@@ -80,4 +80,4 @@ Reading twenty real traces by hand will often teach you more than a dashboard.
 
 ---
 
-**Next:** [Security and guardrails](04-security-and-guardrails.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Containers and Kubernetes](04-containers-and-kubernetes.md) · [Section overview](README.md) · [Home](../README.md)

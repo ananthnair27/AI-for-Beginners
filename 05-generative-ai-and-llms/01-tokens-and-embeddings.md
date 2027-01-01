@@ -16,7 +16,7 @@ A **token** is a chunk of text: a whole word, part of a word, or a punctuation m
 
 ### Why not whole words, or single letters?
 
-Think of building with bricks. If every brick were a whole finished wall, you'd need an endless catalogue, and any unusual house would be impossible. If every brick were a grain of sand, you could build anything, very slowly. Subword tokens are ordinary bricks: a manageable set that can still build any word, even one nobody has written before.
+Think of building with bricks. If every brick were a whole finished wall, you'd need an endless catalog, and any unusual house would be impossible. If every brick were a grain of sand, you could build anything, very slowly. Subword tokens are ordinary bricks: a manageable set that can still build any word, even one nobody has written before.
 
 A common method is **byte-pair encoding (BPE)**. Start from single characters, find the pair that appears together most often, merge it into a new token, and repeat thousands of times.
 
@@ -59,6 +59,16 @@ The usual measure is **cosine similarity**, which compares the direction two emb
 - below **0**: pointing in opposite directions
 
 This powers **semantic search**. Search for "money back" and find a page titled "refund policy", with no words in common. You'll use it in [RAG](../06-using-llms/03-rag.md).
+
+Both steps together:
+
+```mermaid
+graph LR
+    A["The cat sat"] --> B["Tokens: The, cat, sat"]
+    B --> C["Numbers in the vocabulary"]
+    C --> D["Embeddings: one long list of numbers each"]
+    D --> E["Transformer"]
+```
 
 ## Word order
 
