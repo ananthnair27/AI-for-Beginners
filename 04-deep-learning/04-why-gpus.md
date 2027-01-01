@@ -113,4 +113,4 @@ No. Every example in this repository runs on any computer with Python. For large
 
 ---
 
-**Next:** [section 5. Generative AI and LLMs](../05-generative-ai-and-llms/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Training in practice](05-training-in-practice.md) · [Section overview](README.md) · [Home](../README.md)

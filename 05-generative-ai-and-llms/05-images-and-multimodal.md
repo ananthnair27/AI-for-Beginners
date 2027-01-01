@@ -63,4 +63,4 @@ Not every image generator uses diffusion. Some models generate images as a seque
 
 ---
 
-**Next:** [section 6. Using LLMs](../06-using-llms/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [The paper: "Attention Is All You Need"](06-attention-is-all-you-need.md) · [Section overview](README.md) · [Home](../README.md)

@@ -14,6 +14,9 @@ Getting useful, reliable work out of a model that already exists. Most people ne
 6. [Hugging Face](06-hugging-face.md): where open models live, and the tools around them
 7. [Choosing and testing a model](07-choosing-a-model.md): finding the right one
 8. [AI cloud platforms](08-cloud-ai-platforms.md): Microsoft Foundry, Amazon Bedrock and Google's equivalent
+9. [Structured output: answers a program can use](09-structured-output.md): shape and truth
+10. [Building an LLM application](10-building-an-llm-application.md): everything around the call
+11. [A prompt, improved step by step](11-a-prompt-step-by-step.md): six versions, one repair at a time
 
 ## Which should I use?
 

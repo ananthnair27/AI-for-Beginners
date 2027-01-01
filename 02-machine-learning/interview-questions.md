@@ -78,6 +78,27 @@ The developer or data scientist owns the training code, the metric and the score
 *Read more:* [Two viewpoints](two-viewpoints.md)
 </details>
 
+<details><summary>What is the difference between a random forest and gradient boosting?</summary>
+
+A forest grows independent trees on random parts of the data and averages them, which reduces variance. Boosting grows shallow trees in turn, each correcting the errors left by the earlier ones, which reduces bias. Boosting is often more accurate, and overfits if you don't stop it.
+
+*Read more:* [Trees, forests and boosting](07-trees-and-boosting.md)
+</details>
+
+<details><summary>What is target encoding, and how can it leak?</summary>
+
+It replaces a category with the average result for that category. If a row's own result is part of that average, the answer is in the input. Calculate it from other rows only, inside each cross-validation round.
+
+*Read more:* [Preparing the columns](08-preparing-the-columns.md)
+</details>
+
+<details><summary>How do you choose the decision threshold for a model?</summary>
+
+From the value of each outcome, and not 0.5. If a call costs $5, a saved customer is worth $200, and a call works one time in four, then act when 0.25 × 200 × p is above 5, so from p = 10%. This needs calibrated probabilities. If capacity is fixed, take the top k instead.
+
+*Read more:* [Preparing the columns](08-preparing-the-columns.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Your model was accurate at launch and has been getting worse for three months. What do you do?</summary>
@@ -99,6 +120,13 @@ Not on that alone. Is the difference larger than chance? Does B do worse for any
 Don't use accuracy, because always saying "not fraud" scores 99.9%. Use precision, recall and the money involved. Split the data by time so you never train on the future, handle the imbalance with class weights or sampling, set the threshold by the cost of each kind of mistake, and send uncertain cases to people.
 
 *Read more:* [Metrics in depth](05-metrics-in-depth.md)
+</details>
+
+<details><summary>Your churn model is accurate, but calling customers changes nothing. Why?</summary>
+
+It predicts who will leave, and not who can be persuaded. Some can't be kept, and others would have stayed anyway. Keep a random control group, measure the effect of the call, and train on that effect. This is uplift modeling.
+
+*Read more:* [A project, start to finish](09-a-project-start-to-finish.md)
 </details>
 
 ---

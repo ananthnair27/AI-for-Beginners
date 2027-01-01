@@ -34,6 +34,13 @@ It changes how adventurous the choice of the next token is. Low favors the most 
 *Read more:* [How LLMs write answers](04-how-llms-write-answers.md)
 </details>
 
+<details><summary>What is semantic similarity?</summary>
+
+How close two texts are in meaning, whatever words they use. You turn each text into an embedding and compare directions, usually with cosine similarity. It powers semantic search, recommendations and finding duplicates.
+
+*Read more:* [Semantic similarity](07-semantic-similarity.md)
+</details>
+
 ## Going deeper
 
 <details><summary>How is a chat model made?</summary>
@@ -85,6 +92,41 @@ One place for keys, limits, cost, logs and fallbacks, and an easy switch to anot
 *Read more:* [Two viewpoints](two-viewpoints.md)
 </details>
 
+<details><summary>What was new in "Attention Is All You Need"?</summary>
+
+Attention existed already, as a helper for recurrent networks. The paper removed the recurrence, so words connect directly and can be processed in parallel. It combined scaled dot-product attention, several heads, positional encoding, and an encoder and decoder, and it set records in translation.
+
+*Read more:* [The paper](06-attention-is-all-you-need.md)
+</details>
+
+<details><summary>Why divide by the square root of the key size in attention?</summary>
+
+With random values of variance 1, a dot product over d numbers has variance d. Large scores push softmax toward a single winner, where gradients nearly vanish. Dividing by the square root of d brings the variance back to 1.
+
+*Read more:* [The paper](06-attention-is-all-you-need.md)
+</details>
+
+<details><summary>Two sentences score 0.95 in cosine similarity. Do they mean the same?</summary>
+
+Not necessarily. They're about the same subject. "Smoking is allowed" and "smoking is not allowed" scored 0.95 with a small model. Scores also differ by model, so set thresholds on your own labeled pairs, and use a cross-encoder or an LLM for the final check.
+
+*Read more:* [Semantic similarity](07-semantic-similarity.md)
+</details>
+
+<details><summary>Calculate the KV cache for an 8B model with 32 layers, 8 key-value heads of 128 numbers, at 16 bits.</summary>
+
+2 × 32 × 8 × 128 × 2 bytes = 131,072 bytes, or 128 KB per token. With 8,000 tokens that's about 1 GB for each conversation, and with 128,000 about 17 GB, more than the weights.
+
+*Read more:* [The numbers behind an LLM](08-the-numbers-behind-an-llm.md)
+</details>
+
+<details><summary>What is grouped-query attention, and what problem does it solve?</summary>
+
+Several query heads share one set of keys and values. That shrinks the KV cache, so more or longer conversations fit in memory, with little loss of quality. It lies between full multi-head attention and one shared pair for all heads.
+
+*Read more:* [How modern LLMs differ](09-how-modern-llms-differ.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Your assistant gives wrong facts. How do you reduce that?</summary>
@@ -99,6 +141,13 @@ Find out which kind first. Is the knowledge missing, out of date, or ignored? Gr
 Cost and waiting time grow with the input. Models can also overlook things in a very long context, and you lose control over who may see what. For a small, stable collection it may still be the simplest choice. Test both.
 
 *Read more:* [Advanced RAG patterns](../07-rag/03-advanced-patterns.md)
+</details>
+
+<details><summary>How many users can one 80 GB GPU serve with an 8B model?</summary>
+
+Weights at 16 bits take 16 GB. Keep about 8 GB in reserve, which leaves 56 GB for KV cache. At 128 KB per token, 8,000 tokens each gives about 53 conversations at a time, and 128,000 tokens gives 3. Then measure, because speed may be the limit before memory.
+
+*Read more:* [The numbers behind an LLM](08-the-numbers-behind-an-llm.md)
 </details>
 
 ---

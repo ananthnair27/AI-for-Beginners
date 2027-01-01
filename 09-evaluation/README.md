@@ -11,6 +11,10 @@ How do you know it works? Not "it looked good when I tried it", but *know*. Team
 3. [LLM as a judge](03-llm-as-a-judge.md): using a model to grade a model
 4. [Testing agents](04-testing-agents.md): results, paths and reliability
 5. [Benchmarks and tools](05-benchmarks-and-tools.md): reading leaderboards, choosing software
+6. [Test sets that find problems](06-test-sets-that-find-problems.md): the grid, tags, and made-up cases
+7. [Is the difference real?](07-is-the-difference-real.md): comparing in pairs, and checking the judge
+8. [Conversations and live traffic](08-conversations-and-live-traffic.md): simulated users, sampling, A/B tests
+9. [A full evaluation, start to finish](09-a-full-evaluation.md): one example through every step
 
 ## Where each kind of evaluation lives
 

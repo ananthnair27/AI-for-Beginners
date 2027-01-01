@@ -71,6 +71,20 @@ They do the same job: many models behind one API, with agents, guardrails, evalu
 *Read more:* [AI cloud platforms](08-cloud-ai-platforms.md)
 </details>
 
+<details><summary>How does a provider guarantee JSON that fits a schema?</summary>
+
+With constrained decoding: at each step, tokens that would break the schema get a probability of zero. It guarantees the shape, and not the truth. Still handle refusals, answers cut off at the token limit, and schema features that the provider doesn't enforce.
+
+*Read more:* [Structured output](09-structured-output.md)
+</details>
+
+<details><summary>Why put an evidence field before the verdict in a schema?</summary>
+
+The model writes in order, so the verdict can build on the evidence. It also gives you something to check: does the quote really appear in the input?
+
+*Read more:* [Structured output](09-structured-output.md)
+</details>
+
 ## Scenarios
 
 <details><summary>A prompt works in testing and fails on 10% of real inputs. What do you do?</summary>
@@ -85,6 +99,13 @@ Collect the failures, read them, and group them by cause. Add them to the test s
 Score both on your own examples. Compare quality, speed, cost at your real volume, privacy and license. Include the people needed to run the open one. Consider routing: the small one for easy requests, and the large one for hard ones.
 
 *Read more:* [Choosing and testing a model](07-choosing-a-model.md)
+</details>
+
+<details><summary>Design the error handling for an application that calls an LLM.</summary>
+
+Set one time limit for the whole request. On 429, wait as told. On 5xx or a timeout, retry once or twice with growing, random gaps, then use a tested second model, then an honest message. Don't retry a 400. Check the stop reason for cut-off and refused answers.
+
+*Read more:* [Building an LLM application](10-building-an-llm-application.md)
 </details>
 
 ---

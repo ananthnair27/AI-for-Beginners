@@ -43,13 +43,6 @@ Measure finding and answering separately. For retrieval, use recall@k, precision
 *Read more:* [RAG metrics](04-rag-metrics.md)
 </details>
 
-<details><summary>What is Ragas, and what does it measure?</summary>
-
-An open-source library for evaluating RAG and other LLM applications. Well-known metrics are faithfulness, answer relevance, context precision and context recall. Many of them use an LLM as the judge, so they cost money and need checking against human grades. Faithfulness and answer relevance need no reference answer. Context recall does.
-
-*Read more:* [RAG metrics](04-rag-metrics.md)
-</details>
-
 <details><summary>What is the difference between faithfulness and correctness?</summary>
 
 Faithful means supported by the retrieved passages. Correct means true. If the passage is out of date, a faithful answer is wrong. If the model answers from memory, a correct answer can be unfaithful.

@@ -12,8 +12,11 @@ How a machine learns from examples, and how you tell whether it has learned the 
 4. [Is the model any good?](04-evaluating-models.md)
 5. [Metrics in depth](05-metrics-in-depth.md)
 6. [Comparing models fairly](06-comparing-models-fairly.md)
+7. [Trees, forests and boosting](07-trees-and-boosting.md): the workhorses for data in tables
+8. [Preparing the columns](08-preparing-the-columns.md): feature engineering, rare events, and the peeking trap
+9. [A project, start to finish](09-a-project-start-to-finish.md): from a wish to the third month
 
-On a first read, you can skip lessons 5 and 6 and come back when you have a model to measure.
+On a first read, you can skip lessons 5 to 8 and come back when you have a model to build. Lesson 9 is a story, and shows how it all comes together.
 
 ## Check yourself
 

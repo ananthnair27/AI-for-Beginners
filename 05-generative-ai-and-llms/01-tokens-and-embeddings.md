@@ -18,7 +18,17 @@ A **token** is a chunk of text: a whole word, part of a word, or a punctuation m
 
 Think of building with bricks. If every brick were a whole finished wall, you'd need an endless catalog, and any unusual house would be impossible. If every brick were a grain of sand, you could build anything, very slowly. Subword tokens are ordinary bricks: a manageable set that can still build any word, even one nobody has written before.
 
-A common method is **byte-pair encoding (BPE)**. Start from single characters, find the pair that appears together most often, merge it into a new token, and repeat thousands of times.
+A common method is **byte-pair encoding (BPE)**. Start from single characters, find the pair that appears together most often, merge it into a new token, and repeat thousands of times. [`18_bpe_tokenizer.py`](../examples/18_bpe_tokenizer.py) does eight merges on a tiny text:
+
+```text
+merge 1: 't' + '_'  (seen 9 times)
+merge 2: 's' + 't_'  (seen 9 times)
+merge 3: 'e' + 'st_'  (seen 9 times)
+merge 4: 'o' + 'w'  (seen 7 times)
+merge 5: 'l' + 'ow'  (seen 7 times)
+```
+
+It discovers the ending "est" and the word "low" by counting alone. Then it can split "lowest", a word it has never seen, into `low` and `est_`.
 
 ### Why tokens matter to you
 
@@ -58,7 +68,7 @@ The usual measure is **cosine similarity**, which compares the direction two emb
 - close to **0**: unrelated
 - below **0**: pointing in opposite directions
 
-This powers **semantic search**. Search for "money back" and find a page titled "refund policy", with no words in common. You'll use it in [RAG](../06-using-llms/03-rag.md).
+This powers **semantic search**. Search for "money back" and find a page titled "refund policy", with no words in common. You'll use it in [RAG](../06-using-llms/03-rag.md). [Semantic similarity](07-semantic-similarity.md) has real scores, including the ones that go wrong.
 
 Both steps together:
 

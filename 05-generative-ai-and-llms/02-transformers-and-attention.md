@@ -102,7 +102,7 @@ Some large models split the feedforward part into many "experts" and use only a 
 - Query is the question, key is the label, value is the content.
 - A transformer block gathers information, then processes it, and the model stacks many blocks.
 
-**Go further:** the original paper is [Attention Is All You Need](https://arxiv.org/abs/1706.03762) (2017).
+**Go further:** the idea comes from one paper, [Attention Is All You Need](https://arxiv.org/abs/1706.03762) (2017). [This lesson](06-attention-is-all-you-need.md) walks through it, with an analogy for each part.
 
 ---
 

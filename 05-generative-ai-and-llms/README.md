@@ -11,6 +11,10 @@ How a large language model works, from raw text to a finished answer. This is th
 3. [How LLMs are trained](03-how-llms-are-trained.md): from raw text to helpful assistant
 4. [How LLMs write answers](04-how-llms-write-answers.md): choosing words, context, and why they make things up
 5. [Images and multimodal models](05-images-and-multimodal.md): beyond text
+6. [The paper: "Attention Is All You Need"](06-attention-is-all-you-need.md): each concept, with an analogy
+7. [Semantic similarity](07-semantic-similarity.md): real examples, and where it goes wrong
+8. [The numbers behind an LLM](08-the-numbers-behind-an-llm.md): size, memory and speed by multiplication
+9. [How modern LLMs differ](09-how-modern-llms-differ.md): what has changed since 2017
 
 ## The whole journey in one picture
 
