@@ -106,6 +106,8 @@ These are not rivals. A support assistant could use a fine-tuned small model for
 | Updating it | Edit text | Edit documents | Train again |
 | Best for | Almost everything, first | Facts | Behavior |
 
+For twelve typical cases, and whether it's possible with very large or closed models, see [Can you change the weights, and should you?](12-can-you-change-the-weights.md)
+
 ## Key points
 
 - Fine-tune for behavior, and retrieve for facts.

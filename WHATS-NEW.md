@@ -2,6 +2,14 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: eighth update
+
+- **[Can you change the weights, and should you?](06-using-llms/12-can-you-change-the-weights.md)**: when to fine-tune and when not to, in twelve cases, and what's possible with very large and closed models.
+- **[Where should the model run?](06-using-llms/13-where-should-the-model-run.md)**: on-premises, edge, hybrid and vendor hosted, with models that fit each.
+- **[How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md)**: how data is protected, how customers are kept apart, and fifteen questions for a vendor.
+- Two new runnable examples, and 209 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: seventh update
 
 - **[From software to a team of agents](01-the-big-picture/09-from-software-to-agent-teams.md)**: a one-page illustration of software, chatbot, RAG, agent and multi-agent system, and the difference between an AI agent and agentic AI.
@@ -91,6 +99,9 @@ These move fastest, so look at them first when updating.
 | Managed agents | [Server-side and client-side agents](08-agentic-ai/09-server-side-and-client-side-agents.md) | January 2027 |
 | Kubernetes for AI | [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md) | January 2027 |
 | TPU and GPU generations | [CPU, GPU and TPU](04-deep-learning/04-why-gpus.md) | January 2027 |
+| Which closed models can be tuned | [Can you change the weights, and should you?](06-using-llms/12-can-you-change-the-weights.md) | January 2027 |
+| Models for on-premises and edge, and closed models in your own building | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) | January 2027 |
+| What vendors store, for which model | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) | January 2027 |
 | The whole snapshot | [AI right now](AI-RIGHT-NOW.md) | January 2027 |
 | Snowflake and Databricks products | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) | January 2027 |
 | Data tools and mergers | [The tools](03-data-engineering/07-the-data-toolbox.md) | January 2027 |

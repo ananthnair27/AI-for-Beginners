@@ -14,6 +14,8 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Fine-tuning** | Prepares data, trains, compares | Provides GPUs, storage and serving for many small add-ons (LoRA) |
 | **Hugging Face** | Picks models, reads licenses | Mirrors approved models inside the company, and scans them |
 | **Cloud platforms** | Uses the SDK | Sets up networks, identity, regions and budgets, as code |
+| **Where models run** | Calls one address, and labels each request with how sensitive its data is | Runs own models and vendors behind it, and decides which data may go where |
+| **Keeping clients apart** | Takes the client from the login, and puts it into every query and cache key | Separate keys, storage and limits for each client, and a test that tries to cross over |
 
 ## How it fits together
 

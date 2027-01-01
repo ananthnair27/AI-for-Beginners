@@ -142,4 +142,4 @@ If ten versions haven't done it, the prompt probably isn't the problem. Look at 
 
 ---
 
-**Next:** [section 7. RAG in depth](../07-rag/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Can you change the weights, and should you?](12-can-you-change-the-weights.md) · [Section overview](README.md) · [Home](../README.md)

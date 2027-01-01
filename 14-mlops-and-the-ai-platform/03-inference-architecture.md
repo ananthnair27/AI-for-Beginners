@@ -171,6 +171,8 @@ at 10% full:                                $6.90 per million
 
 *(Example numbers.)* The result depends nearly entirely on **how full your GPUs are**. An API is cheaper for uneven or small traffic. Running your own wins with steady, high traffic, with strict data rules, or with a model that only you have.
 
+On-premises, edge and hybrid are compared in [Where should the model run?](../06-using-llms/13-where-should-the-model-run.md)
+
 ## Key points
 
 - Ask how soon the answer is needed. Batch is the simplest thing that can work.

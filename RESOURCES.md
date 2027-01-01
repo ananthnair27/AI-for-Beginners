@@ -58,6 +58,11 @@ A short list on purpose. Each one is worth the time.
 - [OpenTelemetry](https://opentelemetry.io/docs/), [Prometheus](https://prometheus.io/docs/introduction/overview/) and [Jaeger](https://www.jaegertracing.io/docs/): clear, free, and worth reading from the start.
 - [vLLM](https://docs.vllm.ai/en/latest/): how modern LLM serving works, from the people who build it.
 
+## Data protection at vendors
+
+- [OpenAI: your data](https://developers.openai.com/api/docs/guides/your-data), [Anthropic: data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention), [Microsoft Foundry: data and privacy](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy) and [Amazon Bedrock: data protection](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html): read the page itself before you decide, since these rules change.
+- [Private Cloud Compute, by Apple](https://security.apple.com/blog/expanding-pcc): how a cloud can prove that it keeps nothing.
+
 ## Evaluation and RAG
 
 - [Contextual retrieval](https://www.anthropic.com/engineering/contextual-retrieval): a clear write-up with measured results.

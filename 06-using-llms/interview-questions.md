@@ -34,6 +34,20 @@ A place to share open models and datasets, plus widely used libraries: Transform
 *Read more:* [Hugging Face](06-hugging-face.md)
 </details>
 
+<details><summary>What is the difference between open weights, open source and a closed model?</summary>
+
+Open weights: you can download the finished model and run or tune it, within its license. Open source in the full sense also means the data and the recipe, which are usually missing. Closed: you only use it through a service.
+
+*Read more:* [Can you change the weights?](12-can-you-change-the-weights.md)
+</details>
+
+<details><summary>On-premises, edge, hybrid or vendor hosted: when do you choose which?</summary>
+
+On-premises when data may not leave or control matters most. Edge when there's no network, or an answer must be instant. Vendor hosted for the strongest models and little work. Hybrid when data differs in sensitivity, which is the usual case in large companies.
+
+*Read more:* [Where should the model run?](13-where-should-the-model-run.md)
+</details>
+
 ## Going deeper
 
 <details><summary>Explain LoRA. Why is it so much cheaper than full fine-tuning?</summary>
@@ -85,6 +99,27 @@ The model writes in order, so the verdict can build on the evidence. It also giv
 *Read more:* [Structured output](09-structured-output.md)
 </details>
 
+<details><summary>Can you change the weights of a very large model?</summary>
+
+With open weights, yes. Full fine-tuning of 400 billion parameters needs terabytes of GPU memory, so people use LoRA, or tune a smaller model. With a closed model, only through a tuning service, if there is one for that exact model, and you never receive the weights.
+
+*Read more:* [Can you change the weights?](12-can-you-change-the-weights.md)
+</details>
+
+<details><summary>How do vendors keep customers apart if they all share one model?</summary>
+
+The weights are only read, so nothing of one customer stays in the model. The walls are around it: identity on each request, separate working memory and caches, private tuned versions, and separate encrypted storage. Name caches, because a shared one can leak through timing.
+
+*Read more:* [How vendors protect your data](14-how-vendors-protect-your-data.md)
+</details>
+
+<details><summary>What is the difference between "not used for training" and "zero data retention"?</summary>
+
+The first says that your text doesn't shape later models. It may still be stored, for example for 30 days to find abuse. The second says that it isn't stored after the answer. It often needs approval, and can depend on the model and the feature.
+
+*Read more:* [How vendors protect your data](14-how-vendors-protect-your-data.md)
+</details>
+
 ## Scenarios
 
 <details><summary>A prompt works in testing and fails on 10% of real inputs. What do you do?</summary>
@@ -106,6 +141,20 @@ Score both on your own examples. Compare quality, speed, cost at your real volum
 Set one time limit for the whole request. On 429, wait as told. On 5xx or a timeout, retry once or twice with growing, random gaps, then use a tested second model, then an honest message. Don't retry a 400. Check the stop reason for cut-off and refused answers.
 
 *Read more:* [Building an LLM application](10-building-an-llm-application.md)
+</details>
+
+<details><summary>A hospital wants an assistant for patient files. Where do you run the model?</summary>
+
+Ask first what the law and the contracts allow. Then compare an open model on-premises with a vendor that signs the needed agreement, on the hospital's own test cases. Describe rights per patient file, masking, logs, and what happens when the model is down: an error, and never a silent switch to a place that isn't approved.
+
+*Read more:* [Where should the model run?](13-where-should-the-model-run.md)
+</details>
+
+<details><summary>You sell one AI product to 200 companies. How do you keep their data apart?</summary>
+
+Take the client from the login, never from the prompt. Enforce the filter in the database, and put the client into cache keys, memory, files and traces. Give strict clients their own index and key. Test the border in each release by trying to cross it.
+
+*Read more:* [How vendors protect your data](14-how-vendors-protect-your-data.md)
 </details>
 
 ---
