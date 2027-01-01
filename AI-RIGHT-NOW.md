@@ -38,7 +38,7 @@ MCP (agents to tools) and A2A (agents to agents) now both live in the [Agentic A
 
 They can look at a screen, click and type, which lets them work with software that has no API. It's slower and more fragile than a proper tool, so it's the fallback. Security matters twice as much here.
 
-*Learn the idea:* [security and guardrails](10-production/03-security-and-guardrails.md)
+*Learn the idea:* [security and guardrails](10-production/04-security-and-guardrails.md)
 
 ### 7. Benchmarks wore out
 
@@ -51,6 +51,12 @@ Several famous tests stopped being useful, because models reached the top or the
 Snowflake and Databricks both spent 2026 adding agents, AI assistants and app databases, because AI needs governed data.
 
 *Learn the idea:* [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md)
+
+### 9. Fine-tuning moved to open models
+
+OpenAI [closed its self-serve fine-tuning service](https://developers.openai.com/api/docs/deprecations) in December 2026. Tuning a downloadable model, or using a cloud that still offers it, is now the usual route.
+
+*Learn the idea:* [how to fine-tune](06-using-llms/05-how-to-fine-tune.md)
 
 ## Who makes the models
 
@@ -70,7 +76,7 @@ Names and versions change monthly, so this lists families, not versions. A [date
 | NVIDIA | Nemotron | Open |
 | Ai2 | OLMo, Tulu | Fully open, including data |
 
-"Open" comes with different licenses, and some limit commercial use. [How to choose a model](06-using-llms/04-choosing-a-model.md) works whatever the list looks like.
+"Open" comes with different licenses, and some limit commercial use. [How to choose a model](06-using-llms/07-choosing-a-model.md) works whatever the list looks like.
 
 ## Worth watching
 

@@ -15,7 +15,7 @@ You've seen that [an agent loop](01-the-agent-loop.md) is a few dozen lines. Wha
 | **Tracing** | Find out what happened |
 | **Connections** | Many models, MCP, A2A |
 
-The price is another layer between you and the model. When something breaks, you need to understand both. So build one by hand first, in the [next lesson](07-building-your-first-agent.md). It's worth the hour.
+The price is another layer between you and the model. When something breaks, you need to understand both. So build one by hand first, in [build your first agent](10-building-your-first-agent.md). It's worth the hour.
 
 ## Three levels of tool
 
@@ -31,7 +31,7 @@ Higher levels are faster to start and harder to change.
 
 | Framework | Languages | Main idea | Consider it when |
 | --- | --- | --- | --- |
-| [LangGraph](https://github.com/langchain-ai/langgraph) | Python, TypeScript | The agent is a graph of steps with shared, saved state | You need control: branches, long-running work, approvals |
+| [LangGraph](https://github.com/langchain-ai/langgraph) | Python, TypeScript | The agent is a graph of steps with shared, saved state | You need control: branches, long-running work, approvals. [More here](07-langchain-langgraph-langfuse.md) |
 | [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) | Python, TypeScript | A few small parts: agents, handoffs, guardrails | You want something light |
 | [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) | Python, TypeScript | The harness behind Claude Code | Your agent works with files, code and commands |
 | [Google ADK](https://github.com/google/adk-python) | Python, TypeScript, Go, Java, Kotlin | Agents and workflows, with good testing tools | You're on Google Cloud, or need one of those languages |
@@ -89,4 +89,4 @@ Keep your prompts, tools and [evals](../09-evaluation/README.md) in your own pla
 
 ---
 
-**Next:** [Build your first agent](07-building-your-first-agent.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [LangChain, LangGraph, LangSmith and Langfuse](07-langchain-langgraph-langfuse.md) · [Section overview](README.md) · [Home](../README.md)

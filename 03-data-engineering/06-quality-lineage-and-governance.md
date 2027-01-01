@@ -25,7 +25,7 @@ Put checks at the door, before bad data spreads. This is called **shifting left*
 
 ### Data observability
 
-The same idea as [monitoring software](../10-production/02-monitoring-and-tracing.md), applied to data: watch freshness, volume, schema and distributions automatically, and get told before your boss notices. **Data downtime** is time when data is missing or wrong.
+The same idea as [monitoring software](../10-production/03-monitoring-and-tracing.md), applied to data: watch freshness, volume, schema and distributions automatically, and get told before your boss notices. **Data downtime** is time when data is missing or wrong.
 
 ### Data contracts
 

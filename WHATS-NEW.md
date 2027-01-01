@@ -2,6 +2,15 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: third update
+
+- New lessons on **types of prompt engineering**, **how to fine-tune**, **Hugging Face** and **AI cloud platforms** (Microsoft Foundry, Amazon Bedrock and Google's equivalent).
+- New lessons on **LangChain, LangGraph, LangSmith and Langfuse**, **server-side and client-side agents**, and **human in, on and out of the loop**, plus a reference page of **agent concepts**.
+- New lessons on **cost control and budgets** and **containers and Kubernetes**.
+- The GPU lesson now compares **CPU, GPU, TPU and NPU**. Testing agents has a scorecard, and fine-tuning says more about when not to do it.
+- Two new runnable examples: an enforced agent budget, and LoRA by hand.
+- Some lessons inside sections 6, 8 and 10 have new numbers, so old links to them may break.
+
 ## January 2027: second update
 
 - New section on **data engineering**: ETL and ELT, batch and streaming, warehouses, lakes and lakehouses, lineage, residency, Snowflake and Databricks, and a list of data terms.
@@ -25,8 +34,16 @@ These move fastest, so look at them first when updating.
 | MCP version and features | [Tools and MCP](08-agentic-ai/02-tools-and-mcp.md) | January 2027 |
 | A2A version | [Multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md) | January 2027 |
 | Agent frameworks | [Agent frameworks](08-agentic-ai/06-agent-frameworks.md) | January 2027 |
-| OpenTelemetry names for AI | [Monitoring and tracing](10-production/02-monitoring-and-tracing.md) | January 2027 |
-| OWASP list | [Security and guardrails](10-production/03-security-and-guardrails.md) | January 2027 |
+| OpenTelemetry names for AI | [Monitoring and tracing](10-production/03-monitoring-and-tracing.md) | January 2027 |
+| OWASP list | [Security and guardrails](10-production/04-security-and-guardrails.md) | January 2027 |
+| Which models to fine-tune, and which services offer it | [How to fine-tune](06-using-llms/05-how-to-fine-tune.md) | January 2027 |
+| Foundry, Bedrock and Google's platform: names and parts | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) | January 2027 |
+| Prompting advice for reasoning models | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) | January 2027 |
+| Hugging Face libraries | [Hugging Face](06-using-llms/06-hugging-face.md) | January 2027 |
+| LangChain products and Langfuse | [LangChain, LangGraph, LangSmith and Langfuse](08-agentic-ai/07-langchain-langgraph-langfuse.md) | January 2027 |
+| Managed agents | [Server-side and client-side agents](08-agentic-ai/08-server-side-and-client-side-agents.md) | January 2027 |
+| Kubernetes for AI | [Containers and Kubernetes](10-production/05-containers-and-kubernetes.md) | January 2027 |
+| TPU and GPU generations | [CPU, GPU and TPU](04-deep-learning/04-why-gpus.md) | January 2027 |
 | The whole snapshot | [AI right now](AI-RIGHT-NOW.md) | January 2027 |
 | Snowflake and Databricks products | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) | January 2027 |
 | Data tools and mergers | [The tools](03-data-engineering/07-the-data-toolbox.md) | January 2027 |

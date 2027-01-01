@@ -104,4 +104,4 @@ As applications grow, the wording matters less than *what you put in the context
 
 ---
 
-**Next:** [Retrieval-augmented generation (RAG)](02-rag.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Types of prompt engineering](02-types-of-prompt-engineering.md) · [Section overview](README.md) · [Home](../README.md)

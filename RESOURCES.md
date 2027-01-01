@@ -28,6 +28,12 @@ A short list on purpose. Each one is worth the time.
 | [InstructGPT](https://arxiv.org/abs/2203.02155) | 2022 | Turned a text predictor into an assistant with human feedback |
 | [ReAct](https://arxiv.org/abs/2210.03629) | 2022 | The think, act, observe pattern |
 
+## Prompting and fine-tuning
+
+- [The Prompt Report](https://arxiv.org/abs/2406.06608): a survey of 58 text prompting techniques, if you want the full list.
+- [LoRA Without Regret, by Thinking Machines](https://www.thinkingmachines.ai/blog/lora/): when LoRA is as good as full fine-tuning, and which settings matter.
+- [TRL documentation](https://huggingface.co/docs/trl/quickstart): short, working fine-tuning examples.
+
 ## Building agents
 
 - [Building effective agents, by Anthropic](https://www.anthropic.com/engineering/building-effective-agents): when to use a workflow and when to use an agent.

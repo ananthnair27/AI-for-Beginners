@@ -59,7 +59,7 @@ graph LR
     G --> H["Model"]
 ```
 
-Often a plain text file is enough. Add a database or [semantic search](../06-using-llms/02-rag.md) once there is too much to read.
+Often a plain text file is enough. Add a database or [semantic search](../06-using-llms/03-rag.md) once there is too much to read.
 
 Good habits:
 

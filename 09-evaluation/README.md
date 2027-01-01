@@ -21,7 +21,7 @@ How do you know it works? Not "it looked good when I tried it", but *know*. Team
 | A RAG system | [RAG metrics](../07-rag/04-rag-metrics.md) |
 | LLM answers in general | This section, lessons 1 to 3 |
 | An agent | [Testing agents](04-testing-agents.md) |
-| A live system | [Monitoring and tracing](../10-production/02-monitoring-and-tracing.md) |
+| A live system | [Monitoring and tracing](../10-production/03-monitoring-and-tracing.md) |
 
 ## Check yourself
 

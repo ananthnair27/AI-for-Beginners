@@ -7,9 +7,13 @@ Getting useful, reliable work out of a model that already exists. Most people ne
 ## Lessons
 
 1. [Prompting](01-prompting.md): asking well
-2. [RAG](02-rag.md): giving the model your documents. [Section 7](../07-rag/README.md) goes deeper
-3. [Fine-tuning and shrinking models](03-fine-tuning.md): changing the model itself
-4. [Choosing and testing a model](04-choosing-a-model.md): finding the right one
+2. [Types of prompt engineering](02-types-of-prompt-engineering.md): which technique for which problem
+3. [RAG](03-rag.md): giving the model your documents. [Section 7](../07-rag/README.md) goes deeper
+4. [Fine-tuning and shrinking models](04-fine-tuning.md): what it is, when it fits, and when it doesn't
+5. [How to fine-tune, step by step](05-how-to-fine-tune.md): data, models, training, testing
+6. [Hugging Face](06-hugging-face.md): where open models live, and the tools around them
+7. [Choosing and testing a model](07-choosing-a-model.md): finding the right one
+8. [AI cloud platforms](08-cloud-ai-platforms.md): Microsoft Foundry, Amazon Bedrock and Google's equivalent
 
 ## Which should I use?
 
@@ -36,6 +40,26 @@ RAG. Update the document and the next answer is right. Fine-tuning would have to
 <details><summary>What is few-shot prompting?</summary>
 
 Including a few examples of the input and the output you want, so the model can copy the pattern.
+</details>
+
+<details><summary>A model gets long jobs half right and loses track. Which technique would you try?</summary>
+
+Prompt chaining. Split the job into smaller prompts, where each uses the last one's result. You can then also see which step went wrong.
+</details>
+
+<details><summary>Name two signs that you should not fine-tune yet.</summary>
+
+Any two of: the problem is missing facts, you haven't tried a good prompt with examples, you have no test set, you have only a few examples, or the task keeps changing.
+</details>
+
+<details><summary>What do PEFT and TRL do?</summary>
+
+They're Hugging Face libraries. PEFT provides light methods such as LoRA, and TRL provides the training methods, such as SFT and DPO.
+</details>
+
+<details><summary>What is Microsoft Foundry's closest match on AWS and Google Cloud?</summary>
+
+Amazon Bedrock, with AgentCore for running agents, and Google's Gemini Enterprise Agent Platform, which used to be called Vertex AI.
 </details>
 
 <details><summary>A RAG system gives a wrong answer. What should you check first?</summary>

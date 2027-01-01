@@ -65,4 +65,4 @@ Attention gets a full explanation in [the transformer lesson](../05-generative-a
 
 ---
 
-**Next:** [Why AI runs on GPUs](04-why-gpus.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [CPU, GPU and TPU: the chips behind AI](04-why-gpus.md) · [Section overview](README.md) · [Home](../README.md)
