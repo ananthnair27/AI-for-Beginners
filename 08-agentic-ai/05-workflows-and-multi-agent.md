@@ -82,6 +82,8 @@ graph TD
     E -->|"No, or the parts are independent"| G["Use several agents"]
 ```
 
+[One picture](../01-the-big-picture/09-from-software-to-agent-teams.md) shows the way from ordinary software to a team of agents.
+
 ## Key points
 
 - Workflows are underrated.

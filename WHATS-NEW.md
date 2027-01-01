@@ -2,6 +2,11 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: seventh update
+
+- **[From software to a team of agents](01-the-big-picture/09-from-software-to-agent-teams.md)**: a one-page illustration of software, chatbot, RAG, agent and multi-agent system, and the difference between an AI agent and agentic AI.
+- One more interview question on that difference, so 202 in total.
+
 ## January 2027: sixth update
 
 - New section on **[MLOps and the AI platform](14-mlops-and-the-ai-platform/README.md)**: the architecture of training and inference, MLflow, Kubeflow, and one model followed through all of it.

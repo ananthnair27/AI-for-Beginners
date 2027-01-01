@@ -14,6 +14,7 @@ What the words mean, and how they fit inside each other. Start here even if you 
 6. [How it all fits together](06-how-it-fits-together.md)
 7. [Is AI the right tool?](07-is-ai-the-right-tool.md): seven questions, and a calculation
 8. [A short history of AI](08-a-short-history.md): five waves, and what each left behind
+9. [From software to a team of agents](09-from-software-to-agent-teams.md): one picture, five stages, and AI agents against agentic AI
 
 ## One example, five times
 
