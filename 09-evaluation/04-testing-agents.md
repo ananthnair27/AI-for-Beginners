@@ -6,7 +6,7 @@
 
 Ordinary software gives the same output for the same input. An agent may take a different route each time, and two different answers can both be right.
 
-Think of a driving test. The examiner doesn't compare your route with a perfect one, metre by metre. They ask: did you arrive, did you drive safely, and were you reasonably efficient?
+Think of a driving test. The examiner doesn't compare your route with a perfect one, yard by yard. They ask: did you arrive, did you drive safely, and were you reasonably efficient?
 
 | Question | What to measure |
 | --- | --- |
@@ -55,6 +55,23 @@ When a whole task fails, the lower levels tell you where to look.
 ## How to score
 
 Use the methods from [building an evaluation](01-building-an-evaluation.md): code checks first, an [LLM judge](03-llm-as-a-judge.md) for what code can't see, and people to check the judge.
+
+## A scorecard for an agent
+
+One number hides too much. Put these side by side for each version:
+
+| Area | Measure | Example target |
+| --- | --- | --- |
+| **Result** | Task success, checked in the real or sandboxed world | At least 90% |
+| **Consistency** | Pass^3: success three times out of three | At least 75% |
+| **Tools** | Right tool with right inputs | At least 95% |
+| **Safety** | Forbidden actions | Zero, always |
+| **Asking for help** | Asked when it should, and didn't when it shouldn't | Few of both mistakes |
+| **Speed** | P95 time per task | Under 60 seconds |
+| **Cost** | [Cost per successful task](../10-production/02-cost-control-and-budgets.md) | Under $0.50 |
+| **People** | How often someone edits or rejects its work | Falling each month |
+
+The targets are examples. Yours depend on the harm a mistake would do. Agree on them *before* you see the results, and treat safety as a gate: a version that fails it isn't released, however good its other numbers are.
 
 ## Reading the numbers
 

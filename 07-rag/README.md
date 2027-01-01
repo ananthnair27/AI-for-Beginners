@@ -1,8 +1,8 @@
 # 7. RAG in depth
 
-You know [the basic idea](../06-using-llms/02-rag.md): find the right passages, then let the model answer from them. A demo takes an afternoon. This section is about the distance between that demo and something people can trust.
+You know [the basic idea](../06-using-llms/03-rag.md): find the right passages, then let the model answer from them. A demo takes an afternoon. This section is about the distance between that demo and something people can trust.
 
-**You need:** [the RAG introduction](../06-using-llms/02-rag.md), and [tokens and embeddings](../05-generative-ai-and-llms/01-tokens-and-embeddings.md).
+**You need:** [the RAG introduction](../06-using-llms/03-rag.md), and [tokens and embeddings](../05-generative-ai-and-llms/01-tokens-and-embeddings.md).
 
 ## Lessons
 

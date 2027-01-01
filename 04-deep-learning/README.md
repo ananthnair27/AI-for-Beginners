@@ -9,7 +9,7 @@ What is inside a neural network, how it learns, and which shape of network suits
 1. [Neurons and layers](01-neurons-and-layers.md)
 2. [How a network learns](02-how-networks-learn.md)
 3. [Types of network](03-types-of-network.md)
-4. [Why AI runs on GPUs](04-why-gpus.md)
+4. [CPU, GPU and TPU: the chips behind AI](04-why-gpus.md)
 
 ## Check yourself
 
@@ -26,6 +26,11 @@ It works backwards from the error and calculates how much each weight contribute
 <details><summary>Why did transformers replace recurrent networks for language?</summary>
 
 Recurrent networks read one word at a time, so they're slow to train and lose track of distant words. Transformers look at all the words at once, which suits GPUs and keeps distant words within reach.
+</details>
+
+<details><summary>What is the difference between a GPU and a TPU?</summary>
+
+Both do huge numbers of multiplications at once. A GPU is flexible and sold by several companies. A TPU is Google's chip, built only for neural networks and used mainly through Google Cloud.
 </details>
 
 <details><summary>What limits how large a model fits on a GPU?</summary>

@@ -58,7 +58,7 @@ What is inside a neural network.
 - [Neurons and layers](04-deep-learning/01-neurons-and-layers.md): weights and activation functions
 - [How a network learns](04-deep-learning/02-how-networks-learn.md): backpropagation, vanishing gradients
 - [Types of network](04-deep-learning/03-types-of-network.md): CNNs, RNNs, transformers
-- [Why AI runs on GPUs](04-deep-learning/04-why-gpus.md): hardware and memory
+- [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md): which does what, and memory
 
 ### [5. Generative AI and LLMs](05-generative-ai-and-llms/README.md)
 How a language model works, step by step.
@@ -70,10 +70,14 @@ How a language model works, step by step.
 
 ### [6. Using LLMs](06-using-llms/README.md)
 Getting reliable work out of a model.
-- [Prompting](06-using-llms/01-prompting.md)
-- [Retrieval-augmented generation (RAG)](06-using-llms/02-rag.md): answering from your documents
-- [Fine-tuning and shrinking models](06-using-llms/03-fine-tuning.md): LoRA, quantization, distillation
-- [Choosing and testing a model](06-using-llms/04-choosing-a-model.md)
+- [Prompting](06-using-llms/01-prompting.md): the basics
+- [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md): which technique for which problem
+- [Retrieval-augmented generation (RAG)](06-using-llms/03-rag.md): answering from your documents
+- [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md): when it fits and when it doesn't, LoRA, quantization
+- [How to fine-tune, step by step](06-using-llms/05-how-to-fine-tune.md): data, which models, training, testing
+- [Hugging Face](06-using-llms/06-hugging-face.md): where it fits in
+- [Choosing and testing a model](06-using-llms/07-choosing-a-model.md)
+- [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md): Microsoft Foundry, Amazon Bedrock and Google's equivalent
 
 ### [7. RAG in depth](07-rag/README.md)
 Answering from your own documents, and measuring how well.
@@ -91,21 +95,27 @@ From answering to doing.
 - [Planning and reasoning](08-agentic-ai/04-planning-and-reasoning.md)
 - [Workflows and multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md)
 - [Agent frameworks](08-agentic-ai/06-agent-frameworks.md): the main options, and how to choose
-- [Build your first agent](08-agentic-ai/07-building-your-first-agent.md)
+- [LangChain, LangGraph, LangSmith and Langfuse](08-agentic-ai/07-langchain-langgraph-langfuse.md): who does what
+- [Server-side and client-side agents](08-agentic-ai/08-server-side-and-client-side-agents.md): where things run
+- [Human in, on and out of the loop](08-agentic-ai/09-human-in-the-loop.md): how much freedom to give
+- [Build your first agent](08-agentic-ai/10-building-your-first-agent.md)
+- [Agent concepts in one place](08-agentic-ai/11-agent-concepts.md): a reference
 
 ### [9. Evaluating AI systems](09-evaluation/README.md)
 Knowing whether it works, instead of hoping.
 - [Building an evaluation](09-evaluation/01-building-an-evaluation.md): test sets, graders, confidence
 - [LLM metrics](09-evaluation/02-llm-metrics.md): which one for which task
 - [LLM as a judge](09-evaluation/03-llm-as-a-judge.md): clear questions, known biases
-- [Testing agents](09-evaluation/04-testing-agents.md): results, paths, reliability
+- [Testing agents](09-evaluation/04-testing-agents.md): results, paths, reliability, a scorecard
 - [Benchmarks and tools](09-evaluation/05-benchmarks-and-tools.md): reading leaderboards, choosing software
 
 ### [10. Running AI for real](10-production/README.md)
 From demo to something people can depend on.
 - [Speed and cost](10-production/01-speed-and-cost.md)
-- [Monitoring and tracing](10-production/02-monitoring-and-tracing.md)
-- [Security and guardrails](10-production/03-security-and-guardrails.md)
+- [Cost control and budgets](10-production/02-cost-control-and-budgets.md): limits that really stop an agent
+- [Monitoring and tracing](10-production/03-monitoring-and-tracing.md)
+- [Security and guardrails](10-production/04-security-and-guardrails.md)
+- [Containers and Kubernetes](10-production/05-containers-and-kubernetes.md): what they are, and whether you need them
 
 ### [11. Responsible AI](11-responsible-ai/README.md)
 Fairness, privacy, rules and human control.
@@ -121,7 +131,7 @@ Fairness, privacy, rules and human control.
 | A developer who wants to build agents | Section 1 quickly, then sections 5 to 10 |
 | Working with data, or wanting to | Sections 1, 2 and 3, then [data for AI](03-data-engineering/09-data-for-ai.md) |
 | Building search or a document assistant | Sections 5, 6 and 7 |
-| Deciding whether your organization should use AI | Sections 1 and 11, plus [choosing a model](06-using-llms/04-choosing-a-model.md) |
+| Deciding whether your organization should use AI | Sections 1 and 11, plus [choosing a model](06-using-llms/07-choosing-a-model.md) |
 
 ## How each lesson works
 
@@ -146,12 +156,14 @@ python examples/01_rules_vs_learning.py
 | [03_tiny_neural_network.py](examples/03_tiny_neural_network.py) | A neural network from scratch | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
 | [04_next_word_model.py](examples/04_next_word_model.py) | A miniature language model with temperature | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
 | [05_self_attention.py](examples/05_self_attention.py) | How "bank" learns it's about a river | [Attention](05-generative-ai-and-llms/02-transformers-and-attention.md) |
-| [06_mini_rag.py](examples/06_mini_rag.py) | Finding the right document for a question | [RAG](06-using-llms/02-rag.md) |
+| [06_mini_rag.py](examples/06_mini_rag.py) | Finding the right document for a question | [RAG](06-using-llms/03-rag.md) |
 | [07_agent_loop.py](examples/07_agent_loop.py) | An agent with tools, limits and approval | [The agent loop](08-agentic-ai/01-the-agent-loop.md) |
 | [08_classifier_metrics.py](examples/08_classifier_metrics.py) | Thresholds, AUC and calibration on a fraud model | [Metrics in depth](02-machine-learning/05-metrics-in-depth.md) |
 | [09_mini_etl.py](examples/09_mini_etl.py) | A data pipeline with quality checks and safe re-runs | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | [10_streaming_windows.py](examples/10_streaming_windows.py) | Counting events when some arrive late | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | [11_rag_metrics.py](examples/11_rag_metrics.py) | Scoring keyword, meaning and hybrid search | [RAG metrics](07-rag/04-rag-metrics.md) |
+| [12_agent_budget.py](examples/12_agent_budget.py) | A budget that stops a runaway agent | [Cost control and budgets](10-production/02-cost-control-and-budgets.md) |
+| [13_lora_by_hand.py](examples/13_lora_by_hand.py) | Teaching a frozen layer with a small add-on | [Fine-tuning](06-using-llms/04-fine-tuning.md) |
 
 ## Reference
 

@@ -12,7 +12,11 @@ Turning a model that answers into a system that gets things done. Each lesson ad
 4. [Planning and reasoning](04-planning-and-reasoning.md): the strategy
 5. [Workflows and multi-agent systems](05-workflows-and-multi-agent.md): the team
 6. [Agent frameworks](06-agent-frameworks.md): what they give you, and how to choose
-7. [Build your first agent](07-building-your-first-agent.md): putting it together
+7. [LangChain, LangGraph, LangSmith and Langfuse](07-langchain-langgraph-langfuse.md): who does what
+8. [Server-side and client-side agents](08-server-side-and-client-side-agents.md): where the loop and the tools run
+9. [Human in, on and out of the loop](09-human-in-the-loop.md): how much freedom to give
+10. [Build your first agent](10-building-your-first-agent.md): putting it together
+11. [Agent concepts in one place](11-agent-concepts.md): a reference
 
 ## Check yourself
 
@@ -29,6 +33,21 @@ In a workflow, the developer fixes the steps in advance. In an agent, the model 
 <details><summary>MCP and A2A: which connects what?</summary>
 
 MCP connects an agent to tools and data. A2A connects one agent to another.
+</details>
+
+<details><summary>What is the difference between LangGraph and Langfuse?</summary>
+
+LangGraph helps you build an agent as steps with saved state. Langfuse records and scores what an agent does. They come from different companies and work well together.
+</details>
+
+<details><summary>Why should an API key never be inside a phone app?</summary>
+
+Anyone can take the app apart and read it. Let the app call your server, and keep the key there.
+</details>
+
+<details><summary>An agent sends refunds of any size. In, on or out of the loop?</summary>
+
+It depends on the amount. Large refunds need approval first (in). Small ones can go through while somebody watches (on), with a hard limit in code.
 </details>
 
 <details><summary>Each step of an agent succeeds 95% of the time. How often does a 10-step task succeed?</summary>

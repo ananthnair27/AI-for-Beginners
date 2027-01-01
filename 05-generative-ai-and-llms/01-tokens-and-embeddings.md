@@ -58,7 +58,7 @@ The usual measure is **cosine similarity**, which compares the direction two emb
 - close to **0**: unrelated
 - below **0**: pointing in opposite directions
 
-This powers **semantic search**. Search for "money back" and find a page titled "refund policy", with no words in common. You'll use it in [RAG](../06-using-llms/02-rag.md).
+This powers **semantic search**. Search for "money back" and find a page titled "refund policy", with no words in common. You'll use it in [RAG](../06-using-llms/03-rag.md).
 
 ## Word order
 

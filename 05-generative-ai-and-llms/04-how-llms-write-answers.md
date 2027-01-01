@@ -58,7 +58,7 @@ Picture a student in an oral exam who never admits to being stuck. Most answers 
 
 | Approach | Why it helps |
 | --- | --- |
-| Give it the source text ([RAG](../06-using-llms/02-rag.md)) | It can read instead of recall |
+| Give it the source text ([RAG](../06-using-llms/03-rag.md)) | It can read instead of recall |
 | Give it tools, such as search or a calculator | It can check instead of guess |
 | Say that "I don't know" is acceptable | Removes the pressure to guess |
 | Ask for quotes from the source | Makes checking quick |

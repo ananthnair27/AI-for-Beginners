@@ -79,4 +79,4 @@ Use code checks wherever you can, an LLM judge where you can't, and people to ch
 
 ---
 
-**Next:** [section 7. RAG in depth](../07-rag/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [AI cloud platforms](08-cloud-ai-platforms.md) · [Section overview](README.md) · [Home](../README.md)

@@ -31,7 +31,7 @@ The weak point is labeling, which is slow and expensive, and carries the biases 
 
 There are no labels. The machine looks for structure:
 
-- **Clustering** groups similar items. *K-means* places a number of center points, assigns each item to the nearest, moves the centres, and repeats.
+- **Clustering** groups similar items. *K-means* places a number of center points, assigns each item to the nearest, moves the centers, and repeats.
 - **Dimensionality reduction** squeezes many columns into a few while keeping most of the information. *PCA* is the classic method.
 - **Anomaly detection** finds what doesn't fit, such as a strange login.
 

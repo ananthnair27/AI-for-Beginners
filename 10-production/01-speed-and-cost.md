@@ -48,7 +48,7 @@ Roughly in the order to try them:
 | **Run steps in parallel** | Cuts waiting, not cost |
 | **Stream** | Shows text as it's written. Nothing is faster, but it feels faster |
 | **Batch jobs** | Many providers give a discount if you can wait |
-| **Set limits** | Maximum steps, tokens and money per task |
+| **Set limits** | Maximum steps, tokens and money per task. See [the next lesson](02-cost-control-and-budgets.md) |
 
 ## If you run your own model
 
@@ -69,4 +69,4 @@ An API is the simplest start. Running your own makes sense for privacy, control,
 
 ---
 
-**Next:** [Monitoring and tracing](02-monitoring-and-tracing.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Cost control and budgets](02-cost-control-and-budgets.md) · [Section overview](README.md) · [Home](../README.md)

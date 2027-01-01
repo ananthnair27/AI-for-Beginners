@@ -53,7 +53,7 @@ Not every image generator uses diffusion. Some models generate images as a seque
 
 - **Reading mistakes.** Vision models can misread small text, count wrongly, or mix up left and right. Check numbers taken from a chart.
 - **Deepfakes.** Realistic fake images, voices and videos are easy to produce. Get consent before using a real person's likeness, and label generated media.
-- **Hidden instructions.** An image can contain text meant to manipulate a model. This matters once an agent can act on what it sees. See [security](../10-production/03-security-and-guardrails.md).
+- **Hidden instructions.** An image can contain text meant to manipulate a model. This matters once an agent can act on what it sees. See [security](../10-production/04-security-and-guardrails.md).
 
 ## Key points
 

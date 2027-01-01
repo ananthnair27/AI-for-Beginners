@@ -56,7 +56,7 @@ A large network can memorize its training data. Common countermeasures:
 
 You rarely need to start from nothing. A network trained on millions of photos already knows edges, textures and shapes. Keep that knowledge and retrain the last part for your job, and a few hundred images may be enough.
 
-Someone who plays the piano picks up the organ faster than a beginner. This is also exactly how people adapt LLMs, which we return to in [fine-tuning](../06-using-llms/03-fine-tuning.md).
+Someone who plays the piano picks up the organ faster than a beginner. This is also exactly how people adapt LLMs, which we return to in [fine-tuning](../06-using-llms/04-fine-tuning.md).
 
 ## Key points
 
