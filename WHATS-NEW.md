@@ -2,6 +2,15 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: sixth update
+
+- New section on **[MLOps and the AI platform](14-mlops-and-the-ai-platform/README.md)**: the architecture of training and inference, MLflow, Kubeflow, and one model followed through all of it.
+- **Observability in depth** there: OpenTelemetry, Prometheus, Grafana, Jaeger, Langfuse, and twenty rules of good practice.
+- **The LLM gateway**, with responsible AI checks, LiteLLM, NeMo Guardrails, and an overview of NVIDIA NeMo.
+- New section on **[interviews at big tech level](15-big-tech-interviews/README.md)**: a method for system design, nine worked designs, estimating, ML coding, depth questions, and a plan for eight weeks.
+- **[Labs](labs/README.md)** that you can run without an API key, three new examples, and 201 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: fifth update
 
 - **Deeper lessons in the older sections:** 18 new ones in sections 1, 2, 4, 5, 6 and 9. Nothing was renumbered.
@@ -61,6 +70,13 @@ These move fastest, so look at them first when updating.
 | Attention variants in new models | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) | January 2027 |
 | What providers enforce in schemas | [Structured output](06-using-llms/09-structured-output.md) | January 2027 |
 | Models for tables | [Trees, forests and boosting](02-machine-learning/07-trees-and-boosting.md) | January 2027 |
+| Kubeflow's parts and versions | [Kubeflow](14-mlops-and-the-ai-platform/05-kubeflow.md) | January 2027 |
+| MLflow features | [MLflow](14-mlops-and-the-ai-platform/04-mlflow.md) | January 2027 |
+| LLM serving on Kubernetes: KServe, llm-d | [Inference](14-mlops-and-the-ai-platform/03-inference-architecture.md) | January 2027 |
+| Versions in the labs | [Labs](labs/README.md) | January 2027 |
+| LiteLLM settings and security news | [The LLM gateway](14-mlops-and-the-ai-platform/10-llm-gateway.md) | January 2027 |
+| NeMo's parts, and NeMo Guardrails classes | [Responsible AI and NeMo](14-mlops-and-the-ai-platform/11-responsible-ai-and-nemo.md) | January 2027 |
+| Interview formats | [How these interviews work](15-big-tech-interviews/01-how-these-interviews-work.md) | January 2027 |
 | The meaning of "harness" | [What people mean by "harness"](08-agentic-ai/06-the-harness.md) | January 2027 |
 | Which models to fine-tune, and which services offer it | [How to fine-tune](06-using-llms/05-how-to-fine-tune.md) | January 2027 |
 | Foundry, Bedrock and Google's platform: names and parts | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) | January 2027 |

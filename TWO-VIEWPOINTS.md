@@ -118,6 +118,7 @@ The cure for both is **self-service with limits built in**. Developers help them
 | 11. Guardrails and security | [Two viewpoints](11-guardrails-and-security/two-viewpoints.md) |
 | 12. SRE for AI | [Two viewpoints](12-sre-for-ai/two-viewpoints.md) |
 | 13. Responsible AI | [Two viewpoints](13-responsible-ai/two-viewpoints.md) |
+| 14. MLOps and the AI platform | [Two viewpoints](14-mlops-and-the-ai-platform/two-viewpoints.md) |
 
 Also read [what people mean by "harness"](08-agentic-ai/06-the-harness.md), where the two viewpoints meet most closely.
 

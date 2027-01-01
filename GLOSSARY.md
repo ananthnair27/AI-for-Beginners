@@ -13,6 +13,7 @@ One line per term, with a link to the lesson that explains it.
 | **Agentic RAG** | RAG in which the model decides when and what to search | [Advanced patterns](07-rag/03-advanced-patterns.md) |
 | **AGI (artificial general intelligence)** | AI able to do most intellectual tasks a person can. There is no agreed definition | [What is AI?](01-the-big-picture/01-what-is-ai.md) |
 | **AI winter** | A period when interest and money for AI dried up | [A short history of AI](01-the-big-picture/08-a-short-history.md) |
+| **Alias (model)** | A movable name, such as "champion", that points to one version of a model | [MLflow: the lab notebook](14-mlops-and-the-ai-platform/04-mlflow.md) |
 | **Amazon Bedrock** | Amazon's platform for using many AI models and running agents | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) |
 | **Approximate nearest neighbor (ANN)** | Finding very similar vectors quickly, with a small chance of missing the best | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
 | **Artificial intelligence (AI)** | Machines doing things that seem to need intelligence | [What is AI?](01-the-big-picture/01-what-is-ai.md) |
@@ -34,6 +35,7 @@ One line per term, with a link to the lesson that explains it.
 | **Burn rate** | How fast an error budget is being used up | [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md) |
 | **Calibration** | Whether a model's stated confidence matches reality | [Metrics in depth](02-machine-learning/05-metrics-in-depth.md) |
 | **Canary release** | Giving a change to a few users first | [Changing things safely](12-sre-for-ai/04-changing-things-safely.md) |
+| **Cardinality** | How many different series a metric has. Too many bring Prometheus down | [Prometheus and Grafana](14-mlops-and-the-ai-platform/08-prometheus-and-grafana.md) |
 | **Cascade** | Trying a small model first, and a larger one only if a check fails | [Building an LLM application](06-using-llms/10-building-an-llm-application.md) |
 | **CDC (change data capture)** | Copying each change in a database as it happens | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | **Chain of thought** | Working through the steps before answering | [Prompting](06-using-llms/01-prompting.md) |
@@ -46,13 +48,17 @@ One line per term, with a link to the lesson that explains it.
 | **Client-side tool** | A tool that your own code runs when the model asks | [Server-side and client-side agents](08-agentic-ai/09-server-side-and-client-side-agents.md) |
 | **CNN (convolutional neural network)** | A network that slides small filters across an image | [Types of network](04-deep-learning/03-types-of-network.md) |
 | **Cohen's kappa** | Agreement between two graders, after removing luck | [Is the difference real?](09-evaluation/07-is-the-difference-real.md) |
+| **Colang** | The small language in which NeMo Guardrails rules are written | [Responsible AI in the gateway, and NVIDIA NeMo](14-mlops-and-the-ai-platform/11-responsible-ai-and-nemo.md) |
 | **Cold start** | The wait while a new copy of a model loads | [Capacity and GPUs](12-sre-for-ai/05-capacity-and-gpus.md) |
+| **Collector (OpenTelemetry)** | Receives traces and metrics, cleans them, and passes them on | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
 | **Constrained decoding** | Blocking every token that would break a required format | [Structured output: answers a program can use](06-using-llms/09-structured-output.md) |
 | **Container** | A program packed with everything it needs, so it runs the same anywhere | [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md) |
 | **Contamination** | Test questions that slipped into the training data | [Preparing training data](03-data-engineering/11-preparing-training-data.md) |
 | **Context engineering** | Choosing what information the model sees at each step | [Memory and context](08-agentic-ai/03-memory-and-context.md) |
+| **Context propagation** | Passing a trace's number along with each call, so the trace stays whole | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
 | **Context window** | Everything a model can see at once, measured in tokens | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
 | **Contextual retrieval** | Adding a short explanation to each chunk before indexing it | [Preparing documents](07-rag/01-preparing-documents.md) |
+| **Continuous training** | Making new models automatically when data or quality changes | [What is MLOps?](14-mlops-and-the-ai-platform/01-what-is-mlops.md) |
 | **Cosine similarity** | A measure of how closely two embeddings point the same way | [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md) |
 | **Cost per successful task** | Total cost divided by the tasks that really worked | [Cost control and budgets](10-production/02-cost-control-and-budgets.md) |
 | **CPU** | The general-purpose chip in every computer | [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md) |
@@ -62,6 +68,7 @@ One line per term, with a link to the lesson that explains it.
 | **Data catalog** | A searchable inventory of an organization's data | [Quality, lineage and governance](03-data-engineering/06-quality-lineage-and-governance.md) |
 | **Data contract** | An agreed promise about a dataset's structure, meaning and freshness | [Quality, lineage and governance](03-data-engineering/06-quality-lineage-and-governance.md) |
 | **Data engineering** | Collecting, moving, cleaning and looking after data | [Why data matters](03-data-engineering/01-why-data-matters.md) |
+| **Data flywheel** | Use brings data, and data brings a better model | [Responsible AI in the gateway, and NVIDIA NeMo](14-mlops-and-the-ai-platform/11-responsible-ai-and-nemo.md) |
 | **Data freshness** | How up to date data is | [Quality, lineage and governance](03-data-engineering/06-quality-lineage-and-governance.md) |
 | **Data governance** | The rules and roles for using data well and safely | [Quality, lineage and governance](03-data-engineering/06-quality-lineage-and-governance.md) |
 | **Data lake** | Cheap storage for raw files of any kind | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
@@ -96,14 +103,17 @@ One line per term, with a link to the lesson that explains it.
 | **FinOps** | The team habit of watching and managing cloud costs | [Cost control and budgets](10-production/02-cost-control-and-budgets.md) |
 | **Foundation model** | A large, broadly trained model that can be adapted to many tasks | [What is generative AI?](01-the-big-picture/04-what-is-generative-ai.md) |
 | **FSDP** | Spreading a model's weights and training memory over several GPUs | [Training on many GPUs](04-deep-learning/06-training-on-many-gpus.md) |
+| **Gang scheduling** | A job starts only when all its workers can start | [The architecture of training](14-mlops-and-the-ai-platform/02-training-architecture.md) |
 | **Gateway (AI)** | One door for all model or tool calls, used for limits, logs and keys | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
 | **Gemini Enterprise Agent Platform** | Google Cloud's AI platform, formerly Vertex AI | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) |
 | **Generative AI (GenAI)** | AI that creates new content | [What is generative AI?](01-the-big-picture/04-what-is-generative-ai.md) |
 | **Golden path** | The easy, supported way to do a common task in a company | [The two viewpoints](TWO-VIEWPOINTS.md) |
+| **Goodput** | The share of time in which a training job makes progress that's kept | [The architecture of training](14-mlops-and-the-ai-platform/02-training-architecture.md) |
 | **GPU** | A chip that does thousands of simple calculations at once | [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md) |
 | **Gradient accumulation** | Adding up several small batches before one update | [Training in practice](04-deep-learning/05-training-in-practice.md) |
 | **Gradient boosting** | Growing trees in turn, each repairing the errors of the earlier ones | [Trees, forests and boosting](02-machine-learning/07-trees-and-boosting.md) |
 | **Gradient descent** | Improving a model with small steps that reduce the loss | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
+| **Grafana** | Draws dashboards from Prometheus and other sources | [Prometheus and Grafana](14-mlops-and-the-ai-platform/08-prometheus-and-grafana.md) |
 | **GraphRAG** | RAG that uses a map of connected people, things and events | [Advanced patterns](07-rag/03-advanced-patterns.md) |
 | **Groundedness** | Whether an answer is supported by the sources given. Another word for faithfulness | [Input and output checks](11-guardrails-and-security/04-input-and-output-checks.md) |
 | **Grouped-query attention (GQA)** | Several query heads share one set of keys and values, to save memory | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
@@ -122,8 +132,12 @@ One line per term, with a link to the lesson that explains it.
 | **Incident** | A problem serious enough to need an organized response | [Incidents](12-sre-for-ai/06-incidents.md) |
 | **Indirect prompt injection** | Hidden instructions in something the AI reads | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **Inference** | Using a trained model | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
+| **Jaeger** | Stores and shows traces of any software | [Jaeger and Langfuse: two ways to see a request](14-mlops-and-the-ai-platform/09-jaeger-and-langfuse.md) |
 | **Jailbreak** | Talking a model out of its safety rules | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **Kafka** | A widely used log for streaming events | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
+| **Katib** | Kubeflow's tool for trying many settings automatically | [Kubeflow: the workshop](14-mlops-and-the-ai-platform/05-kubeflow.md) |
+| **KServe** | Turns a model into an API on Kubernetes | [Kubeflow: the workshop](14-mlops-and-the-ai-platform/05-kubeflow.md) |
+| **Kubeflow** | Open source tools that run machine learning on Kubernetes | [Kubeflow: the workshop](14-mlops-and-the-ai-platform/05-kubeflow.md) |
 | **Kubernetes (K8s)** | Software that keeps many containers running, and adds or removes copies | [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md) |
 | **KV cache** | Saved attention work, so the model doesn't reread everything for each token | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
 | **Label** | The correct answer attached to a training example | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
@@ -137,6 +151,8 @@ One line per term, with a link to the lesson that explains it.
 | **Little's law** | Requests in progress = arrivals per second × seconds each | [Capacity and GPUs](12-sre-for-ai/05-capacity-and-gpus.md) |
 | **LLM (large language model)** | A foundation model trained mainly on text | [What is generative AI?](01-the-big-picture/04-what-is-generative-ai.md) |
 | **LLM as a judge** | Using a model to grade another model's answers | [LLM as a judge](09-evaluation/03-llm-as-a-judge.md) |
+| **LLM gateway** | One door between all applications and all models | [The LLM gateway](14-mlops-and-the-ai-platform/10-llm-gateway.md) |
+| **LLMOps** | MLOps for systems built on language models | [What is MLOps?](14-mlops-and-the-ai-platform/01-what-is-mlops.md) |
 | **LoRA** | Fine-tuning that trains a small add-on and leaves the model frozen | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **Loss** | A number that says how wrong a model is | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
 | **Machine learning (ML)** | Building AI that finds its own rules from data | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
@@ -145,17 +161,21 @@ One line per term, with a link to the lesson that explains it.
 | **Microsoft Foundry** | Microsoft's platform for AI models and agents, formerly Azure AI Foundry | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) |
 | **Mixed precision** | Using small number formats where possible, and exact ones where needed | [Training in practice](04-deep-learning/05-training-in-practice.md) |
 | **Mixture of experts** | A model design that uses only some of its parts for each token | [Transformers and attention](05-generative-ai-and-llms/02-transformers-and-attention.md) |
+| **MLflow** | Records experiments and knows which model version is live | [MLflow: the lab notebook](14-mlops-and-the-ai-platform/04-mlflow.md) |
 | **MLOps** | The habits and tools for running ML reliably | [Comparing models fairly](02-machine-learning/06-comparing-models-fairly.md) |
 | **Model** | What training produces: the learned rules | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
+| **Model registry** | The list of model versions, with the one that's in use | [MLflow: the lab notebook](14-mlops-and-the-ai-platform/04-mlflow.md) |
 | **Model routing** | Sending each request to the cheapest model that can handle it | [Building an LLM application](06-using-llms/10-building-an-llm-application.md) |
 | **MRR (mean reciprocal rank)** | How near the top the first good result is, on average | [RAG metrics](07-rag/04-rag-metrics.md) |
 | **Multi-head attention** | Several attention calculations side by side, each looking for something different | [The paper: "Attention Is All You Need"](05-generative-ai-and-llms/06-attention-is-all-you-need.md) |
 | **Multimodal** | Able to handle more than one kind of information, such as text and images | [Images and multimodal models](05-generative-ai-and-llms/05-images-and-multimodal.md) |
 | **nDCG** | A ranking score that rewards good results near the top | [RAG metrics](07-rag/04-rag-metrics.md) |
+| **NeMo** | NVIDIA's family of tools for building models and agents | [Responsible AI in the gateway, and NVIDIA NeMo](14-mlops-and-the-ai-platform/11-responsible-ai-and-nemo.md) |
 | **Neural network** | Layers of simple connected units that learn from data | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
 | **NPU** | A small, low-power AI chip in phones and laptops | [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md) |
 | **OLTP / OLAP** | Everyday transactions, and large-scale analysis | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
 | **One-hot encoding** | One yes or no column for each category | [Preparing the columns](02-machine-learning/08-preparing-the-columns.md) |
+| **OpenTelemetry** | The open standard for traces, metrics and logs | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
 | **Orchestrator (data)** | Software that runs pipeline steps in order and retries failures | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | **Over-refusal** | Blocking or declining good requests | [Tools and measuring](11-guardrails-and-security/08-tools-and-measuring.md) |
 | **Overfitting** | Memorizing the training data instead of learning the pattern | [Is the model any good?](02-machine-learning/04-evaluating-models.md) |
@@ -171,9 +191,12 @@ One line per term, with a link to the lesson that explains it.
 | **Postmortem** | A review after an incident, without blame | [Incidents](12-sre-for-ai/06-incidents.md) |
 | **Pre-training** | The first, largest stage of training, on broad data | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
 | **Precision** | Of the items flagged, the share that were right | [Is the model any good?](02-machine-learning/04-evaluating-models.md) |
+| **Prefill and decode** | Reading the prompt, and writing the answer | [The architecture of inference](14-mlops-and-the-ai-platform/03-inference-architecture.md) |
+| **Prometheus** | Collects numbers from services and evaluates alert rules | [Prometheus and Grafana](14-mlops-and-the-ai-platform/08-prometheus-and-grafana.md) |
 | **Prompt** | The input you give a model | [Prompting](06-using-llms/01-prompting.md) |
 | **Prompt chaining** | Splitting a job into prompts that feed one another | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) |
 | **Prompt injection** | Text that tricks a model into following an attacker's instructions | [Why AI needs guardrails](11-guardrails-and-security/01-why-ai-needs-guardrails.md) |
+| **PromQL** | The language for asking Prometheus questions | [Prometheus and Grafana](14-mlops-and-the-ai-platform/08-prometheus-and-grafana.md) |
 | **PSI (population stability index)** | A number for how far data has shifted | [Watching data for AI](03-data-engineering/12-watching-data-for-ai.md) |
 | **Quantization** | Storing numbers with fewer bits to save memory | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **Quarantine** | A place for bad records, so they don't spread and aren't lost | [Pipelines for RAG and agents](03-data-engineering/10-pipelines-for-rag-and-agents.md) |
@@ -205,6 +228,7 @@ One line per term, with a link to the lesson that explains it.
 | **Semantic similarity** | How close two texts are in meaning | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
 | **Server-side tool** | A tool that the model provider runs for you | [Server-side and client-side agents](08-agentic-ai/09-server-side-and-client-side-agents.md) |
 | **SFT (supervised fine-tuning)** | Fine-tuning on questions with ideal answers | [How to fine-tune, step by step](06-using-llms/05-how-to-fine-tune.md) |
+| **Shadow deployment** | A new model gets a copy of real traffic, and nobody sees its answers | [The architecture of inference](14-mlops-and-the-ai-platform/03-inference-architecture.md) |
 | **Simulated user** | An LLM that plays a customer, to test a system over several turns | [Conversations and live traffic](09-evaluation/08-conversations-and-live-traffic.md) |
 | **Skill** | A folder of instructions an agent loads when a task needs it | [Tools and MCP](08-agentic-ai/02-tools-and-mcp.md) |
 | **SLI, SLO, SLA** | What you measure, the target you set, the promise in a contract | [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md) |
@@ -221,6 +245,7 @@ One line per term, with a link to the lesson that explains it.
 | **Synthetic data** | Made-up data that resembles the real thing | [Data for AI](03-data-engineering/09-data-for-ai.md) |
 | **System prompt** | Standing instructions for a whole conversation | [Prompting](06-using-llms/01-prompting.md) |
 | **Table format** | The layer that turns files into a proper table, such as Iceberg or Delta Lake | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
+| **Tail sampling** | Deciding which traces to keep after they're complete | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
 | **Temperature** | How adventurous a model is when choosing the next token | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
 | **Tensor parallelism** | Each layer's grid of numbers is split over several GPUs | [Training on many GPUs](04-deep-learning/06-training-on-many-gpus.md) |
 | **Text-to-SQL** | Having a model write a database query from a question | [Advanced patterns](07-rag/03-advanced-patterns.md) |
@@ -240,6 +265,7 @@ One line per term, with a link to the lesson that explains it.
 | **Uplift modeling** | Predicting the effect of an action, and not just the outcome | [A project, start to finish](02-machine-learning/09-a-project-start-to-finish.md) |
 | **Vanishing gradient** | The learning signal fading away in the early layers of a deep network | [How a network learns](04-deep-learning/02-how-networks-learn.md) |
 | **Vector database** | A store that quickly finds embeddings close to a given one | [Retrieval-augmented generation (RAG)](06-using-llms/03-rag.md) |
+| **Virtual key** | A key for one team that hides the provider's real key | [The LLM gateway](14-mlops-and-the-ai-platform/10-llm-gateway.md) |
 | **Warmup** | Starting training with small, growing steps | [Training in practice](04-deep-learning/05-training-in-practice.md) |
 | **Watermark (streaming)** | An estimate that all data up to a certain time has arrived | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | **Weight** | A parameter that says how much an input matters | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |

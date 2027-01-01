@@ -1,0 +1,31 @@
+# The collector receives traces, cleans them, and passes them on.
+# Applications only know the collector, so you can change the tools behind it.
+receivers:
+  otlp:
+    protocols:
+      http: {endpoint: "0.0.0.0:4318"}
+
+processors:
+  memory_limiter: {check_interval: 1s, limit_mib: 256}
+  attributes/private:                 # remove what should never be stored
+    actions:
+      - {key: user.email, action: delete}
+      - {key: gen_ai.input.messages, action: delete}
+  tail_sampling:                      # decide after the whole trace has arrived
+    decision_wait: 5s
+    policies:
+      - {name: errors, type: status_code, status_code: {status_codes: [ERROR]}}
+      - {name: slow, type: latency, latency: {threshold_ms: 1000}}
+      - {name: a-few-normal-ones, type: probabilistic, probabilistic: {sampling_percentage: 10}}
+
+exporters:
+  otlp_grpc/jaeger:
+    endpoint: jaeger:4317
+    tls: {insecure: true}
+
+service:
+  pipelines:
+    traces:
+      receivers: [otlp]
+      processors: [memory_limiter, attributes/private, tail_sampling]
+      exporters: [otlp_grpc/jaeger]

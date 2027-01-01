@@ -79,6 +79,8 @@ Put a price on each mistake. If a missed attack costs about $500 and annoying a 
 
 > **Changing quickly.** *Checked January 2027, using [this comparison](https://resources.rework.com/tools/ai-data-infra/best-ai-guardrails-tools-2026).* Security companies are buying guardrail startups: Lakera joined Check Point, for example. **LLM Guard**, recommended in many older articles, is archived.
 
+To see NeMo Guardrails and a gateway check at work, go to [Responsible AI in the gateway](../14-mlops-and-the-ai-platform/11-responsible-ai-and-nemo.md).
+
 ### How to choose
 
 - **Already on one cloud?** Try its service first. It's one setting away.

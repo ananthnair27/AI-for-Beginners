@@ -51,6 +51,13 @@ A short list on purpose. Each one is worth the time.
 - [Fundamentals of Data Engineering](https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/), by Joe Reis and Matt Housley: a book that teaches the ideas and not one tool.
 - [Data Engineering Zoomcamp](https://github.com/DataTalksClub/data-engineering-zoomcamp): a free, hands-on course.
 
+## MLOps, platforms and observability
+
+- [MLOps: continuous delivery and automation pipelines, by Google](https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning): the source of the three levels.
+- [MLflow](https://mlflow.org/docs/latest/) and [Kubeflow](https://www.kubeflow.org/docs/): official documentation.
+- [OpenTelemetry](https://opentelemetry.io/docs/), [Prometheus](https://prometheus.io/docs/introduction/overview/) and [Jaeger](https://www.jaegertracing.io/docs/): clear, free, and worth reading from the start.
+- [vLLM](https://docs.vllm.ai/en/latest/): how modern LLM serving works, from the people who build it.
+
 ## Evaluation and RAG
 
 - [Contextual retrieval](https://www.anthropic.com/engineering/contextual-retrieval): a clear write-up with measured results.

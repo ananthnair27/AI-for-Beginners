@@ -1,0 +1,13 @@
+# NeMo Guardrails reads this folder: config.yml, the *.co files, and actions.py.
+# These rails are plain Python, so they're quick, free, and need no API key.
+# To add a model and its rails, see the lesson.
+models: []
+rails:
+  input:
+    flows:
+      - block attacks
+      - stay on topic
+      - hide personal data
+  output:
+    flows:
+      - check promises

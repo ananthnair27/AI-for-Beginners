@@ -1,0 +1,15 @@
+# Adds Langfuse next to Jaeger. Load it together with collector.yaml:
+#   --config=/etc/collector.yaml --config=/etc/collector-langfuse.yaml
+# Lists are replaced, not merged, so every exporter is named again below.
+exporters:
+  otlp_http/langfuse:
+    endpoint: ${env:LANGFUSE_HOST}/api/public/otel
+    headers:
+      Authorization: "Bearer ${env:LANGFUSE_SECRET_KEY}"
+      langfuse-project-id: ${env:LANGFUSE_PROJECT_ID}
+      x-langfuse-ingestion-version: "4"
+
+service:
+  pipelines:
+    traces:
+      exporters: [otlp_grpc/jaeger, otlp_http/langfuse]

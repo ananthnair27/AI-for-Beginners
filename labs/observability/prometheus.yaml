@@ -1,0 +1,8 @@
+global:
+  scrape_interval: 5s          # 15 to 60 seconds is normal. Short here, so you see results sooner
+  evaluation_interval: 5s
+rule_files: [alerts.yaml]
+scrape_configs:
+  - job_name: assistant
+    static_configs:
+      - targets: ["app:8000"]

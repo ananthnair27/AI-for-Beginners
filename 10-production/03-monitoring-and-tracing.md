@@ -72,6 +72,10 @@ graph LR
 
 Reading twenty real traces by hand will often teach you more than a dashboard.
 
+## Want to build it?
+
+[Section 14](../14-mlops-and-the-ai-platform/07-observability-foundations.md) goes deeper, with Prometheus, Grafana, Jaeger and Langfuse, and a [stack you can run](../labs/README.md) on your own computer.
+
 ## Key points
 
 - For agents, trace everything from day one.

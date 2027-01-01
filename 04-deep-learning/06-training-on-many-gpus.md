@@ -105,6 +105,8 @@ cost = GPUs × hours × price per hour ÷ share of time well used
 
 Add failed attempts. Most projects spend more on experiments than on the final run. Before you start, answer: what will we do if it's no better than the model we could have downloaded?
 
+For the system around the training job, see [The architecture of training](../14-mlops-and-the-ai-platform/02-training-architecture.md).
+
 ## Key points
 
 - Training needs about 16 bytes per parameter, against 2 for using it.

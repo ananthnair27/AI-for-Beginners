@@ -1,0 +1,32 @@
+groups:
+  - name: assistant
+    rules:
+      # Calculated once and stored, so dashboards stay quick
+      - record: assistant:quality:ratio_10m
+        expr: |
+          sum(rate(assistant_answers_checked_total{result="pass"}[10m]))
+            / sum(rate(assistant_answers_checked_total[10m]))
+
+      - alert: AnswersGettingWorse
+        expr: assistant:quality:ratio_10m < 0.90
+        for: 5m
+        labels: {severity: page}
+        annotations:
+          summary: "Only {{ $value | humanizePercentage }} of checked answers pass"
+          runbook: "https://wiki.example/runbooks/assistant-quality"
+
+      - alert: SlowAnswers
+        expr: |
+          histogram_quantile(0.95,
+            sum by (le) (rate(assistant_request_seconds_bucket[5m]))) > 2
+        for: 5m
+        labels: {severity: ticket}
+        annotations:
+          summary: "P95 is {{ $value | humanizeDuration }}"
+
+      - alert: AssistantIsGone
+        expr: up{job="assistant"} == 0
+        for: 1m
+        labels: {severity: page}
+        annotations:
+          summary: "Prometheus can't reach the assistant"
