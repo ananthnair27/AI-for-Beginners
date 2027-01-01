@@ -115,4 +115,4 @@ Kubernetes solves the problems of scale, and brings its own: much to learn, and 
 
 ---
 
-**Next:** [section 11. Responsible AI](../11-responsible-ai/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [section 11. Guardrails and security](../11-guardrails-and-security/README.md) · [Section overview](README.md) · [Home](../README.md)

@@ -52,6 +52,21 @@ Compare the **cost of finishing your job**, and not the price per hour or the pe
 
 Recall that [a neuron](01-neurons-and-layers.md) multiplies inputs by weights and adds them up. Do that for a whole layer and you have a matrix multiplication. Each output can be computed without waiting for the others, so all of them can run side by side.
 
+This is the difference in picture form:
+
+```mermaid
+graph LR
+    subgraph G["GPU: many at once"]
+        G1["Task 1"]
+        G2["Task 2"]
+        G3["Task 3"]
+        G4["Task 4, and thousands more"]
+    end
+    subgraph C["CPU: a few, one after another"]
+        C1["Task 1"] --> C2["Task 2"] --> C3["Task 3"]
+    end
+```
+
 ## Memory is often the real limit
 
 A model has to fit in the GPU's own fast memory. The arithmetic is simple:

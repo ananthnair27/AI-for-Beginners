@@ -9,20 +9,11 @@ A demo has to work once. A product has to work on a bad day, for strangers, at a
 1. [Speed and cost](01-speed-and-cost.md)
 2. [Cost control and budgets](02-cost-control-and-budgets.md)
 3. [Monitoring and tracing](03-monitoring-and-tracing.md)
-4. [Security and guardrails](04-security-and-guardrails.md)
-5. [Containers and Kubernetes](05-containers-and-kubernetes.md)
+4. [Containers and Kubernetes](04-containers-and-kubernetes.md)
+
+Security has [a section of its own](../11-guardrails-and-security/README.md), and so does [reliability](../12-sre-for-ai/README.md).
 
 ## Check yourself
-
-<details><summary>What is prompt injection?</summary>
-
-Text that tricks a model into following an attacker's instructions instead of yours. It can come directly from a user, or hide in a web page, email or document that the agent reads.
-</details>
-
-<details><summary>Can a strong system prompt prevent prompt injection?</summary>
-
-No. It helps a little. Reliable protection comes from limiting what the system can do even if the model is fooled.
-</details>
 
 <details><summary>Does batching requests together make each one faster?</summary>
 
@@ -38,3 +29,11 @@ An alert tells you after the money is spent, and someone has to be awake to reac
 
 It starts a fresh copy to get back to the number you asked for. Anything saved only inside the old one is lost.
 </details>
+
+## How is it built?
+
+[Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.
+
+## Going to an interview?
+
+Try the [interview questions for this section](interview-questions.md). They go further than the ones above.

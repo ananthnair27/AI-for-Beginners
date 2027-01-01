@@ -44,3 +44,11 @@ BLEU counts shared word sequences. A summary can share many words and get a key 
 
 Compare its grades with those of people on a sample, and check that they agree often enough for your purpose.
 </details>
+
+## How is it built?
+
+[Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.
+
+## Going to an interview?
+
+Try the [interview questions for this section](interview-questions.md). They go further than the ones above.

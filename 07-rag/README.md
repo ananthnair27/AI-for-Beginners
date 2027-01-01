@@ -10,7 +10,8 @@ You know [the basic idea](../06-using-llms/03-rag.md): find the right passages, 
 2. [Finding the right passages](02-finding-the-right-passages.md): keyword, meaning, hybrid, reranking
 3. [Advanced patterns](03-advanced-patterns.md): agentic RAG, graphs, images, long context
 4. [RAG metrics](04-rag-metrics.md): measuring each half separately
-5. [Running and fixing RAG](05-running-and-fixing-rag.md): what goes wrong, and what to do first
+5. [Ragas, hands on](05-ragas-hands-on.md): scoring your system with a popular library
+6. [Running and fixing RAG](06-running-and-fixing-rag.md): what goes wrong, and what to do first
 
 ## Is RAG still needed, now that models read so much?
 
@@ -37,3 +38,11 @@ Yes. If the retrieved document is out of date, the model can repeat it faithfull
 
 It rereads the first results, each one together with the question, and puts the best on top. It's more accurate than the first search and too slow to run on everything.
 </details>
+
+## How is it built?
+
+[Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.
+
+## Going to an interview?
+
+Try the [interview questions for this section](interview-questions.md). They go further than the ones above.

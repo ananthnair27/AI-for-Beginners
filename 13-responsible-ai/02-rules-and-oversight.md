@@ -50,7 +50,7 @@ graph TD
     C -->|No| E["Automatic, with regular spot checks"]
 ```
 
-[Human in, on and out of the loop](../08-agentic-ai/09-human-in-the-loop.md) shows how to build each one into an agent.
+[Human in, on and out of the loop](../08-agentic-ai/10-human-in-the-loop.md) shows how to build each one into an agent.
 
 ### Making oversight real
 
@@ -83,4 +83,4 @@ A light record is enough for most projects:
 
 ---
 
-**That's the whole path.** Try the [first project](../08-agentic-ai/10-building-your-first-agent.md), or see [AI right now](../AI-RIGHT-NOW.md). · [Section overview](README.md) · [Home](../README.md)
+**That's the whole path.** Try the [first project](../08-agentic-ai/11-building-your-first-agent.md), or see [AI right now](../AI-RIGHT-NOW.md). · [Section overview](README.md) · [Home](../README.md)

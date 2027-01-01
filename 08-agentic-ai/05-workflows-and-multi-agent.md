@@ -90,4 +90,4 @@ graph TD
 
 ---
 
-**Next:** [Agent frameworks](06-agent-frameworks.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [What people mean by "harness"](06-the-harness.md) · [Section overview](README.md) · [Home](../README.md)

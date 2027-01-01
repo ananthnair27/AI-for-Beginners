@@ -71,3 +71,11 @@ Whether the right passage was retrieved. If it wasn't, no prompt or better model
 
 Leaderboards measure general tasks, and some test questions leak into training data. Only a test on your own examples shows how it does on your job.
 </details>
+
+## How is it built?
+
+[Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.
+
+## Going to an interview?
+
+Try the [interview questions for this section](interview-questions.md). They go further than the ones above.

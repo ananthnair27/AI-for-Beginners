@@ -73,7 +73,8 @@ Including dates lets the model prefer the newer source.
 
 - **Permissions at search time.** Filter by what *this user* may see, on every query. Leaving it to the model ("don't reveal confidential documents") isn't security.
 - **Keep permissions in sync.** When someone loses access to a file, the index must know.
-- **Documents can attack.** A file may contain hidden instructions. See [prompt injection](../10-production/04-security-and-guardrails.md).
+- **Documents can attack.** A file may contain hidden instructions. See [prompt injection](../11-guardrails-and-security/01-why-ai-needs-guardrails.md).
+- **Keep it to its sources and its job.** See [staying on topic](../11-guardrails-and-security/05-staying-on-topic.md).
 - **Embeddings aren't anonymous.** Some of the original text can be recovered from them, so protect the vector store like the documents.
 
 ## Keeping it fast and affordable

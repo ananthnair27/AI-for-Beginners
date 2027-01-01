@@ -38,7 +38,7 @@ MCP (agents to tools) and A2A (agents to agents) now both live in the [Agentic A
 
 They can look at a screen, click and type, which lets them work with software that has no API. It's slower and more fragile than a proper tool, so it's the fallback. Security matters twice as much here.
 
-*Learn the idea:* [security and guardrails](10-production/04-security-and-guardrails.md)
+*Learn the idea:* [guardrails and security](11-guardrails-and-security/README.md)
 
 ### 7. Benchmarks wore out
 

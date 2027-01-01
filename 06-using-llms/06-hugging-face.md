@@ -33,7 +33,7 @@ They're open source, and each does one job:
 | **TRL** | SFT, DPO and reinforcement training |
 | **Accelerate** | Use one GPU or many with the same code |
 | **Diffusers** | Image and video models |
-| **smolagents** | A tiny [agent framework](../08-agentic-ai/06-agent-frameworks.md) |
+| **smolagents** | A tiny [agent framework](../08-agentic-ai/07-agent-frameworks.md) |
 
 > **Changing quickly.** [Transformers version 5](https://huggingface.co/blog/transformers-v5) works with PyTorch only, dropping TensorFlow and Flax, so older tutorials may not run. *Checked January 2027.*
 

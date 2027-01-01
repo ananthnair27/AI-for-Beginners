@@ -8,6 +8,8 @@ Corrections, clearer wording and new lessons are all welcome.
 | --- | --- |
 | A correction or a newer fact | Edit the lesson, and update its *Checked* date if it has one |
 | A new term | Add it to [GLOSSARY.md](GLOSSARY.md), in alphabetical order |
+| An interview question | Add it to that section's `interview-questions.md`, with a short answer and a link to the lesson |
+| Advice on building or running something | Add it to that section's `two-viewpoints.md`, in the developer's or the platform engineer's column |
 | A good link | Add it to [RESOURCES.md](RESOURCES.md) with one line on why it's worth the time |
 | A new idea that fits an existing lesson | Add a short heading there |
 | A new idea that needs its own page | Write a new lesson |

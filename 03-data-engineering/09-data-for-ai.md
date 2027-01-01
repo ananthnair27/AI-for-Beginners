@@ -82,4 +82,4 @@ You don't need all of it perfect. Pick one use case and make *its* data good.
 
 ---
 
-**Next:** [Data terms in one place](10-data-terms.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Pipelines for RAG and agents](10-pipelines-for-rag-and-agents.md) · [Section overview](README.md) · [Home](../README.md)

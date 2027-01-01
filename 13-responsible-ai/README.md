@@ -1,4 +1,4 @@
-# 11. Responsible AI
+# 13. Responsible AI
 
 Whether you *should*, as well as whether you can. These questions apply to everything in the earlier sections, from a simple classifier to a team of agents.
 
@@ -25,3 +25,11 @@ The habit of trusting a computer's suggestion too easily, even when there are si
 
 Only if that person has the time, information and authority to say no. Otherwise it's a rubber stamp.
 </details>
+
+## How is it built?
+
+[Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.
+
+## Going to an interview?
+
+Try the [interview questions for this section](interview-questions.md). They go further than the ones above.

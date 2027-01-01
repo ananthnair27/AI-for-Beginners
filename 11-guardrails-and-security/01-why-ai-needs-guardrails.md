@@ -1,4 +1,4 @@
-# Security and guardrails
+# Why AI needs guardrails
 
 > **In one line:** Assume the model can be fooled, and build the system so that little harm is done when it is.
 
@@ -36,42 +36,30 @@ Security researcher Simon Willison calls this the *lethal trifecta*. Remove any 
 
 > **A real case.** In April 2026, a startup founder reported that a coding agent had [deleted the company's production database and its backups](https://www.forbes.com/sites/janakirammsv/2026/12/24/10-ai-trends-that-defined-2026-and-reshaped-the-tech-industry/). The access token it used had full privileges. The data was later restored. No attacker was involved, which shows that least privilege protects you from honest mistakes too.
 
-## Defend in layers
+## Two kinds of protection
 
-No single layer is enough, so use several, like a castle with a moat, a wall and a guard.
+Everything in this section falls into one of two groups:
 
-| Layer | What to do |
-| --- | --- |
-| **Least privilege** | Give each agent only the access it needs, and make it read-only where possible |
-| **Approval** | A person confirms payments, deletions, and messages to others |
-| **Sandbox** | Run generated code in an isolated space, with limited files and network |
-| **Input checks** | Screen for known attacks and off-topic requests |
-| **Output checks** | Look for private data, unsafe links, and unsupported claims |
-| **Limits** | Cap steps, spending and request rate |
-| **Identity** | Give each agent its own account and a named human owner, never a shared or personal login |
-| **Logs** | Keep a record, so that you can investigate |
+| | Persuading the model | Limiting the system |
+| --- | --- | --- |
+| **How** | Training, system prompt, filters, classifiers | Permissions, rules in code, approval, sandboxes, spending limits |
+| **Nature** | Works most of the time | Works every time, for what it covers |
+| **After the model is fooled** | May fail | Still holds |
+| **Like** | A sign that says "staff only" | A locked door |
 
-The first three are the strongest, because they hold *even when the model is fooled*.
+You need both. The sign handles the many people who mean no harm. The lock handles the few who do. The common mistake is to have ten signs and no lock.
 
-Use approval sparingly. Someone asked to approve fifty things an hour will stop reading and click yes.
+**The test to remember:** *assume the model does exactly what an attacker wants. What happens next?* If the answer is "nothing much", you have real protection.
 
-## Guardrails
+## Safety and security are different
 
-A **guardrail** is a check that runs around the model, before or after it. It can be a simple rule (block anything that looks like a card number), a small classifier, or another LLM.
+| | Question | Example |
+| --- | --- | --- |
+| **Safety** | Could it cause harm in normal use? | Bad medical advice to an honest question |
+| **Security** | Could someone make it misbehave on purpose? | A hidden instruction in an email |
+| **Reliability** | Does it do its job? | Answers off topic, or makes things up |
 
-Guardrails reduce risk. They also make mistakes in both directions, so measure how often they block good requests as well as how often they miss bad ones. Tools include [NeMo Guardrails](https://github.com/NVIDIA-NeMo/Guardrails) and [Guardrails AI](https://github.com/guardrails-ai/guardrails).
-
-## Other risks to know
-
-- **Trusting output blindly.** Never run a model's text as code, a database query or a web page without checking it.
-- **Supply chain.** Models, packages and MCP servers from strangers can be harmful. Check the source.
-- **Leaking secrets.** Assume anything in the prompt could come out. Don't put passwords or keys there.
-- **Poisoned data.** Bad material in training data, documents or memory affects every later answer.
-- **Runaway use.** With no limits, an attacker or a bug can produce an enormous bill.
-
-## Red teaming
-
-Attack your own system before somebody else does. Try to make it leak its instructions, misuse a tool, or obey a document. Save every attack that works as a [test](../09-evaluation/04-testing-agents.md). Only do this to systems you own or have permission to test.
+**Guardrails** serve all three. A guardrail is any check or limit around the model: a simple rule, a small classifier, another LLM, or a hard limit in code.
 
 ## A short checklist
 
@@ -90,4 +78,4 @@ Attack your own system before somebody else does. Try to make it leak its instru
 
 ---
 
-**Next:** [Containers and Kubernetes](05-containers-and-kubernetes.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Attack vectors](02-attack-vectors.md) · [Section overview](README.md) · [Home](../README.md)

@@ -12,6 +12,16 @@ mat 41%   floor 18%   sofa 12%   roof 6%   ...thousands more
 
 One token is chosen and added, then the whole process repeats. There is no finished answer waiting behind the scenes, which is why you see the reply appear word by word. This is called **autoregressive** generation.
 
+```mermaid
+graph LR
+    A["Text so far"] --> B["Model"]
+    B --> C["A probability for every possible next token"]
+    C --> D["Pick one"]
+    D --> E{"Finished?"}
+    E -->|"No, add it to the text"| A
+    E -->|Yes| F["Answer"]
+```
+
 ## Choosing: the temperature dial
 
 If the model always took the top choice, its writing would be safe and repetitive. **Temperature** controls how adventurous it is.

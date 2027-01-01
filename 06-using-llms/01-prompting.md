@@ -92,6 +92,15 @@ Treat it like an experiment:
 3. Look at what failed, and change **one** thing.
 4. Run them all again, since a fix for one case can break another.
 
+```mermaid
+graph LR
+    A["Prompt"] --> B["Run on 10 to 20 inputs"]
+    B --> C["Read the failures"]
+    C --> D["Change one thing"]
+    D --> B
+    C -->|"good enough"| E["Save the prompt and the inputs"]
+```
+
 ## From prompts to context engineering
 
 As applications grow, the wording matters less than *what you put in the context window*: which documents, how much history, which tools, which examples. This is called **context engineering**, and it becomes central once you build [agents](../08-agentic-ai/03-memory-and-context.md).

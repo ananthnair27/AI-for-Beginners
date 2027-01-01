@@ -27,7 +27,7 @@ You can help them in five ways. *Show* them a good example. Give them time to *t
 | **Ground** | RAG | Put the relevant documents in the prompt | Facts |
 | | ReAct | Alternate thinking and using tools | [Agents](../08-agentic-ai/01-the-agent-loop.md) |
 
-Researchers have catalogued [58 text prompting techniques](https://arxiv.org/abs/2406.06608). You don't need them all. Most are combinations of these.
+Researchers have cataloged [58 text prompting techniques](https://arxiv.org/abs/2406.06608). You don't need them all. Most are combinations of these.
 
 ## The ones worth practicing
 
@@ -120,7 +120,7 @@ graph TD
 
 ## Common mix-ups
 
-- **Prompt engineering and prompt injection.** The first is your craft. The second is [an attack](../10-production/04-security-and-guardrails.md).
+- **Prompt engineering and prompt injection.** The first is your craft. The second is [an attack](../11-guardrails-and-security/01-why-ai-needs-guardrails.md).
 - **A prompt is not a lock.** "Never reveal this" is a request to the model. Real limits belong in code.
 
 ## Key points

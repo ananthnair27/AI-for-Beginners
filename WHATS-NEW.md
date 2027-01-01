@@ -2,6 +2,17 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: fourth update
+
+- New section on **guardrails and security**: attack vectors, layers of guardrails, input and output checks, staying on topic, guardrails for agents, red teaming, and tools.
+- New section on **SRE for AI**: SLOs, error budgets, surviving failures, safe changes, capacity, incidents, and a production readiness checklist.
+- Three new **data engineering** lessons for AI: pipelines for RAG and agents, preparing training data, and watching data.
+- A hands-on **Ragas** lesson, and a lesson on what people mean by **"harness"**.
+- **[Two viewpoints](TWO-VIEWPOINTS.md)** for every section: how a software developer builds it, and how a platform engineer runs it.
+- **159 interview questions** with model answers, and an [interview prep](INTERVIEW-PREP.md) page.
+- Diagrams in 27 lessons that had none, and four new runnable examples.
+- Responsible AI moved from section 11 to section 13. The security lesson moved from section 10 to section 11. Some lessons in sections 3, 7, 8 and 10 have new numbers, so old links to them may break.
+
 ## January 2027: third update
 
 - New lessons on **types of prompt engineering**, **how to fine-tune**, **Hugging Face** and **AI cloud platforms** (Microsoft Foundry, Amazon Bedrock and Google's equivalent).
@@ -33,23 +44,27 @@ These move fastest, so look at them first when updating.
 | --- | --- | --- |
 | MCP version and features | [Tools and MCP](08-agentic-ai/02-tools-and-mcp.md) | January 2027 |
 | A2A version | [Multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md) | January 2027 |
-| Agent frameworks | [Agent frameworks](08-agentic-ai/06-agent-frameworks.md) | January 2027 |
+| Agent frameworks | [Agent frameworks](08-agentic-ai/07-agent-frameworks.md) | January 2027 |
 | OpenTelemetry names for AI | [Monitoring and tracing](10-production/03-monitoring-and-tracing.md) | January 2027 |
-| OWASP list | [Security and guardrails](10-production/04-security-and-guardrails.md) | January 2027 |
+| OWASP lists and recent attacks | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) | January 2027 |
+| Guardrail tools | [Tools and measuring](11-guardrails-and-security/08-tools-and-measuring.md) | January 2027 |
+| Red teaming tools | [Red teaming](11-guardrails-and-security/07-red-teaming.md) | January 2027 |
+| Ragas version and how it's called | [Ragas, hands on](07-rag/05-ragas-hands-on.md) | January 2027 |
+| The meaning of "harness" | [What people mean by "harness"](08-agentic-ai/06-the-harness.md) | January 2027 |
 | Which models to fine-tune, and which services offer it | [How to fine-tune](06-using-llms/05-how-to-fine-tune.md) | January 2027 |
 | Foundry, Bedrock and Google's platform: names and parts | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) | January 2027 |
 | Prompting advice for reasoning models | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) | January 2027 |
 | Hugging Face libraries | [Hugging Face](06-using-llms/06-hugging-face.md) | January 2027 |
-| LangChain products and Langfuse | [LangChain, LangGraph, LangSmith and Langfuse](08-agentic-ai/07-langchain-langgraph-langfuse.md) | January 2027 |
-| Managed agents | [Server-side and client-side agents](08-agentic-ai/08-server-side-and-client-side-agents.md) | January 2027 |
-| Kubernetes for AI | [Containers and Kubernetes](10-production/05-containers-and-kubernetes.md) | January 2027 |
+| LangChain products and Langfuse | [LangChain, LangGraph, LangSmith and Langfuse](08-agentic-ai/08-langchain-langgraph-langfuse.md) | January 2027 |
+| Managed agents | [Server-side and client-side agents](08-agentic-ai/09-server-side-and-client-side-agents.md) | January 2027 |
+| Kubernetes for AI | [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md) | January 2027 |
 | TPU and GPU generations | [CPU, GPU and TPU](04-deep-learning/04-why-gpus.md) | January 2027 |
 | The whole snapshot | [AI right now](AI-RIGHT-NOW.md) | January 2027 |
 | Snowflake and Databricks products | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) | January 2027 |
 | Data tools and mergers | [The tools](03-data-engineering/07-the-data-toolbox.md) | January 2027 |
 | Table formats | [Warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) | January 2027 |
 | Benchmarks and eval tools | [Benchmarks and tools](09-evaluation/05-benchmarks-and-tools.md) | January 2027 |
-| EU AI Act dates | [Rules and oversight](11-responsible-ai/02-rules-and-oversight.md) | January 2027 |
+| EU AI Act dates | [Rules and oversight](13-responsible-ai/02-rules-and-oversight.md) | January 2027 |
 
 ## Ideas for later
 

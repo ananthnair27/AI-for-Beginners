@@ -29,6 +29,17 @@ Suppose a shop trains a model to predict demand:
 
 No error message appears. The model trains, produces numbers, and is wrong. Data problems are dangerous because they're **silent**.
 
+Follow one small mistake downstream:
+
+```mermaid
+graph LR
+    A["One wrong unit at the source"] --> B["Wrong table"]
+    B --> C["Wrong dashboard"]
+    B --> D["Wrong model"]
+    B --> E["Wrong answer from an agent"]
+    E --> F["Wrong action"]
+```
+
 ## Why it matters even more now
 
 - **Models are easier to get.** Anyone can use a strong LLM through an API. Your own data is the part nobody else has.

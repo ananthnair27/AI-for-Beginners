@@ -36,6 +36,20 @@ If any answer is no, fix that first.
 
 **Three examples.** A clinic wants notes in its own strict layout, thousands a day: a good fit. A shop wants a bot that knows today's prices: a bad fit, use RAG. A company wants the bot to "know our handbook": also a bad fit, because fine-tuning doesn't store facts reliably, and can't tell you which page an answer came from.
 
+The decision as a picture:
+
+```mermaid
+graph TD
+    A{"Good prompt with examples tried?"} -->|No| A1["Do that first"]
+    A -->|Yes| B{"What is still wrong?"}
+    B -->|"Missing or changing facts"| C["RAG"]
+    B -->|"Behavior, style, format"| D{"Hundreds of good examples, and a test set?"}
+    D -->|No| D1["Collect them first"]
+    D -->|Yes| E{"Enough volume to repay the work?"}
+    E -->|No| E1["Stay with prompting"]
+    E -->|Yes| F["Fine-tune"]
+```
+
 ## Ways to do it
 
 ### Full fine-tuning
