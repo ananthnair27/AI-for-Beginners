@@ -64,6 +64,8 @@ There's also a router for *models*: easy questions to a small one, and hard ones
 
 **Use it** when requests differ clearly. **Leave it out** when one agent with five tools handles them all.
 
+If specialists come and go, let the router read their [agent cards](28-agent-cards.md) instead of a list in the prompt.
+
 ## 2. Planner
 
 **It writes steps as data, and does nothing itself.**
@@ -246,4 +248,4 @@ And then the whole team against **one single agent** with the same tools. If the
 
 ---
 
-**Next:** [section 9. Evaluating AI systems](../09-evaluation/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Agent cards in depth](28-agent-cards.md) · [Section overview](README.md) · [Home](../README.md)

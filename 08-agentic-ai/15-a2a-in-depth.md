@@ -39,6 +39,8 @@ It's at a fixed address, `https://their-domain/.well-known/agent-card.json`:
 }
 ```
 
+Every field, logins, signatures, caching and publishing: [Agent cards in depth](28-agent-cards.md).
+
 ## The life of a task
 
 ```mermaid

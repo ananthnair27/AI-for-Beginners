@@ -28,6 +28,7 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Coding agents** | Writes the project file, reads the plan and the diff | Provides sandbox, hooks for everyone, and safe rights in CI |
 | **Tool calls** | Writes descriptions and helpful errors | Limits calls side by side, and watches errors by tool |
 | **Agents by role** | Writes each role's job and criteria, and compares the team with a single agent | Limits rounds and budget for the whole team, and traces who did what |
+| **Agent cards** | Writes skills that others can choose by, and keeps the card in step with the code | Signs cards in the pipeline, sets caching, and checks foreign cards before they enter the registry |
 
 ## How it fits together
 

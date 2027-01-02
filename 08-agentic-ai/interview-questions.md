@@ -69,6 +69,13 @@ A router sends a request to the right handler, by choosing from a fixed list. A 
 *Read more:* [Agents by role](27-agents-by-role.md)
 </details>
 
+<details><summary>What is an agent card?</summary>
+
+A small JSON file that an A2A agent publishes at a fixed address. It says what the agent is called, which skills it has, where to reach it, which protocol version it speaks, and how to log in. Other agents use it to decide whether and how to send it work.
+
+*Read more:* [Agent cards in depth](28-agent-cards.md)
+</details>
+
 ## Going deeper
 
 <details><summary>LangChain, LangGraph, LangSmith, Langfuse: who does what?</summary>
@@ -218,6 +225,20 @@ Give it fixed criteria and let it name what's missing, and not a grade. Check fa
 *Read more:* [Agents by role](27-agents-by-role.md)
 </details>
 
+<details><summary>An agent card is signed, and the signature fits. What do you know now, and what not?</summary>
+
+You know that the card hasn't changed since the owner of that key signed it, if the key comes from your own list of trusted keys. You don't know whether the card is true, whether the agent is good, or whether its text is trying to influence your model. Those need tests, approval, and treating the text as data.
+
+*Read more:* [Agent cards in depth](28-agent-cards.md)
+</details>
+
+<details><summary>What is the extended agent card for?</summary>
+
+It shows more skills or details to callers who have logged in. The public card says that it exists. It isn't access control: permissions still have to be checked on the server whenever a skill is used.
+
+*Read more:* [Agent cards in depth](28-agent-cards.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Your agent keeps calling the same tool in a loop. What do you do?</summary>
@@ -288,6 +309,13 @@ With clear triggers in code: the customer asks, no rule fits, a limit is reached
 Start with one agent and good tools, and test it on real questions. Add a role only for a failure you've seen: a router for very different requests, workers when the context fills up, a critic where mistakes can be checked. Then compare the team with the single agent on quality, cost and time.
 
 *Read more:* [Agents by role](27-agents-by-role.md)
+</details>
+
+<details><summary>Design a router that chooses between 200 agents from different teams.</summary>
+
+Keep approved cards in a registry. First, code removes cards that are incomplete, unsigned, point to another host, or aren't allowed for this user. Then search finds the five best skills for the task, and a model chooses one of them, or "none". If it's unclear, ask back. Measure right choices for each skill, and check a card again whenever it changes.
+
+*Read more:* [Agent cards in depth](28-agent-cards.md)
 </details>
 
 ---

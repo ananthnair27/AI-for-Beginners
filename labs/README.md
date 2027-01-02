@@ -75,16 +75,17 @@ The company rule should refuse it with status 400. Explained in [The LLM gateway
 
 ## Agent protocols: MCP and A2A
 
-No model and no key. Both programs start a server, talk to it over HTTP, and stop.
+No model and no key. Each program starts a server, talks to it over HTTP, and stops.
 
 ```bash
 cd labs/agent-protocols
-pip install "mcp==2.4.1" "a2a-sdk[http-server]==1.4.1" uvicorn
+pip install "mcp==2.4.1" "a2a-sdk[http-server,signing]==1.4.1" cryptography uvicorn
 python mcp_shop.py      # a shop's tools, with a question to a person
 python a2a_travel.py    # a hotel's agent and a traveler's agent
+python sign_card.py     # sign an agent card, check it, and try to cheat
 ```
 
-Explained in [MCP in depth](../08-agentic-ai/14-mcp-in-depth.md) and [A2A in depth](../08-agentic-ai/15-a2a-in-depth.md).
+Explained in [MCP in depth](../08-agentic-ai/14-mcp-in-depth.md), [A2A in depth](../08-agentic-ai/15-a2a-in-depth.md) and [Agent cards in depth](../08-agentic-ai/28-agent-cards.md).
 
 ## A deep agent
 

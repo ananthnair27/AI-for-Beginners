@@ -64,6 +64,8 @@ Ask a large company how many agents it runs, and nobody knows. A **registry** is
 
 There's a public [MCP Registry](https://modelcontextprotocol.io/registry/about.md), in preview when we looked. It checks that the publisher owns the name. It does *not* check the code, and it's not for private servers. So companies run their own list, and the tool gateway allows only what's on it.
 
+Agents can describe themselves for a registry with an [agent card](28-agent-cards.md). Who owns an agent, and what it may do, has to come from you and not from its card.
+
 ## Payments
 
 Paying online was built for a person who clicks. If an agent pays, new questions come up: did the person really want *this*? Did the agent buy the right thing? Who pays if not?

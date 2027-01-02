@@ -11,7 +11,7 @@ One line per term, with a link to the lesson that explains it.
 | **AdamW** | The standard optimizer for training transformers | [Training in practice](04-deep-learning/05-training-in-practice.md) |
 | **AG-UI** | A stream of events between an agent and the app that shows it | [A2UI and AG-UI: agents that show screens](08-agentic-ai/16-a2ui-and-ag-ui.md) |
 | **Agent** | A system in which a model chooses actions, uses tools, and works toward a goal | [The agent loop](08-agentic-ai/01-the-agent-loop.md) |
-| **Agent card** | The file in which an A2A agent says what it can do and where to reach it | [A2A in depth](08-agentic-ai/15-a2a-in-depth.md) |
+| **Agent card** | The file in which an A2A agent says what it can do, where to reach it and how to log in | [Agent cards in depth](08-agentic-ai/28-agent-cards.md) |
 | **Agent graph** | A workflow drawn as steps and arrows, with saved state | [Agent workflows as graphs](08-agentic-ai/19-agent-workflows-as-graphs.md) |
 | **Agent identity** | An agent's own login, so that it can be limited, recorded and switched off | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
 | **Agent registry** | The list of approved agents, with an owner for each | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
@@ -124,9 +124,11 @@ One line per term, with a link to the lesson that explains it.
 | **Epsilon (ε)** | How much a private result may leak. Smaller is more private | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) |
 | **Error analysis** | Reading failures and grouping them by cause | [Building an evaluation](09-evaluation/01-building-an-evaluation.md) |
 | **Error budget** | The amount of failure that a target allows | [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md) |
+| **ETag** | A short fingerprint of a file, so that a client can ask whether it has changed | [Agent cards in depth](08-agentic-ai/28-agent-cards.md) |
 | **ETL** | Transforming data on the way to its destination | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | **Eval** | A repeatable test of how well an AI system does a job | [Choosing and testing a model](06-using-llms/07-choosing-a-model.md) |
 | **Executor** | The part that carries out a plan in the right order, often plain code | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
+| **Extended card** | A second agent card with more detail, for callers who have logged in | [Agent cards in depth](08-agentic-ai/28-agent-cards.md) |
 | **Fail open, fail closed** | Letting requests through, or stopping them, when a check breaks | [Layers of guardrails](11-guardrails-and-security/03-layers-of-guardrails.md) |
 | **Faithfulness** | Whether every claim in an answer is supported by its sources | [RAG metrics](07-rag/04-rag-metrics.md) |
 | **Feature** | A measurable property used as input | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
@@ -174,6 +176,7 @@ One line per term, with a link to the lesson that explains it.
 | **ISO/IEC 42001** | A standard for how an organization manages AI, which can be certified | [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md) |
 | **Jaeger** | Stores and shows traces of any software | [Jaeger and Langfuse: two ways to see a request](14-mlops-and-the-ai-platform/09-jaeger-and-langfuse.md) |
 | **Jailbreak** | Talking a model out of its safety rules | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
+| **JWS** | JSON Web Signature, a standard for signing data. A2A uses it for agent cards | [Agent cards in depth](08-agentic-ai/28-agent-cards.md) |
 | **Kafka** | A widely used log for streaming events | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | **Katib** | Kubeflow's tool for trying many settings automatically | [Kubeflow: the workshop](14-mlops-and-the-ai-platform/05-kubeflow.md) |
 | **Knowledge graph** | Facts stored as things and the connections between them | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
