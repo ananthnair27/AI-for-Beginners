@@ -1,6 +1,6 @@
 # Interview prep
 
-282 questions with short model answers, grouped by section. Each set goes from basics, to deeper questions, to scenarios. The questions were written for this repository. They cover common topics and aren't taken from any company's interviews.
+287 questions with short model answers, grouped by section. Each set goes from basics, to deeper questions, to scenarios. The questions were written for this repository. They cover common topics and aren't taken from any company's interviews.
 
 Interviewers like to ask what can go wrong. The [gotchas](GOTCHAS.md) of each section are good material for that.
 
@@ -8,14 +8,14 @@ Interviewers like to ask what can go wrong. The [gotchas](GOTCHAS.md) of each se
 
 | Section | Questions |
 | --- | --- |
-| 1. The big picture | [13 questions](01-the-big-picture/interview-questions.md) |
+| 1. The big picture | [15 questions](01-the-big-picture/interview-questions.md) |
 | 2. Machine learning | [21 questions](02-machine-learning/interview-questions.md) |
 | 3. Data engineering | [17 questions](03-data-engineering/interview-questions.md) |
 | 4. Deep learning | [14 questions](04-deep-learning/interview-questions.md) |
 | 5. Generative AI and LLMs | [22 questions](05-generative-ai-and-llms/interview-questions.md) |
 | 6. Using LLMs | [26 questions](06-using-llms/interview-questions.md) |
 | 7. RAG in depth | [32 questions](07-rag/interview-questions.md) |
-| 8. Agentic AI | [44 questions](08-agentic-ai/interview-questions.md) |
+| 8. Agentic AI | [47 questions](08-agentic-ai/interview-questions.md) |
 | 9. Evaluating AI systems | [15 questions](09-evaluation/interview-questions.md) |
 | 10. Running AI for real | [10 questions](10-production/interview-questions.md) |
 | 11. Guardrails and security | [16 questions](11-guardrails-and-security/interview-questions.md) |

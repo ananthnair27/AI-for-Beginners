@@ -90,6 +90,8 @@ Write down beforehand what result would make you stop. Afterward, everybody find
 - You aren't allowed to use the data.
 - People want to talk to a person, and are right to.
 
+No idea yet, or too many? [How to identify an AI use case](11-how-to-find-an-ai-use-case.md) shows where to look and which to try first.
+
 ## Key points
 
 - Begin with what should get better, and not with the technology.

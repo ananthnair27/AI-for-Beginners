@@ -16,6 +16,7 @@ One line per term, with a link to the lesson that explains it.
 | **Agent identity** | An agent's own login, so that it can be limited, recorded and switched off | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
 | **Agent registry** | The list of approved agents, with an owner for each | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
 | **Agent sprawl** | Many agents that nobody keeps track of | [Governing agents](13-responsible-ai/06-governing-agents.md) |
+| **Agentic AI** | A way of working in which one or more agents pursue a goal, with rules, checks and people around them | [Workflow, agent or agentic AI?](08-agentic-ai/29-workflow-agent-or-agentic-ai.md) |
 | **Agentic RAG** | RAG in which the model decides when and what to search | [Agentic RAG in depth](07-rag/09-agentic-rag-in-depth.md) |
 | **AGENTS.md** | A text file with project instructions that many coding agents read | [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md) |
 | **AGI (artificial general intelligence)** | AI able to do most intellectual tasks a person can. There is no agreed definition | [What is AI?](01-the-big-picture/01-what-is-ai.md) |
@@ -377,6 +378,7 @@ One line per term, with a link to the lesson that explains it.
 | **Truncation** | Cutting off text that is longer than a model can read | [Gotchas in embeddings and RAG](07-rag/13-embedding-and-rag-gotchas.md) |
 | **Unsupervised learning** | Finding structure in data with no answers given | [Types of learning](02-machine-learning/02-types-of-learning.md) |
 | **Uplift modeling** | Predicting the effect of an action, and not just the outcome | [A project, start to finish](02-machine-learning/09-a-project-start-to-finish.md) |
+| **Use case** | One task, for one group of people, with a result you can measure | [How to identify an AI use case](01-the-big-picture/11-how-to-find-an-ai-use-case.md) |
 | **Vanishing gradient** | The learning signal fading away in the early layers of a deep network | [How a network learns](04-deep-learning/02-how-networks-learn.md) |
 | **Vector database** | A store that quickly finds embeddings close to a given one | [Retrieval-augmented generation (RAG)](06-using-llms/03-rag.md) |
 | **Virtual key** | A key for one team that hides the provider's real key | [The LLM gateway](14-mlops-and-the-ai-platform/10-llm-gateway.md) |

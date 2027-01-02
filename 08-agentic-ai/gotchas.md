@@ -65,6 +65,13 @@ The payment tool times out. Did it work? The agent doesn't know, and tries again
 | **It uses the developer's rights** | It can read everything | Its own identity, with the rights of the person it works for. [Agent identity, registries and payments](18-agent-identity-registries-and-payments.md) |
 | **Running work, new release** | Paused tasks wake up in a changed program | Keep versions until old tasks are finished. [Agent workflows as graphs](19-agent-workflows-as-graphs.md) |
 
+## Choosing the design
+
+| Gotcha | What you notice | What to do |
+| --- | --- | --- |
+| **An agent on rails** | Its traces show the same four steps in nearly every run | Write these steps as a workflow, and keep the agent for the rest. [Workflow, agent or agentic AI?](29-workflow-agent-or-agentic-ai.md) |
+| **A workflow with 60 branches** | Each new exception breaks an old one | Let an agent take the exceptions, and keep the main path. [Workflow, agent or agentic AI?](29-workflow-agent-or-agentic-ai.md) |
+
 ## Before you move on, check
 
 - [ ] Limits for steps, time and money are in code.

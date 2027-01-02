@@ -76,6 +76,13 @@ A small JSON file that an A2A agent publishes at a fixed address. It says what t
 *Read more:* [Agent cards in depth](28-agent-cards.md)
 </details>
 
+<details><summary>Simple workflow, agent or agentic AI: when do you use which?</summary>
+
+Ask who should decide the next step. If the steps can be drawn beforehand, use a workflow: cheap, predictable, easy to test. If the next step depends on what was just found, and mistakes can be noticed and undone, use an agent. If a whole process has to reach a goal, build an agentic system: workflows for the known parts, agents for the open ones, with checks and people around them.
+
+*Read more:* [Workflow, agent or agentic AI?](29-workflow-agent-or-agentic-ai.md)
+</details>
+
 ## Going deeper
 
 <details><summary>LangChain, LangGraph, LangSmith, Langfuse: who does what?</summary>
@@ -239,6 +246,13 @@ It shows more skills or details to callers who have logged in. The public card s
 *Read more:* [Agent cards in depth](28-agent-cards.md)
 </details>
 
+<details><summary>How do you notice that an agent should have been a workflow?</summary>
+
+Look at the traces. If most runs take the same path, the model is deciding something that's already decided, and each decision costs money and can go wrong. Turn that path into fixed steps, and keep the agent for the cases that leave it.
+
+*Read more:* [Workflow, agent or agentic AI?](29-workflow-agent-or-agentic-ai.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Your agent keeps calling the same tool in a loop. What do you do?</summary>
@@ -316,6 +330,13 @@ Start with one agent and good tools, and test it on real questions. Add a role o
 Keep approved cards in a registry. First, code removes cards that are incomplete, unsigned, point to another host, or aren't allowed for this user. Then search finds the five best skills for the task, and a model chooses one of them, or "none". If it's unclear, ask back. Measure right choices for each skill, and check a card again whenever it changes.
 
 *Read more:* [Agent cards in depth](28-agent-cards.md)
+</details>
+
+<details><summary>10,000 customer requests a month, 10% of them tangled. Which design?</summary>
+
+A mix. A router and a workflow take the known kinds, and an agent examines the tangled ones. Payments go through checks in code, and large ones to a person. I'd compare the total cost, with people's time and repairs, since tokens are often the small part. If each step of the agent is right only 95% of the time, ten steps work out in just 60% of cases, and people may be cheaper.
+
+*Read more:* [Workflow, agent or agentic AI?](29-workflow-agent-or-agentic-ai.md)
 </details>
 
 ---
