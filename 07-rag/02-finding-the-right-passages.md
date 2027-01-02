@@ -6,7 +6,7 @@
 graph LR
     Q["Question"] --> R["Rewrite if needed"]
     R --> K["Keyword search"]
-    R --> M["Meaning search"]
+    R --> M["Semantic search"]
     K --> F["Fuse: top 50 to 150"]
     M --> F
     F --> X["Rerank"]
@@ -18,7 +18,7 @@ graph LR
 
 Imagine two librarians. One has memorized **every word** in every book, and has no idea what any of it means. The other has read everything and remembers the **gist**, but not the exact wording.
 
-| | Keyword (sparse) | Meaning (dense) |
+| | Keyword (sparse) | Semantic (dense) |
 | --- | --- | --- |
 | **How** | Matches words, giving rare words more weight. **BM25** is the standard formula | Compares embeddings |
 | **Finds** | `XJ-4410`, names, exact phrases | "Money back" when the page says "refund" |
@@ -36,7 +36,7 @@ Their scores aren't comparable, so use the *positions*. **Reciprocal rank fusion
 ```text
           recall@2  precision@2    MRR  nDCG@2
 keyword       0.62         0.38   0.69    0.56
-meaning       0.50         0.38   0.67    0.50
+semantic      0.50         0.38   0.67    0.50
 hybrid        1.00         0.62   0.75    0.82
 ```
 
@@ -78,9 +78,11 @@ Use metadata before, or during, the search: only 2026 documents, only the German
 
 Too few and you miss the answer. Too many and the model gets [distracted](../05-generative-ai-and-llms/04-how-llms-write-answers.md), and you pay for it. Test 5, 10 and 20. Dropping passages below a minimum score helps too, and so does letting the system say "I found nothing relevant".
 
+How BM25 counts, and all of these measured side by side: [Ranking in depth](16-ranking-in-depth.md). More on the question: [Understanding the question](17-understanding-the-question.md).
+
 ## Key points
 
-- Keyword and meaning search fail differently, so combine them.
+- Keyword and semantic search fail differently, so combine them.
 - Retrieve wide, then rerank narrow.
 - Rewrite the question only when the question is the problem.
 

@@ -67,6 +67,8 @@ Real systems mix these. A support assistant might use ordinary code to check who
 - Agentic AI is a way of using models, not a smaller ring.
 - Pick the simplest layer that solves your problem.
 
+These are *kinds* of AI. For the *parts* of a product, from electricity to the app, see [The AI stack](10-the-ai-stack.md).
+
 You now have the map. The next lesson helps you decide when to use AI at all, and [section 2](../02-machine-learning/README.md) starts filling in the details.
 
 ---

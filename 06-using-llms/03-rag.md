@@ -55,7 +55,7 @@ Q: Can I have my money back?
 
 The third question fails on purpose. This script compares *words*, and "money back" shares none with "refund". Embeddings compare *meaning*, and would be expected to match them.
 
-Word search has its own strength. For an exact product code such as "XJ-4410", it is the better choice. So good systems often use both, which is called **hybrid search**.
+Keyword search has its own strength. For an exact product code such as "XJ-4410", it is the better choice. So good systems often use both, which is called **hybrid search**.
 
 ## Making it better
 
@@ -63,7 +63,7 @@ A short tour. [Section 7](../07-rag/README.md) covers each of these properly.
 
 | Technique | What it does |
 | --- | --- |
-| **Hybrid search** | Combines word matching and meaning matching |
+| **Hybrid search** | Combines keyword search and semantic search |
 | **Reranking** | A second, more careful model reorders the top results |
 | **Query rewriting** | Turns "what about the other one?" into a full question before searching |
 | **Metadata filters** | Limits the search by date, department or permission |

@@ -2,6 +2,18 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: eighteenth update
+
+- **[The AI stack, layer by layer](01-the-big-picture/10-the-ai-stack.md)**: nine layers, compared with the OSI model, and how to find a fault with them.
+- **[How embeddings capture meaning and context](07-rag/14-how-embeddings-capture-meaning.md)**: how "bank" gets another vector beside a river than beside a loan, in a real model.
+- **[Chunking in depth](07-rag/15-chunking-in-depth.md)**: eight ways to split, and measurements on this repository.
+- **[Ranking in depth: keyword, semantic, hybrid, reranking](07-rag/16-ranking-in-depth.md)**: BM25, fusion and rerankers, with numbers.
+- **[Understanding the question](07-rag/17-understanding-the-question.md)**: follow-ups, filters, and when rewriting hurts.
+- **[From passages to an answer](07-rag/18-from-passages-to-an-answer.md)**: difficult cases, citations, and checks in code.
+- **[A RAG system from start to finish](07-rag/19-rag-from-start-to-finish.md)**: one question through every step, with [code that runs](examples/51_rag_end_to_end.py).
+- "Semantic search" and "keyword search" are now the terms everywhere. Two new [measurements](labs/README.md#embeddings-measured), and 282 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: seventeenth update
 
 - **[Gotchas](GOTCHAS.md)** for every section: 286 mistakes that are easy to make and hard to see, each with the sign you'd notice and a way out.
@@ -183,6 +195,8 @@ These move fastest, so look at them first when updating.
 | Interview formats | [How these interviews work](15-big-tech-interviews/01-how-these-interviews-work.md) | January 2027 |
 | The meaning of "harness" | [What people mean by "harness"](08-agentic-ai/06-the-harness.md) | January 2027 |
 | Which models to fine-tune, and which services offer it | [How to fine-tune](06-using-llms/05-how-to-fine-tune.md) | January 2027 |
+| Citations offered by vendors | [From passages to an answer](07-rag/18-from-passages-to-an-answer.md) | January 2027 |
+| Products and proposals in the AI stack | [The AI stack, layer by layer](01-the-big-picture/10-the-ai-stack.md) | January 2027 |
 | Semantic layer tools, and the shared format | [The semantic layer](03-data-engineering/14-semantic-layer.md) | January 2027 |
 | Embedding models, their instructions, and which share a map | [Semantic search](07-rag/12-semantic-search.md) | January 2027 |
 | Names and surcharges of capacity options | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) | January 2027 |

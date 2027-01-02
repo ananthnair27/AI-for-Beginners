@@ -1,4 +1,4 @@
-"""RAG on PostgreSQL: store, search by meaning and by words, respect permissions.
+"""RAG on PostgreSQL: store, semantic search and keyword search, respect permissions.
 
 Run: python rag.py
 """
@@ -53,7 +53,7 @@ if __name__ == "__main__":
                              ("What do engineers earn?", ["staff"]), ("What do engineers earn?", ["hr"])]:
         print(f"\n{question}   (asked by: {groups[0]})")
         for title, text, _, score, meaning, words in search(db, question, groups, limit=2):
-            print(f"  {score:.4f}  meaning: {meaning or '-'}  words: {words or '-'}  {title}: {text[:48]}")
+            print(f"  {score:.4f}  semantic: {meaning or '-'}  keyword: {words or '-'}  {title}: {text[:48]}")
 
     question = "How many holidays do interns have?"
     print("\nThis goes to the model:\n\n" + prompt(question, search(db, question, ["staff"], limit=2)))

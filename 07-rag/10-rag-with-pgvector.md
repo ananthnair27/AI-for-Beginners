@@ -27,8 +27,8 @@ graph TD
     S --> E["Embedding model"]
     E --> T[("PostgreSQL: documents, chunks, vectors")]
     Q["Question and user"] --> V["Same embedding model"]
-    V --> M["Search by meaning: vector index"]
-    Q --> W["Search by words: full-text index"]
+    V --> M["Semantic search: vector index"]
+    Q --> W["Keyword search: full-text index"]
     T --> M
     T --> W
     M --> F["Merge both lists"]
@@ -94,7 +94,7 @@ CREATE INDEX ON chunks USING gin (words);                                 -- wor
 
 For a first large load: load first, and build the index afterwards. Later, use `CREATE INDEX CONCURRENTLY`, so that the app can go on writing.
 
-## Step 3: search by meaning and by words
+## Step 3: semantic search and keyword search
 
 The shortened query. The full one is in [search.sql](../labs/pgvector/search.sql):
 
@@ -116,18 +116,18 @@ The last lines are [reciprocal rank fusion](02-finding-the-right-passages.md). F
 
 ```text
 How do I return a defect notebook?   (asked by: staff)
-  0.0164  meaning: 1  words: -  Return policy: You can send a product back within 30 days and g
+  0.0164  semantic: 1  keyword: -  Return policy: You can send a product back within 30 days and g
 
 RT-17   (asked by: staff)
-  0.0328  meaning: 1  words: 1  Return policy: For a broken product we pay the postage. Use for
+  0.0328  semantic: 1  keyword: 1  Return policy: For a broken product we pay the postage. Use for
 
 What do engineers earn?   (asked by: hr)
-  0.0328  meaning: 1  words: 1  Salary bands 2027: Engineers earn between 70,000 and 110,000 euros.
+  0.0328  semantic: 1  keyword: 1  Salary bands 2027: Engineers earn between 70,000 and 110,000 euros.
 ```
 
 If *staff* ask the last question, the salary document doesn't appear at all.
 
-**A trap with words:** `websearch_to_tsquery` wants *every* word of the question in the passage. For a whole question, that's nearly never true. Join the words with `or`, and the ranking sorts the rest. And `ts_rank_cd` isn't BM25, because it doesn't know which words are rare. If word search matters a lot to you, look at an extension or a search engine with BM25.
+**A trap with words:** `websearch_to_tsquery` wants *every* word of the question in the passage. For a whole question, that's nearly never true. Join the words with `or`, and the ranking sorts the rest. And `ts_rank_cd` isn't BM25, because it doesn't know which words are rare. If keyword search matters a lot to you, look at an extension or a search engine with BM25.
 
 ## Step 4: the prompt
 

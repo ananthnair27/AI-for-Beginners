@@ -21,6 +21,7 @@ One line per term, with a link to the lesson that explains it.
 | **AGI (artificial general intelligence)** | AI able to do most intellectual tasks a person can. There is no agreed definition | [What is AI?](01-the-big-picture/01-what-is-ai.md) |
 | **AI governance** | Who decides about AI systems, how, and how it is proven | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
 | **AI inventory** | The list of every use of AI, with owner and risk level | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
+| **AI stack** | The layers of an AI product, from energy to the person using it | [The AI stack, layer by layer](01-the-big-picture/10-the-ai-stack.md) |
 | **AI winter** | A period when interest and money for AI dried up | [A short history of AI](01-the-big-picture/08-a-short-history.md) |
 | **Air-gapped** | Without any connection to the outside | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) |
 | **Alias (model)** | A movable name, such as "champion", that points to one version of a model | [MLflow: the lab notebook](14-mlops-and-the-ai-platform/04-mlflow.md) |
@@ -80,8 +81,10 @@ One line per term, with a link to the lesson that explains it.
 | **Context propagation** | Passing a trace's number along with each call, so the trace stays whole | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
 | **Context rot** | Answers that get worse as the context gets longer | [Long chats and their cost](08-agentic-ai/23-long-chats-and-their-cost.md) |
 | **Context window** | Everything a model can see at once, measured in tokens | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
+| **Contextual embedding** | A vector for a word that depends on the words around it | [How embeddings capture meaning and context](07-rag/14-how-embeddings-capture-meaning.md) |
 | **Contextual retrieval** | Adding a short explanation to each chunk before indexing it | [Preparing documents](07-rag/01-preparing-documents.md) |
 | **Continuous training** | Making new models automatically when data or quality changes | [What is MLOps?](14-mlops-and-the-ai-platform/01-what-is-mlops.md) |
+| **Contrastive learning** | Training that pulls matching pairs together and pushes others apart | [How embeddings capture meaning and context](07-rag/14-how-embeddings-capture-meaning.md) |
 | **Cosine similarity** | A measure of how closely two embeddings point the same way | [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md) |
 | **Cost per successful task** | Total cost divided by the tasks that really worked | [Cost control and budgets](10-production/02-cost-control-and-budgets.md) |
 | **CPU** | The general-purpose chip in every computer | [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md) |
@@ -167,6 +170,7 @@ One line per term, with a link to the lesson that explains it.
 | **halfvec** | A pgvector column with half the precision, for a much smaller index | [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md) |
 | **Hallucination** | A confident statement that is false or unsupported | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
 | **Handoff** | One agent passing the whole conversation to another | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
+| **Hard negative** | A wrong example that looks right, used in training | [How embeddings capture meaning and context](07-rag/14-how-embeddings-capture-meaning.md) |
 | **Harness** | Everything around the model that makes it an agent: loop, tools, rules, records | [What people mean by "harness"](08-agentic-ai/06-the-harness.md) |
 | **High availability (HA)** | Staying up when a part breaks, with copies that take over | [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md) |
 | **HNSW** | A popular index for quick vector search | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
@@ -176,7 +180,8 @@ One line per term, with a link to the lesson that explains it.
 | **Human on the loop** | The system acts while a person watches and can stop it | [Human in, on and out of the loop](08-agentic-ai/10-human-in-the-loop.md) |
 | **Human out of the loop** | The system acts alone, with limits and later checks | [Human in, on and out of the loop](08-agentic-ai/10-human-in-the-loop.md) |
 | **Hybrid deployment** | Some requests run on your own machines, others at a vendor | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) |
-| **Hybrid search** | Combining keyword search and meaning search | [Finding the right passages](07-rag/02-finding-the-right-passages.md) |
+| **Hybrid search** | Combining keyword search and semantic search | [Finding the right passages](07-rag/02-finding-the-right-passages.md) |
+| **HyDE** | Searching with a pretend answer that an LLM wrote | [Understanding the question](07-rag/17-understanding-the-question.md) |
 | **Hyperparameter** | A setting you choose before training | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
 | **Idempotent** | Safe to run twice, with the same result | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | **Impact assessment** | Thinking through who could be harmed, before building | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
@@ -201,6 +206,7 @@ One line per term, with a link to the lesson that explains it.
 | **Langfuse** | An open-source tool for tracing and evaluating LLM apps | [LangChain, LangGraph, LangSmith and Langfuse](08-agentic-ai/08-langchain-langgraph-langfuse.md) |
 | **LangGraph** | A framework that describes an agent as steps with saved state | [LangChain, LangGraph, LangSmith and Langfuse](08-agentic-ai/08-langchain-langgraph-langfuse.md) |
 | **LangSmith** | LangChain's commercial platform for tracing and evaluation | [LangChain, LangGraph, LangSmith and Langfuse](08-agentic-ai/08-langchain-langgraph-langfuse.md) |
+| **Late chunking** | Reading the whole document first, and splitting the token vectors afterwards | [Chunking in depth](07-rag/15-chunking-in-depth.md) |
 | **Latency** | How long one request takes | [Speed and cost](10-production/01-speed-and-cost.md) |
 | **Least privilege** | Giving only the access that the job needs | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
 | **Little's law** | Requests in progress = arrivals per second × seconds each | [Capacity and GPUs](12-sre-for-ai/05-capacity-and-gpus.md) |
@@ -221,11 +227,13 @@ One line per term, with a link to the lesson that explains it.
 | **Mixture of experts** | A model design that uses only some of its parts for each token | [Transformers and attention](05-generative-ai-and-llms/02-transformers-and-attention.md) |
 | **MLflow** | Records experiments and knows which model version is live | [MLflow: the lab notebook](14-mlops-and-the-ai-platform/04-mlflow.md) |
 | **MLOps** | The habits and tools for running ML reliably | [Comparing models fairly](02-machine-learning/06-comparing-models-fairly.md) |
+| **MMR (maximal marginal relevance)** | Choosing results that fit, and differ from each other | [Ranking in depth: keyword, semantic, hybrid, reranking](07-rag/16-ranking-in-depth.md) |
 | **Model** | What training produces: the learned rules | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
 | **Model registry** | The list of model versions, with the one that's in use | [MLflow: the lab notebook](14-mlops-and-the-ai-platform/04-mlflow.md) |
 | **Model routing** | Sending each request to the cheapest model that can handle it | [Building an LLM application](06-using-llms/10-building-an-llm-application.md) |
 | **MRR (mean reciprocal rank)** | How near the top the first good result is, on average | [RAG metrics](07-rag/04-rag-metrics.md) |
 | **Multi-head attention** | Several attention calculations side by side, each looking for something different | [The paper: "Attention Is All You Need"](05-generative-ai-and-llms/06-attention-is-all-you-need.md) |
+| **Multi-query** | Searching several phrasings of a question, and combining the results | [Understanding the question](07-rag/17-understanding-the-question.md) |
 | **Multi-tenancy** | Many customers share one system, and mustn't see each other | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
 | **Multimodal** | Able to handle more than one kind of information, such as text and images | [Images and multimodal models](05-generative-ai-and-llms/05-images-and-multimodal.md) |
 | **nDCG** | A ranking score that rewards good results near the top | [RAG metrics](07-rag/04-rag-metrics.md) |
@@ -240,10 +248,12 @@ One line per term, with a link to the lesson that explains it.
 | **Open weights** | The finished model can be downloaded. Data and recipe often can't | [Can you change the weights, and should you?](06-using-llms/12-can-you-change-the-weights.md) |
 | **OpenTelemetry** | The open standard for traces, metrics and logs | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
 | **Orchestrator (data)** | Software that runs pipeline steps in order and retries failures | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
+| **OSI model** | Seven layers that describe how networks work. A model for thinking in layers | [The AI stack, layer by layer](01-the-big-picture/10-the-ai-stack.md) |
 | **Over-refusal** | Blocking or declining good requests | [Tools and measuring](11-guardrails-and-security/08-tools-and-measuring.md) |
 | **Overfitting** | Memorizing the training data instead of learning the pattern | [Is the model any good?](02-machine-learning/04-evaluating-models.md) |
 | **Parallel tool calls** | Several tool calls that a model asks for in one answer | [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md) |
 | **Parameter** | A number the model learns | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
+| **Parent and child chunks** | Searching small pieces, and handing over the larger part around them | [Chunking in depth](07-rag/15-chunking-in-depth.md) |
 | **Parquet** | A column-based file format, common in data lakes | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
 | **Pass@k and pass^k** | The chance that at least one, or that all, of k attempts succeed | [LLM metrics](09-evaluation/02-llm-metrics.md) |
 | **Pay per token** | Using shared model capacity and paying only for what you use. Also called serverless or on demand | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
@@ -273,6 +283,7 @@ One line per term, with a link to the lesson that explains it.
 | **PTU** | Provisioned throughput unit: the unit in which Azure sells reserved capacity | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
 | **Quantization** | Storing numbers with fewer bits to save memory | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **Quarantine** | A place for bad records, so they don't spread and aren't lost | [Pipelines for RAG and agents](03-data-engineering/10-pipelines-for-rag-and-agents.md) |
+| **Query rewriting** | Making a question complete or clearer before searching | [Understanding the question](07-rag/17-understanding-the-question.md) |
 | **RAG (retrieval-augmented generation)** | Finding relevant passages first, then answering from them | [Retrieval-augmented generation (RAG)](06-using-llms/03-rag.md) |
 | **Ragas** | An open-source library that scores RAG systems and agents | [Ragas, hands on](07-rag/05-ragas-hands-on.md) |
 | **Random forest** | Many independent trees that vote | [Trees, forests and boosting](02-machine-learning/07-trees-and-boosting.md) |
@@ -281,6 +292,7 @@ One line per term, with a link to the lesson that explains it.
 | **Reasoning model** | An LLM trained to work through a problem before answering | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
 | **Recall** | Of the items that matter, the share that were found | [Is the model any good?](02-machine-learning/04-evaluating-models.md) |
 | **Recall@k** | The share of good passages found in the top k | [RAG metrics](07-rag/04-rag-metrics.md) |
+| **Reciprocal rank fusion (RRF)** | Combining result lists by place, and not by score | [Ranking in depth: keyword, semantic, hybrid, reranking](07-rag/16-ranking-in-depth.md) |
 | **Recommender system** | A system that picks a few items for each person out of very many | [Recommender systems](02-machine-learning/10-recommender-systems.md) |
 | **Red teaming** | Attacking your own system, with permission, to find its weaknesses | [Red teaming](11-guardrails-and-security/07-red-teaming.md) |
 | **Regression** | Predicting a number | [Types of learning](02-machine-learning/02-types-of-learning.md) |
@@ -325,6 +337,7 @@ One line per term, with a link to the lesson that explains it.
 | **Spectrogram** | A picture of sound: time across, pitch upward | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) |
 | **Speculative decoding** | A small model drafts, and a large one checks several tokens at once | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
 | **Spillover** | Requests that do not fit into reserved capacity are paid per token instead | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
+| **SPLADE** | Learned sparse search: a model chooses and weighs words for a word index | [Ranking in depth: keyword, semantic, hybrid, reranking](07-rag/16-ranking-in-depth.md) |
 | **Split brain** | Two sides both believe that they are in charge | [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md) |
 | **SRE (site reliability engineering)** | Running software dependably, as an engineering discipline | [What SRE means for AI](12-sre-for-ai/01-what-sre-means-for-ai.md) |
 | **Star schema** | A table design with events in the middle and descriptions around it | [Organizing data for questions](03-data-engineering/05-data-modeling.md) |

@@ -13,6 +13,7 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Generative AI** | Writes prompts, and handles wrong or odd answers in the app | Offers one approved way to reach models, with keys, limits and logs |
 | **Agentic AI** | Writes tools, the loop and approval steps | Provides identity, sandboxes, queues and an off switch |
 | **Trying ideas** | Makes a throwaway prototype in a few days | Offers a safe playground with fake data and a small budget |
+| **The AI stack** | Works mostly in layers 6 to 9: gateway, context, agents, product | Works mostly in layers 3, 4 and 6: platform, serving, gateway |
 
 ## How it fits together
 

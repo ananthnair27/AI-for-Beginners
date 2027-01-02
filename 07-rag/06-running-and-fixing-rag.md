@@ -9,7 +9,7 @@ Each step earns its place by improving a [metric](04-rag-metrics.md). If it does
 1. **Do you need retrieval?** A small, stable collection can go in the prompt.
 2. **Get the documents right.** Parsing, cleaning, chunks that respect structure, metadata, permissions.
 3. **Keyword search** as a baseline. It's cheap and surprisingly strong.
-4. **Add meaning search,** and combine the two.
+4. **Add semantic search,** and combine the two.
 5. **Add a reranker** when the right passage is found but ranked too low.
 6. **Add context to chunks,** or hand over the parent section.
 7. **Rewrite questions** when phrasing is the problem.
@@ -69,7 +69,7 @@ where to look.
 Question: ...
 ```
 
-Including dates lets the model prefer the newer source.
+Including dates lets the model prefer the newer source. [From passages to an answer](18-from-passages-to-an-answer.md) goes through each line, and the checks afterwards.
 
 ## Security
 

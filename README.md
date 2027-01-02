@@ -42,6 +42,7 @@ What the words mean and how they fit together.
 - [Is AI the right tool?](01-the-big-picture/07-is-ai-the-right-tool.md): seven questions, and a calculation
 - [A short history of AI](01-the-big-picture/08-a-short-history.md): five waves, and what each left behind
 - [From software to a team of agents](01-the-big-picture/09-from-software-to-agent-teams.md): one picture, and AI agents against agentic AI
+- [The AI stack, layer by layer](01-the-big-picture/10-the-ai-stack.md): nine layers, like the OSI model for networks, and how to find a fault with them
 
 ### [2. Machine learning](02-machine-learning/README.md)
 How machines learn from examples, and how to measure them.
@@ -133,6 +134,12 @@ Answering from your own documents, and measuring how well.
 - [Keeping the index fresh](07-rag/11-keeping-the-index-fresh.md): what to embed again, how often, and how to change the model
 - [Semantic search](07-rag/12-semantic-search.md): how it works, and why questions and passages need the same embedding model
 - [Gotchas in embeddings and RAG](07-rag/13-embedding-and-rag-gotchas.md): mistakes that raise no error, with measurements and tests
+- [How embeddings capture meaning and context](07-rag/14-how-embeddings-capture-meaning.md): how the same word gets another vector in another sentence
+- [Chunking in depth](07-rag/15-chunking-in-depth.md): eight ways to split, measurements, and what suits which document
+- [Ranking in depth: keyword, semantic, hybrid, reranking](07-rag/16-ranking-in-depth.md): BM25, fusion and rerankers, with numbers
+- [Understanding the question](07-rag/17-understanding-the-question.md): follow-ups, filters, routing, and when rewriting hurts
+- [From passages to an answer](07-rag/18-from-passages-to-an-answer.md): choosing, arranging, instructing and checking
+- [A RAG system from start to finish](07-rag/19-rag-from-start-to-finish.md): one question through every step, with code that runs
 
 ### [8. Agentic AI](08-agentic-ai/README.md)
 From answering to doing.
@@ -291,7 +298,7 @@ python examples/01_rules_vs_learning.py
 | [08_classifier_metrics.py](examples/08_classifier_metrics.py) | Thresholds, AUC and calibration on a fraud model | [Metrics in depth](02-machine-learning/05-metrics-in-depth.md) |
 | [09_mini_etl.py](examples/09_mini_etl.py) | A data pipeline with quality checks and safe re-runs | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | [10_streaming_windows.py](examples/10_streaming_windows.py) | Counting events when some arrive late | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
-| [11_rag_metrics.py](examples/11_rag_metrics.py) | Scoring keyword, meaning and hybrid search | [RAG metrics](07-rag/04-rag-metrics.md) |
+| [11_rag_metrics.py](examples/11_rag_metrics.py) | Scoring keyword, semantic and hybrid search | [RAG metrics](07-rag/04-rag-metrics.md) |
 | [12_agent_budget.py](examples/12_agent_budget.py) | A budget that stops a runaway agent | [Cost control and budgets](10-production/02-cost-control-and-budgets.md) |
 | [13_lora_by_hand.py](examples/13_lora_by_hand.py) | Teaching a frozen layer with a small add-on | [Fine-tuning](06-using-llms/04-fine-tuning.md) |
 | [14_layered_guardrails.py](examples/14_layered_guardrails.py) | One request passing through each layer of checks | [Layers of guardrails](11-guardrails-and-security/03-layers-of-guardrails.md) |
@@ -331,6 +338,7 @@ python examples/01_rules_vs_learning.py
 | [48_semantic_layer.py](examples/48_semantic_layer.py) | The same question, with guessed SQL and with agreed definitions | [The semantic layer](03-data-engineering/14-semantic-layer.md) |
 | [49_same_embedding_model.py](examples/49_same_embedding_model.py) | What happens when questions use another embedding model | [Semantic search](07-rag/12-semantic-search.md) |
 | [50_gotchas.py](examples/50_gotchas.py) | Ten traps where the numbers look fine and are wrong | [Gotchas](GOTCHAS.md) |
+| [51_rag_end_to_end.py](examples/51_rag_end_to_end.py) | A whole RAG system in one file, with nine tests | [A RAG system from start to finish](07-rag/19-rag-from-start-to-finish.md) |
 
 The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, RAG on PostgreSQL, a deep agent, and agent memory. They don't need an API key either.
 

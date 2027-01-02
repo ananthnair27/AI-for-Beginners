@@ -19,6 +19,8 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **pgvector** | Writes tables and queries, and measures recall with the real filter | Keeps the index in memory, updates the extension, and moves heavy searches to a replica |
 | **Embedding again** | Decides what counts as changed, and compares old and new model | Runs the queue, builds the second index, and watches its age |
 | **Same embedding recipe** | One function for questions and one for passages, with the recipe in Git | Stores the recipe with the index, and stops a release whose recipe differs |
+| **Understanding the question** | Writes the rewriting prompt and the list of allowed filters | Takes the user's rights from the login, and keeps them out of the model's hands |
+| **Checks on the answer** | Checks sources and figures in code | Records each step, so that any answer can be explained later |
 
 ## How it fits together
 

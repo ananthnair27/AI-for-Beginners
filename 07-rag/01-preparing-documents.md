@@ -38,7 +38,7 @@ Remove repeated menus and footers, duplicates, and old versions. If three versio
 | **Semantic** | Where the topic changes, judged by embeddings | Long text without headings. Costs more, and isn't always better |
 | **Parent and child** | Search small pieces, hand over the larger section around them | When small chunks match well but lack context |
 
-Typical starting point: 300 to 500 tokens, with 10 to 15% overlap. Then test, because the best size depends on your documents and questions.
+Typical starting point: 300 to 500 tokens, with 10 to 15% overlap. Then test, because the best size depends on your documents and questions. [Chunking in depth](15-chunking-in-depth.md) compares eight ways, with measurements.
 
 Keep tables whole, and repeat the header row if you have to split one.
 
