@@ -153,6 +153,7 @@ One line per term, with a link to the lesson that explains it.
 | **Generative AI (GenAI)** | AI that creates new content | [What is generative AI?](01-the-big-picture/04-what-is-generative-ai.md) |
 | **Golden path** | The easy, supported way to do a common task in a company | [The two viewpoints](TWO-VIEWPOINTS.md) |
 | **Goodput** | The share of time in which a training job makes progress that's kept | [The architecture of training](14-mlops-and-the-ai-platform/02-training-architecture.md) |
+| **Gotcha** | A mistake that is easy to make and hard to see | [Gotchas](GOTCHAS.md) |
 | **GPU** | A chip that does thousands of simple calculations at once | [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md) |
 | **Gradient accumulation** | Adding up several small batches before one update | [Training in practice](04-deep-learning/05-training-in-practice.md) |
 | **Gradient boosting** | Growing trees in turn, each repairing the errors of the earlier ones | [Trees, forests and boosting](02-machine-learning/07-trees-and-boosting.md) |

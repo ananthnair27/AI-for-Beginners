@@ -49,6 +49,10 @@ Something you planned: another model, a simpler answer, a saved answer, or an ho
 The provider may have changed the model, a data pipeline may have failed, documents may have changed, or users may be asking new things.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

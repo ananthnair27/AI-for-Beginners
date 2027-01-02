@@ -57,6 +57,10 @@ Each value makes a new series to store. With a million users, Prometheus runs ou
 Whether this user may see that piece of data. It only sees text. Rights belong in the application and its tools.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

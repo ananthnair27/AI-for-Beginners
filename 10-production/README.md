@@ -30,6 +30,10 @@ An alert tells you after the money is spent, and someone has to be awake to reac
 It starts a fresh copy to get back to the number you asked for. Anything saved only inside the old one is lost.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

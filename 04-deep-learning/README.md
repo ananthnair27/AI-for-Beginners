@@ -40,6 +40,10 @@ Both do huge numbers of multiplications at once. A GPU is flexible and sold by s
 Memory. At 16 bits per parameter, a model needs about 2 GB per billion parameters just to hold its weights.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

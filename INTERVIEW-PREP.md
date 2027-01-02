@@ -2,6 +2,8 @@
 
 274 questions with short model answers, grouped by section. Each set goes from basics, to deeper questions, to scenarios. The questions were written for this repository. They cover common topics and aren't taken from any company's interviews.
 
+Interviewers like to ask what can go wrong. The [gotchas](GOTCHAS.md) of each section are good material for that.
+
 ## The questions
 
 | Section | Questions |

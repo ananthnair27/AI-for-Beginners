@@ -51,6 +51,10 @@ It rereads the first results, each one together with the question, and puts the 
 No error. Questions and passages now live on different maps, so search returns wrong passages, or quietly worse ones. Embed all passages again into a second index, and switch both together.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

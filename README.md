@@ -24,7 +24,7 @@ graph TD
     A --> M["13. Responsible AI: read any time"]
 ```
 
-Sections 1 to 14 also have:
+Every section also has its **[gotchas](GOTCHAS.md)**: mistakes that are easy to make and hard to see, with the sign and the way out. Sections 1 to 14 also have:
 
 - **[Two viewpoints](TWO-VIEWPOINTS.md):** how a software developer builds these ideas, and how a platform engineer runs them
 - **[Interview questions](INTERVIEW-PREP.md)** with model answers
@@ -260,13 +260,14 @@ Preparing for companies such as Meta and Google.
 | Building search or a document assistant | Sections 5, 6 and 7 |
 | An MLOps or ML infrastructure engineer, or becoming one | Sections 2 and 4, then 10, 12 and 14 |
 | Preparing for an interview | [Interview prep](INTERVIEW-PREP.md), then [section 15](15-big-tech-interviews/README.md) |
+| Wondering why something that runs is still wrong | [Gotchas](GOTCHAS.md) |
 | Deciding whether your organization should use AI | Sections 1 and 13, plus [choosing a model](06-using-llms/07-choosing-a-model.md) |
 
 ## How each lesson works
 
 Most lessons have the same parts: the idea in one line, an everyday analogy, **where that analogy breaks**, how it really works, and the key points. Analogies are good for getting started and misleading if pushed too far, so the limits are spelled out.
 
-Each section's own page has questions to check yourself with, and a longer set of interview questions.
+Each section's own page has questions to check yourself with, its gotchas, and a longer set of interview questions.
 
 ## Run the examples
 
@@ -329,6 +330,7 @@ python examples/01_rules_vs_learning.py
 | [47_llm_capacity.py](examples/47_llm_capacity.py) | Pay per token, reserve capacity, or rent GPUs? One day, hour by hour | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
 | [48_semantic_layer.py](examples/48_semantic_layer.py) | The same question, with guessed SQL and with agreed definitions | [The semantic layer](03-data-engineering/14-semantic-layer.md) |
 | [49_same_embedding_model.py](examples/49_same_embedding_model.py) | What happens when questions use another embedding model | [Semantic search](07-rag/12-semantic-search.md) |
+| [50_gotchas.py](examples/50_gotchas.py) | Ten traps where the numbers look fine and are wrong | [Gotchas](GOTCHAS.md) |
 
 The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, RAG on PostgreSQL, a deep agent, and agent memory. They don't need an API key either.
 

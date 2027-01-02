@@ -2,6 +2,13 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: seventeenth update
+
+- **[Gotchas](GOTCHAS.md)** for every section: 286 mistakes that are easy to make and hard to see, each with the sign you'd notice and a way out.
+- The seven families behind them, and a short list to check at the end of each page.
+- A [new example](examples/50_gotchas.py) that measures ten of them.
+- Nothing was renumbered.
+
 ## January 2027: sixteenth update
 
 - **[The semantic layer](03-data-engineering/14-semantic-layer.md)**: one definition for each number, for people and agents.
