@@ -57,7 +57,7 @@ Improve the weakest part first. And make parts *optional* where you can: without
 | **Warm standby** | Everything runs, but small | Minutes | Medium |
 | **Active-active** | Both serve users all the time | Seconds | High. And two places can change the same data |
 
-Most AI assistants do well with three zones in one region, plus a pilot light. AI adds two special questions: **is there a model in the other region**, and **is your quota there large enough?** A region without permission to use GPUs or models is only a folder with files.
+Most AI assistants do well with three zones in one region, plus a pilot light. AI adds two special questions: **is there a model in the other region**, and **is your quota there large enough?** A region without permission to use GPUs or models is only a folder with files. How you [buy model capacity](../06-using-llms/16-llm-deployment-models.md) decides what happens on that day.
 
 ## What is an AI system made of?
 

@@ -44,7 +44,7 @@ Compare this with your limit *before* launch day, because raising it can take ti
 | Spread over regions or providers | More to manage |
 | Buy **reserved capacity** | Predictable, and you pay for it day and night |
 
-Put live users and batch jobs on separate limits, or a nightly job will ruin somebody's morning.
+Put live users and batch jobs on separate limits, or a nightly job will ruin somebody's morning. When reserving pays off: [LLM deployment models](../06-using-llms/16-llm-deployment-models.md).
 
 ## If you run your own models
 

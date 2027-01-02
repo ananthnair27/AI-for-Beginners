@@ -17,6 +17,7 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Where models run** | Calls one address, and labels each request with how sensitive its data is | Runs own models and vendors behind it, and decides which data may go where |
 | **Keeping clients apart** | Takes the client from the login, and puts it into every query and cache key | Separate keys, storage and limits for each client, and a test that tries to cross over |
 | **Effort and batch** | Measures which effort is enough | Runs batches with IDs, retries, and a check of each result |
+| **Deployment of an LLM** | Says what can wait, and measures tokens per minute | Chooses per token, reserved or batch, and the region, and plans the overflow |
 
 ## How it fits together
 

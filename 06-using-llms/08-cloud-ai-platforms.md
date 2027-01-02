@@ -75,6 +75,8 @@ graph TD
     AG -.-> OB["Evaluation and tracing"]
 ```
 
+What global, data zone, provisioned, priority and batch mean: [LLM deployment models](16-llm-deployment-models.md).
+
 ## Cloud platform, or straight to the model maker?
 
 | | Direct (OpenAI, Anthropic, Google AI Studio...) | Cloud platform |

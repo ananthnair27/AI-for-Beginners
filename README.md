@@ -115,6 +115,7 @@ Getting reliable work out of a model.
 - [Where should the model run?](06-using-llms/13-where-should-the-model-run.md): on-premises, edge, hybrid or vendor hosted, and which models fit
 - [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md): storage, training, and how customers are kept apart
 - [Thinking effort and batch jobs](06-using-llms/15-thinking-effort-and-batch-jobs.md): two settings that change the bill
+- [LLM deployment models](06-using-llms/16-llm-deployment-models.md): pay per token, batch, reserved or your own endpoint, and which region
 
 ### [7. RAG in depth](07-rag/README.md)
 Answering from your own documents, and measuring how well.
@@ -322,6 +323,7 @@ python examples/01_rules_vs_learning.py
 | [44_agent_roles.py](examples/44_agent_roles.py) | Router, planner, executor, workers, critic and supervisor in one small team | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 | [45_agent_cards.py](examples/45_agent_cards.py) | Checks agent cards, and chooses a specialist by its skills | [Agent cards in depth](08-agentic-ai/28-agent-cards.md) |
 | [46_agent_failover.py](examples/46_agent_failover.py) | An agent crashes during a refund: paid once, twice or never? | [Agents that survive failures](12-sre-for-ai/09-agents-that-survive-failures.md) |
+| [47_llm_capacity.py](examples/47_llm_capacity.py) | Pay per token, reserve capacity, or rent GPUs? One day, hour by hour | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
 
 The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, RAG on PostgreSQL, a deep agent, and agent memory. They don't need an API key either.
 

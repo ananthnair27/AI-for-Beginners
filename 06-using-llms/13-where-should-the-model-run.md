@@ -37,6 +37,8 @@ graph TD
 
 **Your own account in a cloud** (*private cloud*, VPC) stands in between: you rent the GPUs and run an open model there. You have control over the software, without buying machines.
 
+**"Vendor hosted" has several forms,** too: per token, reserved, batch, or an endpoint of your own. See [LLM deployment models](16-llm-deployment-models.md).
+
 ## On-premises: which models?
 
 **Any model whose weights you can download, if it fits and its license allows your use.** Two numbers matter: *total* parameters decide the memory, and *active* ones the speed.

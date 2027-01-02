@@ -48,6 +48,13 @@ On-premises when data may not leave or control matters most. Edge when there's n
 *Read more:* [Where should the model run?](13-where-should-the-model-run.md)
 </details>
 
+<details><summary>Which ways are there to deploy a hosted LLM?</summary>
+
+Per token on shared machines, with priority for more money or flex for less. As a batch for about half, if it may take a day. Reserved capacity, paid by time. Or a dedicated endpoint with your own copy of a model. Separately, you choose where text is processed: worldwide, in an area such as the EU, or in one region.
+
+*Read more:* [LLM deployment models](16-llm-deployment-models.md)
+</details>
+
 ## Going deeper
 
 <details><summary>Explain LoRA. Why is it so much cheaper than full fine-tuning?</summary>
@@ -134,6 +141,13 @@ When nobody is waiting: tests, tagging an archive, training data. It usually cos
 *Read more:* [Thinking effort and batch jobs](15-thinking-effort-and-batch-jobs.md)
 </details>
 
+<details><summary>When does reserved (provisioned) capacity pay off?</summary>
+
+When it's used enough of the day. Divide the unit's hourly price by what the same tokens cost when paid one by one: that's the break-even use, such as 56%. An office assistant that sleeps at night seldom reaches it for its peak. So reserve only the base, and let peaks overflow to pay per token.
+
+*Read more:* [LLM deployment models](16-llm-deployment-models.md)
+</details>
+
 ## Scenarios
 
 <details><summary>A prompt works in testing and fails on 10% of real inputs. What do you do?</summary>
@@ -169,6 +183,13 @@ Ask first what the law and the contracts allow. Then compare an open model on-pr
 Take the client from the login, never from the prompt. Enforce the filter in the database, and put the client into cache keys, memory, files and traces. Give strict clients their own index and key. Test the border in each release by trying to cross it.
 
 *Read more:* [How vendors protect your data](14-how-vendors-protect-your-data.md)
+</details>
+
+<details><summary>Your assistant returns 429 errors every morning at nine. What do you do?</summary>
+
+Look at tokens per minute by hour, and at who uses them. Move background jobs to batch or to the night. Shorten prompts and use caching. Then choose: a wider region if the data allows it, priority for live users, or reserved capacity for the base with overflow. Retry once after the time given, and then use the next step in the gateway.
+
+*Read more:* [LLM deployment models](16-llm-deployment-models.md)
 </details>
 
 ---
