@@ -117,7 +117,7 @@ It's like hiring: first scan the résumés, then interview a few, then hold a lo
 
 | Use | How |
 | --- | --- |
-| **Semantic search and [RAG](../07-rag/README.md)** | Find the passages nearest to the question |
+| **[Semantic search](../07-rag/12-semantic-search.md) and [RAG](../07-rag/README.md)** | Find the passages nearest to the question |
 | **Recommendations** | "More like this" |
 | **Finding duplicates** | Support tickets that say the same thing |
 | **Grouping** | Cluster 10,000 comments into themes |

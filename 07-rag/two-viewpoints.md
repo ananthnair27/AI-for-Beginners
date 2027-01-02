@@ -18,6 +18,7 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Agentic RAG** | Writes the tool's description, grades passages, sets the limit of searches | Watches searches per question, and keeps rights inside the search tool |
 | **pgvector** | Writes tables and queries, and measures recall with the real filter | Keeps the index in memory, updates the extension, and moves heavy searches to a replica |
 | **Embedding again** | Decides what counts as changed, and compares old and new model | Runs the queue, builds the second index, and watches its age |
+| **Same embedding recipe** | One function for questions and one for passages, with the recipe in Git | Stores the recipe with the index, and stops a release whose recipe differs |
 
 ## How it fits together
 

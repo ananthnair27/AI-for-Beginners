@@ -48,6 +48,8 @@ Do this by hand for 20 wrong answers and count the causes. You'll know what to w
 | Makes things up when it finds nothing | No instruction, or no minimum score, for saying "I don't know" |
 | Answers differ between runs | Results with nearly equal scores, and randomness in the model |
 
+Mistakes with embeddings seldom show an error. [Gotchas in embeddings and RAG](13-embedding-and-rag-gotchas.md) lists them, with six tests.
+
 ## The prompt
 
 A reliable starting point:

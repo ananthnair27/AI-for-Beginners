@@ -15,6 +15,7 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Residency and access** | Labels sensitive columns | Keeps data in the right region, and enforces access by role |
 | **Index for RAG** | Writes extraction, splitting and metadata | Runs change events, the vector store, backups and blue-green switches |
 | **Deletion** | Handles "deleted" as an event of its own | Proves that the data is gone, including from backups after the agreed time |
+| **Semantic layer** | Writes metrics, synonyms and tests, and the agent's tool | Runs the layer, keeps rights and definitions the same for dashboards and agents |
 
 ## How it fits together
 

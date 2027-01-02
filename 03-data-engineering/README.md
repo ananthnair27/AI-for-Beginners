@@ -19,6 +19,7 @@ Every model in this repository is built on data that somebody had to collect, cl
 11. [Preparing training data](11-preparing-training-data.md): cleaning, splitting, labeling
 12. [Watching data for AI](12-watching-data-for-ai.md): checks, drift and alarms
 13. [Data terms in one place](13-data-terms.md): a reference to come back to
+14. [The semantic layer](14-semantic-layer.md): one definition for each number, for people and agents
 
 ## The whole journey in one picture
 

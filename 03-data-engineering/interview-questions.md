@@ -34,6 +34,13 @@ OLTP handles many small everyday transactions, such as placing an order. OLAP an
 *Read more:* [Databases, warehouses, lakes and lakehouses](02-warehouses-lakes-and-lakehouses.md)
 </details>
 
+<details><summary>What is a semantic layer?</summary>
+
+One place, between the tables and everyone who asks, where each measure, grouping and join is defined once, in business words. Dashboards, people and AI agents ask for "revenue by country", and the layer builds the same correct SQL each time. Without it, every team and every model guesses what "revenue" means.
+
+*Read more:* [The semantic layer](14-semantic-layer.md)
+</details>
+
 ## Going deeper
 
 <details><summary>What does idempotent mean, and why does it matter in a pipeline?</summary>
@@ -113,6 +120,13 @@ Detect new, changed and *deleted* documents. Parse, clean and split them, attach
 Never mix two embedding models in one index. Build a second index beside the first, keep both up to date, compare them on your test questions, move traffic across, and keep the old one until you're sure. That's a blue-green switch.
 
 *Read more:* [Pipelines for RAG and agents](10-pipelines-for-rag-and-agents.md)
+</details>
+
+<details><summary>Your data agent and the finance dashboard show different revenue. What do you do?</summary>
+
+Compare the two queries, and look at the usual suspects: refunds, test customers, tax, time zones, and a join that counts an order once per item. Then agree on one definition with finance, and put it into a semantic layer that both must use. Give the agent a tool that takes a metric and a grouping, and not free SQL for official numbers. Add known totals as tests.
+
+*Read more:* [The semantic layer](14-semantic-layer.md)
 </details>
 
 ---

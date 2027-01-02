@@ -23,7 +23,7 @@ Imagine two librarians. One has memorized **every word** in every book, and has 
 | **How** | Matches words, giving rare words more weight. **BM25** is the standard formula | Compares embeddings |
 | **Finds** | `XJ-4410`, names, exact phrases | "Money back" when the page says "refund" |
 | **Misses** | Different words, same idea | Exact codes, rare names, sometimes "not" |
-| **Cost** | Very cheap | Needs an embedding model |
+| **Cost** | Very cheap | Needs an embedding model, [the same one for question and passages](12-semantic-search.md) |
 
 Ask both librarians. That's **hybrid search**.
 

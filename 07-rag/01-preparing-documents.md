@@ -57,7 +57,7 @@ An **embedding model** turns each chunk into [a point on the map of meaning](../
 - Test on your own questions. Public rankings such as [MTEB](https://huggingface.co/spaces/mteb/leaderboard) help with a shortlist.
 - Check languages, the maximum length, and whether you can run it yourself.
 - More dimensions means more storage and slower search. Some models let you shorten the vectors and lose only a little.
-- **Use the same model for documents and questions.** If you change it, you must embed everything again.
+- **Use the same model for documents and questions.** Mixing two gives no error, only wrong or quietly worse results. [Semantic search](12-semantic-search.md#the-golden-rule-one-model-for-both-sides) shows it, measured. If you change the model, you must embed everything again.
 
 ## 6. Index
 

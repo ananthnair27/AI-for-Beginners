@@ -59,7 +59,7 @@ Code has Git. Data changes too, and without versions you can't explain why March
 
 - Give them **read-only** access by default, limited to what the user they act for may see.
 - Point them at **clean, documented tables**, not raw ones with names like `tbl_cust_v2_final`.
-- Provide definitions through a [semantic layer](05-data-modeling.md), so "revenue" means one thing.
+- Provide definitions through a [semantic layer](14-semantic-layer.md), so "revenue" means one thing.
 - Good column descriptions used to be a courtesy. Now they are instructions.
 
 ## "Is our data ready for AI?"

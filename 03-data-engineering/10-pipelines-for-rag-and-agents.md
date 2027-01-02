@@ -107,7 +107,7 @@ An index suits documents. It's the wrong place for facts that change by the minu
 | --- | --- |
 | Policies, manuals, past tickets | Search index |
 | Order status, balance, stock | A tool, asking the live system |
-| "How many orders last quarter?" | A query on a clean table, through a [semantic layer](05-data-modeling.md) |
+| "How many orders last quarter?" | A query on a clean table, through a [semantic layer](14-semantic-layer.md) |
 | What the user said last week | [Memory](../08-agentic-ai/03-memory-and-context.md), with their permission |
 
 Give agents their own **read-only copy** or views, with limits on time and rows. One clumsy query from an agent shouldn't slow down the shop.
