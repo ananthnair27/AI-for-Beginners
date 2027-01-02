@@ -68,6 +68,8 @@ Good habits:
 - **Respect privacy.** Let people see and delete what is stored about them, and keep one user's memory away from another's.
 - **Guard what gets written.** If an attacker can plant a false "fact", it will affect every later session. This is *memory poisoning*.
 
+To build each kind, see [Building agent memory](22-building-agent-memory.md). For the bill, see [Long chats and their cost](23-long-chats-and-their-cost.md).
+
 ## Saving progress
 
 Memory also lets long jobs survive a crash. A **checkpoint** saves the agent's state after each step, as a video game does. If something fails at step 12, you resume at step 12. It also allows a pause while a person decides whether to approve something.

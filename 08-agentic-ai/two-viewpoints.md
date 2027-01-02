@@ -22,6 +22,8 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Agent identity** | Asks for the smallest permission, for a short time | Runs the login service, and replaces tokens |
 | **Deep agents** | Writes the plan's rules, the helpers' jobs, and what "finished" means | Provides the sandbox, storage for files, resuming, and one budget for all helpers |
 | **Voice agents** | Keeps answers short, and handles interruptions | Measures the time to the first sound, and runs all parts in one region |
+| **Long-term memory** | Decides which facts are kept, with key, date and source | Runs the store, filters by user in code, deletes on request |
+| **Long chats** | Writes the summary prompt, and tests that limits survive | Watches the share of cached input, and labels the cost of summaries |
 
 ## How it fits together
 

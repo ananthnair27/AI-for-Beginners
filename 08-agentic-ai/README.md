@@ -27,6 +27,8 @@ Turning a model that answers into a system that gets things done. Each lesson ad
 19. [Agent workflows as graphs](19-agent-workflows-as-graphs.md): when a graph helps, and when it is overkill
 20. [Deep agents](20-deep-agents.md): a plan, files and helpers for long tasks, and one to build
 21. [Voice agents](21-voice-agents.md): fast answers, interruptions, and writing for the ear
+22. [Building agent memory](22-building-agent-memory.md): four kinds, each with code, and summaries that keep what matters
+23. [Long chats and their cost](23-long-chats-and-their-cost.md): why the bill explodes, seven ways out, and what those cost
 
 ## Check yourself
 

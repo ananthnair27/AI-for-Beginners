@@ -15,8 +15,11 @@ One line per term, with a link to the lesson that explains it.
 | **Agent graph** | A workflow drawn as steps and arrows, with saved state | [Agent workflows as graphs](08-agentic-ai/19-agent-workflows-as-graphs.md) |
 | **Agent identity** | An agent's own login, so that it can be limited, recorded and switched off | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
 | **Agent registry** | The list of approved agents, with an owner for each | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
+| **Agent sprawl** | Many agents that nobody keeps track of | [Governing agents](13-responsible-ai/06-governing-agents.md) |
 | **Agentic RAG** | RAG in which the model decides when and what to search | [Agentic RAG in depth](07-rag/09-agentic-rag-in-depth.md) |
 | **AGI (artificial general intelligence)** | AI able to do most intellectual tasks a person can. There is no agreed definition | [What is AI?](01-the-big-picture/01-what-is-ai.md) |
+| **AI governance** | Who decides about AI systems, how, and how it is proven | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
+| **AI inventory** | The list of every use of AI, with owner and risk level | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
 | **AI winter** | A period when interest and money for AI dried up | [A short history of AI](01-the-big-picture/08-a-short-history.md) |
 | **Air-gapped** | Without any connection to the outside | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) |
 | **Alias (model)** | A movable name, such as "champion", that points to one version of a model | [MLflow: the lab notebook](14-mlops-and-the-ai-platform/04-mlflow.md) |
@@ -72,6 +75,7 @@ One line per term, with a link to the lesson that explains it.
 | **Contamination** | Test questions that slipped into the training data | [Preparing training data](03-data-engineering/11-preparing-training-data.md) |
 | **Context engineering** | Choosing what information the model sees at each step | [Memory and context](08-agentic-ai/03-memory-and-context.md) |
 | **Context propagation** | Passing a trace's number along with each call, so the trace stays whole | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
+| **Context rot** | Answers that get worse as the context gets longer | [Long chats and their cost](08-agentic-ai/23-long-chats-and-their-cost.md) |
 | **Context window** | Everything a model can see at once, measured in tokens | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
 | **Contextual retrieval** | Adding a short explanation to each chunk before indexing it | [Preparing documents](07-rag/01-preparing-documents.md) |
 | **Continuous training** | Making new models automatically when data or quality changes | [What is MLOps?](14-mlops-and-the-ai-platform/01-what-is-mlops.md) |
@@ -99,6 +103,7 @@ One line per term, with a link to the lesson that explains it.
 | **Deep agent** | An agent for long tasks, with a plan, files, helpers and detailed instructions | [Deep agents](08-agentic-ai/20-deep-agents.md) |
 | **Deep learning (DL)** | Machine learning with many-layered neural networks | [What is deep learning?](01-the-big-picture/03-what-is-deep-learning.md) |
 | **Denial of wallet** | An attack that runs up your bill | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
+| **Deployer** | In the EU AI Act, whoever uses an AI system at work | [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md) |
 | **Diarization** | Finding out who spoke when | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) |
 | **Differential privacy** | Adding noise so that a result says nothing about any one person | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) |
 | **Diffusion** | Creating images by removing noise step by step | [Images and multimodal models](05-generative-ai-and-llms/05-images-and-multimodal.md) |
@@ -111,6 +116,7 @@ One line per term, with a link to the lesson that explains it.
 | **ELT** | Loading raw data first, then transforming it in place | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | **Embedding** | A list of numbers that captures meaning | [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md) |
 | **Entity resolution** | Finding out which names mean the same thing | [Building a knowledge graph](07-rag/08-building-a-knowledge-graph.md) |
+| **Episodic memory** | What an agent remembers having happened | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) |
 | **Epoch** | One full pass through the training data | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
 | **Epsilon (ε)** | How much a private result may leak. Smaller is more private | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) |
 | **Error analysis** | Reading failures and grouping them by cause | [Building an evaluation](09-evaluation/01-building-an-evaluation.md) |
@@ -156,9 +162,11 @@ One line per term, with a link to the lesson that explains it.
 | **Hybrid search** | Combining keyword search and meaning search | [Finding the right passages](07-rag/02-finding-the-right-passages.md) |
 | **Hyperparameter** | A setting you choose before training | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
 | **Idempotent** | Safe to run twice, with the same result | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
+| **Impact assessment** | Thinking through who could be harmed, before building | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
 | **Incident** | A problem serious enough to need an organized response | [Incidents](12-sre-for-ai/06-incidents.md) |
 | **Indirect prompt injection** | Hidden instructions in something the AI reads | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **Inference** | Using a trained model | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
+| **ISO/IEC 42001** | A standard for how an organization manages AI, which can be certified | [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md) |
 | **Jaeger** | Stores and shows traces of any software | [Jaeger and Langfuse: two ways to see a request](14-mlops-and-the-ai-platform/09-jaeger-and-langfuse.md) |
 | **Jailbreak** | Talking a model out of its safety rules | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **Kafka** | A widely used log for streaming events | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
@@ -203,6 +211,7 @@ One line per term, with a link to the lesson that explains it.
 | **nDCG** | A ranking score that rewards good results near the top | [RAG metrics](07-rag/04-rag-metrics.md) |
 | **NeMo** | NVIDIA's family of tools for building models and agents | [Responsible AI in the gateway, and NVIDIA NeMo](14-mlops-and-the-ai-platform/11-responsible-ai-and-nemo.md) |
 | **Neural network** | Layers of simple connected units that learn from data | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
+| **NIST AI RMF** | A free US framework for AI risks: Govern, Map, Measure, Manage | [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md) |
 | **NPU** | A small, low-power AI chip in phones and laptops | [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md) |
 | **OLTP / OLAP** | Everyday transactions, and large-scale analysis | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
 | **On-premises** | On your own servers, in your own building | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) |
@@ -226,6 +235,7 @@ One line per term, with a link to the lesson that explains it.
 | **Pre-training** | The first, largest stage of training, on broad data | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
 | **Precision** | Of the items flagged, the share that were right | [Is the model any good?](02-machine-learning/04-evaluating-models.md) |
 | **Prefill and decode** | Reading the prompt, and writing the answer | [The architecture of inference](14-mlops-and-the-ai-platform/03-inference-architecture.md) |
+| **Procedural memory** | Rules on how an agent does its work | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) |
 | **Prometheus** | Collects numbers from services and evaluates alert rules | [Prometheus and Grafana](14-mlops-and-the-ai-platform/08-prometheus-and-grafana.md) |
 | **Prompt** | The input you give a model | [Prompting](06-using-llms/01-prompting.md) |
 | **Prompt chaining** | Splitting a job into prompts that feed one another | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) |
@@ -263,9 +273,11 @@ One line per term, with a link to the lesson that explains it.
 | **Self-consistency** | Asking several times and taking the most common answer | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) |
 | **Self-supervised learning** | Learning by predicting hidden parts of the data | [Types of learning](02-machine-learning/02-types-of-learning.md) |
 | **Semantic layer** | One shared definition for each business measure | [Organizing data for questions](03-data-engineering/05-data-modeling.md) |
+| **Semantic memory** | What an agent knows to be true, such as facts about a user | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) |
 | **Semantic similarity** | How close two texts are in meaning | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
 | **Server-side tool** | A tool that the model provider runs for you | [Server-side and client-side agents](08-agentic-ai/09-server-side-and-client-side-agents.md) |
 | **SFT (supervised fine-tuning)** | Fine-tuning on questions with ideal answers | [How to fine-tune, step by step](06-using-llms/05-how-to-fine-tune.md) |
+| **Shadow AI** | AI used at work without anyone responsible knowing | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
 | **Shadow deployment** | A new model gets a copy of real traffic, and nobody sees its answers | [The architecture of inference](14-mlops-and-the-ai-platform/03-inference-architecture.md) |
 | **Shared responsibility** | The vendor protects the service, you protect how you use it | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
 | **Simulated user** | An LLM that plays a customer, to test a system over several turns | [Conversations and live traffic](09-evaluation/08-conversations-and-live-traffic.md) |
@@ -278,6 +290,7 @@ One line per term, with a link to the lesson that explains it.
 | **Speculative decoding** | A small model drafts, and a large one checks several tokens at once | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
 | **SRE (site reliability engineering)** | Running software dependably, as an engineering discipline | [What SRE means for AI](12-sre-for-ai/01-what-sre-means-for-ai.md) |
 | **Star schema** | A table design with events in the middle and descriptions around it | [Organizing data for questions](03-data-engineering/05-data-modeling.md) |
+| **Statement of Applicability** | The list that says which ISO controls you use, and why | [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md) |
 | **Step-back prompting** | Asking for the general principle before the specific case | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) |
 | **Sticky routing** | Sending a conversation to the same server each time | [Load balancing and scaling agents](08-agentic-ai/17-load-balancing-and-scaling-agents.md) |
 | **Streaming (data)** | Handling each event soon after it happens | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
@@ -285,6 +298,7 @@ One line per term, with a link to the lesson that explains it.
 | **Supervised learning** | Learning from examples with correct answers | [Types of learning](02-machine-learning/02-types-of-learning.md) |
 | **Sycophancy** | A model's tendency to agree with or flatter the user | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
 | **Synthetic data** | Made-up data that resembles the real thing | [Data for AI](03-data-engineering/09-data-for-ai.md) |
+| **System card** | A record of a whole AI product, and not only its model | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
 | **System prompt** | Standing instructions for a whole conversation | [Prompting](06-using-llms/01-prompting.md) |
 | **Table format** | The layer that turns files into a proper table, such as Iceberg or Delta Lake | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
 | **Tail sampling** | Deciding which traces to keep after they're complete | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
@@ -316,5 +330,6 @@ One line per term, with a link to the lesson that explains it.
 | **Weight** | A parameter that says how much an input matters | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
 | **Word error rate (WER)** | Wrong, missing and added words, divided by the words spoken | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) |
 | **Workflow** | A series of AI steps fixed in advance by a developer | [Workflows and multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md) |
+| **Working memory** | What an agent has in front of it right now | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) |
 | **x402** | A way for programs to pay small amounts inside a web request | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
 | **Zero data retention** | The vendor stores no prompts and answers after replying | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |

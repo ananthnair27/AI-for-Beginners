@@ -86,6 +86,8 @@ Paying online was built for a person who clicks. If an agent pays, new questions
 - The same order can't be paid twice
 - A receipt and a trace for each purchase
 
+Who decides what an agent may do, and who answers for it: [Governing agents](../13-responsible-ai/06-governing-agents.md).
+
 ## Key points
 
 - Each agent has its own identity, and a small, short permission from the person it acts for.

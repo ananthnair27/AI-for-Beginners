@@ -150,6 +150,8 @@ From answering to doing.
 - [Agent workflows as graphs](08-agentic-ai/19-agent-workflows-as-graphs.md): when a graph helps, and when it is overkill
 - [Deep agents](08-agentic-ai/20-deep-agents.md): a plan, files and helpers for long tasks, and one to build
 - [Voice agents](08-agentic-ai/21-voice-agents.md): fast answers, interruptions, and writing for the ear
+- [Building agent memory](08-agentic-ai/22-building-agent-memory.md): four kinds, each with code, and summaries that keep what matters
+- [Long chats and their cost](08-agentic-ai/23-long-chats-and-their-cost.md): why the bill explodes, seven ways out, and what those cost
 
 ### [9. Evaluating AI systems](09-evaluation/README.md)
 Knowing whether it works, instead of hoping.
@@ -197,6 +199,9 @@ Fairness, privacy, rules and human control.
 - [Fairness, privacy and trust](13-responsible-ai/01-fairness-privacy-and-trust.md)
 - [Rules and oversight](13-responsible-ai/02-rules-and-oversight.md)
 - [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md): noise, federated learning, and the rest of the toolbox
+- [AI governance, day to day](13-responsible-ai/04-ai-governance.md): inventory, risk levels, roles, and proof
+- [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md): used in practice, and one set of records for all
+- [Governing agents](13-responsible-ai/06-governing-agents.md): freedom in steps, limits in code, and an owner
 
 ### [14. MLOps and the AI platform](14-mlops-and-the-ai-platform/README.md)
 The machinery behind AI: training, serving, gateways and observability.
@@ -296,8 +301,11 @@ python examples/01_rules_vs_learning.py
 | [35_privacy.py](examples/35_privacy.py) | Hiding one person in noise, and three hospitals learning together | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) |
 | [36_agentic_rag.py](examples/36_agentic_rag.py) | Three searches that depend on each other, and a check that prevents a confident mistake | [Agentic RAG in depth](07-rag/09-agentic-rag-in-depth.md) |
 | [37_guardrail_cost.py](examples/37_guardrail_cost.py) | What four checks add to the bill, and four ways to lower it | [What guardrails cost](11-guardrails-and-security/09-what-guardrails-cost.md) |
+| [38_governance_gate.py](examples/38_governance_gate.py) | A record for each system, and a gate that says what is missing | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
+| [39_agent_memory.py](examples/39_agent_memory.py) | Facts, events, rules and a summary, in one small class | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) |
+| [40_long_chat_cost.py](examples/40_long_chat_cost.py) | Seven ways to handle a long chat, with the bill for each | [Long chats and their cost](08-agentic-ai/23-long-chats-and-their-cost.md) |
 
-The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, and a deep agent. They don't need an API key either.
+The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, a deep agent, and agent memory. They don't need an API key either.
 
 ## Reference
 

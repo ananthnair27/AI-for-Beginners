@@ -2,6 +2,16 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: eleventh update
+
+- **[Building agent memory](08-agentic-ai/22-building-agent-memory.md)**: four kinds, each with code, and summaries that keep what matters.
+- **[Long chats and their cost](08-agentic-ai/23-long-chats-and-their-cost.md)**: why the bill explodes, seven ways out, and what those cost.
+- **[AI governance, day to day](13-responsible-ai/04-ai-governance.md)**: inventory, risk levels, roles, and proof.
+- **[Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md)**: used in practice, and one set of records for all.
+- **[Governing agents](13-responsible-ai/06-governing-agents.md)**: freedom in steps, limits in code, and an owner.
+- A [template](templates/ai-system-record.md) for recording an AI system, a [lab](labs/README.md) on memory, three new examples, and 241 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: tenth update
 
 - **[Recommender systems](02-machine-learning/10-recommender-systems.md)**: finding, ranking, and the loop they create.
@@ -143,6 +153,10 @@ These move fastest, so look at them first when updating.
 | Open speech models | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) | January 2027 |
 | Prices of guardrail services | [What guardrails cost](11-guardrails-and-security/09-what-guardrails-cost.md) | January 2027 |
 | Federated learning and private models | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) | January 2027 |
+| NIST's draft of version 2.0 | [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md) | January 2027 |
+| Colorado's law, and federal rules in the US | [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md) | January 2027 |
+| Prices and rules of prompt caching | [Long chats and their cost](08-agentic-ai/23-long-chats-and-their-cost.md) | January 2027 |
+| LangChain's summary settings | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) | January 2027 |
 | The whole snapshot | [AI right now](AI-RIGHT-NOW.md) | January 2027 |
 | Snowflake and Databricks products | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) | January 2027 |
 | Data tools and mergers | [The tools](03-data-engineering/07-the-data-toolbox.md) | January 2027 |

@@ -44,6 +44,7 @@ The model is only one part of the bill:
 | **Output tokens** | Hidden *thinking* tokens from reasoning models usually count as output |
 | **Tools** | Web searches, paid APIs, sandbox time |
 | **Search and storage** | Vector databases billed by the hour |
+| **Long chats, and shortening them** | The whole history is sent again each time, and [a summary is another call](../08-agentic-ai/23-long-chats-and-their-cost.md) |
 | **Guardrails** | Each check with a model is another call, with its own rules and input. For agents, at every step |
 | **Evaluation** | LLM judges also cost money |
 | **Failures and retries** | You pay for those too |

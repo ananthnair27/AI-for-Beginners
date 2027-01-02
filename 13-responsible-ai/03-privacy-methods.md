@@ -115,4 +115,4 @@ Most teams are done after step 2. [Flower](https://flower.ai/docs/) and NVIDIA F
 
 ---
 
-**Next:** [section 14. MLOps and the AI platform](../14-mlops-and-the-ai-platform/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [AI governance, day to day](04-ai-governance.md) · [Section overview](README.md) · [Home](../README.md)

@@ -139,6 +139,8 @@ Repeat after any change to the model, prompt or tools, and every few months anyw
 
 For each finding: the goal, the exact steps, how often it worked, what harm it could do, the likely cause, and a suggested fix. Anyone should be able to repeat it. Store the report safely, because it's a manual for attacking you.
 
+For high-risk systems, this report belongs in the [governance record](../13-responsible-ai/04-ai-governance.md), before anyone approves the release.
+
 ## Key points
 
 - Start from harms, and not from tricks.

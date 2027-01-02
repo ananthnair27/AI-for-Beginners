@@ -125,6 +125,8 @@ At this size, yes, probably. Reading and writing use the GPU differently, and lo
 First look at where tokens go. Then: shorter system prompts and a better cache hit rate. A small model for easy messages, with a check on quality. Quantization. Speculative decoding. Fuller GPUs, by filling the night with batch jobs. I'd measure quality after each step, and not at the end.
 </details>
 
+More on this: [Building agent memory](../08-agentic-ai/22-building-agent-memory.md), and [what long chats cost](../08-agentic-ai/23-long-chats-and-their-cost.md).
+
 ## Key points
 
 - Estimate early. It shows that the cache and the router decide the cost.

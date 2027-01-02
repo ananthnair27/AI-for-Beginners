@@ -62,6 +62,8 @@ Roughly in the order to try them:
 
 **Count the calls you don't see.** Guardrails, judges and retries are model calls too. [What guardrails cost](../11-guardrails-and-security/09-what-guardrails-cost.md) does the math.
 
+**Trim rarely, and a lot at once.** Dropping a little at every turn breaks the cache, and can cost more than sending everything. [Long chats and their cost](../08-agentic-ai/23-long-chats-and-their-cost.md) has the numbers.
+
 ## If you run your own model
 
 An API is the simplest start. Running your own makes sense for privacy, control, or steady high volume. Then you need a **serving engine**, which does a lot of clever work for you:

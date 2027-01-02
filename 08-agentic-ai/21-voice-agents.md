@@ -117,4 +117,4 @@ Three options are the most that people can remember by ear. For everything else,
 
 ---
 
-**Next:** [section 9. Evaluating AI systems](../09-evaluation/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Building agent memory](22-building-agent-memory.md) · [Section overview](README.md) · [Home](../README.md)
