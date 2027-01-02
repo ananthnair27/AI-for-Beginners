@@ -24,6 +24,9 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Voice agents** | Keeps answers short, and handles interruptions | Measures the time to the first sound, and runs all parts in one region |
 | **Long-term memory** | Decides which facts are kept, with key, date and source | Runs the store, filters by user in code, deletes on request |
 | **Long chats** | Writes the summary prompt, and tests that limits survive | Watches the share of cached input, and labels the cost of summaries |
+| **Skills** | Writes them, tests whether they load, and keeps them short | Keeps approved ones in one place, with versions and a review |
+| **Coding agents** | Writes the project file, reads the plan and the diff | Provides sandbox, hooks for everyone, and safe rights in CI |
+| **Tool calls** | Writes descriptions and helpful errors | Limits calls side by side, and watches errors by tool |
 
 ## How it fits together
 

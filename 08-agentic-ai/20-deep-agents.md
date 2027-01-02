@@ -60,7 +60,7 @@ The price: a helper knows only what you tell it. "Research the second one" is us
 
 ### 4. Detailed instructions
 
-The instructions of a good coding agent are many pages long: when to plan, when to ask, how to use each tool, with examples. In addition come **skills**, loaded only if needed, and a memory file with facts about this project.
+The instructions of a good coding agent are many pages long: when to plan, when to ask, how to use each tool, with examples. In addition come **[skills](24-skills.md)**, loaded only if needed, and a memory file with facts about this project.
 
 ## Build one
 

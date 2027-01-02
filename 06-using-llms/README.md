@@ -20,6 +20,7 @@ Getting useful, reliable work out of a model that already exists. Most people ne
 12. [Can you change the weights, and should you?](12-can-you-change-the-weights.md): twelve cases, and what is possible with open and closed models
 13. [Where should the model run?](13-where-should-the-model-run.md): on-premises, edge, hybrid or vendor hosted, and which models fit
 14. [How vendors protect your data](14-how-vendors-protect-your-data.md): storage, training, and how customers are kept apart
+15. [Thinking effort and batch jobs](15-thinking-effort-and-batch-jobs.md): two settings that change the bill
 
 ## Which should I use?
 

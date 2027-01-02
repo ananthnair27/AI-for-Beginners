@@ -81,6 +81,8 @@ Graphs are easier to predict, test and explain to an auditor. Model-driven agent
 
 Keep your prompts, tools and [evals](../09-evaluation/README.md) in your own plain files, separate from framework code. Then changing frameworks is a chore, not a disaster.
 
+For agents that work on code, see [Coding agents](25-coding-agents.md).
+
 ## Key points
 
 - A framework saves work on state, approval, retries and tracing.

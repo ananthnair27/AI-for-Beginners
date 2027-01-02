@@ -143,7 +143,7 @@ m.propose("Check the disk before an export.")
 m.approve("Check the disk before an export.")      # a person, and not the agent
 ```
 
-In practice, that's a file with rules or a [skill](12-agent-concepts.md) in version control, changed like code.
+In practice, that's a file with rules or a [skill](24-skills.md) in version control, changed like code.
 
 ## With a framework
 

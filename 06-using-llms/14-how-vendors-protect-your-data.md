@@ -180,4 +180,4 @@ A certificate shows that processes were checked. It doesn't show that *your* set
 
 ---
 
-**Next:** [section 7. RAG in depth](../07-rag/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Thinking effort and batch jobs](15-thinking-effort-and-batch-jobs.md) · [Section overview](README.md) · [Home](../README.md)

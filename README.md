@@ -114,6 +114,7 @@ Getting reliable work out of a model.
 - [Can you change the weights, and should you?](06-using-llms/12-can-you-change-the-weights.md): twelve cases, and what is possible with open and closed models
 - [Where should the model run?](06-using-llms/13-where-should-the-model-run.md): on-premises, edge, hybrid or vendor hosted, and which models fit
 - [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md): storage, training, and how customers are kept apart
+- [Thinking effort and batch jobs](06-using-llms/15-thinking-effort-and-batch-jobs.md): two settings that change the bill
 
 ### [7. RAG in depth](07-rag/README.md)
 Answering from your own documents, and measuring how well.
@@ -152,6 +153,9 @@ From answering to doing.
 - [Voice agents](08-agentic-ai/21-voice-agents.md): fast answers, interruptions, and writing for the ear
 - [Building agent memory](08-agentic-ai/22-building-agent-memory.md): four kinds, each with code, and summaries that keep what matters
 - [Long chats and their cost](08-agentic-ai/23-long-chats-and-their-cost.md): why the bill explodes, seven ways out, and what those cost
+- [Skills: know-how on demand](08-agentic-ai/24-skills.md): what they are, when to use one, and how to write it
+- [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md): project instructions, plan mode, hooks, large codebases, and CI/CD
+- [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md): may, must or must not, several at once, and errors that help
 
 ### [9. Evaluating AI systems](09-evaluation/README.md)
 Knowing whether it works, instead of hoping.
@@ -304,6 +308,9 @@ python examples/01_rules_vs_learning.py
 | [38_governance_gate.py](examples/38_governance_gate.py) | A record for each system, and a gate that says what is missing | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
 | [39_agent_memory.py](examples/39_agent_memory.py) | Facts, events, rules and a summary, in one small class | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) |
 | [40_long_chat_cost.py](examples/40_long_chat_cost.py) | Seven ways to handle a long chat, with the bill for each | [Long chats and their cost](08-agentic-ai/23-long-chats-and-their-cost.md) |
+| [41_skills.py](examples/41_skills.py) | A list of skills, with the full text loaded only when needed | [Skills: know-how on demand](08-agentic-ai/24-skills.md) |
+| [42_hooks.py](examples/42_hooks.py) | Code that refuses a step, or says "not finished yet" | [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md) |
+| [43_tool_calls.py](examples/43_tool_calls.py) | Calls side by side, and errors that say what to do | [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md) |
 
 The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, a deep agent, and agent memory. They don't need an API key either.
 

@@ -17,6 +17,7 @@ One line per term, with a link to the lesson that explains it.
 | **Agent registry** | The list of approved agents, with an owner for each | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
 | **Agent sprawl** | Many agents that nobody keeps track of | [Governing agents](13-responsible-ai/06-governing-agents.md) |
 | **Agentic RAG** | RAG in which the model decides when and what to search | [Agentic RAG in depth](07-rag/09-agentic-rag-in-depth.md) |
+| **AGENTS.md** | A text file with project instructions that many coding agents read | [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md) |
 | **AGI (artificial general intelligence)** | AI able to do most intellectual tasks a person can. There is no agreed definition | [What is AI?](01-the-big-picture/01-what-is-ai.md) |
 | **AI governance** | Who decides about AI systems, how, and how it is proven | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
 | **AI inventory** | The list of every use of AI, with owner and risk level | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
@@ -36,6 +37,7 @@ One line per term, with a link to the lesson that explains it.
 | **Backpropagation** | Working backwards from the error to find each weight's share of it | [How a network learns](04-deep-learning/02-how-networks-learn.md) |
 | **Barge-in** | Interrupting a voice agent while it speaks | [Voice agents](08-agentic-ai/21-voice-agents.md) |
 | **Base model** | A model after pre-training, before it is taught to be an assistant | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
+| **Batch job** | Many requests handed in at once, answered later, often at half price | [Thinking effort and batch jobs](06-using-llms/15-thinking-effort-and-batch-jobs.md) |
 | **Batch processing** | Handling data in groups, on a schedule | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | **Benchmark** | A public test for comparing models | [Benchmarks and tools](09-evaluation/05-benchmarks-and-tools.md) |
 | **Bias (fairness)** | Systematically worse results for some people | [Fairness, privacy and trust](13-responsible-ai/01-fairness-privacy-and-trust.md) |
@@ -154,6 +156,7 @@ One line per term, with a link to the lesson that explains it.
 | **Handoff** | One agent passing the whole conversation to another | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
 | **Harness** | Everything around the model that makes it an agent: loop, tools, rules, records | [What people mean by "harness"](08-agentic-ai/06-the-harness.md) |
 | **HNSW** | A popular index for quick vector search | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
+| **Hook** | Code that runs at a fixed moment of an agent's work, and may refuse a step | [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md) |
 | **Hugging Face** | The main place to share open models and data, and a set of free AI libraries | [Hugging Face](06-using-llms/06-hugging-face.md) |
 | **Human in the loop** | A person approves actions before they happen | [Human in, on and out of the loop](08-agentic-ai/10-human-in-the-loop.md) |
 | **Human on the loop** | The system acts while a person watches and can stop it | [Human in, on and out of the loop](08-agentic-ai/10-human-in-the-loop.md) |
@@ -222,12 +225,14 @@ One line per term, with a link to the lesson that explains it.
 | **Orchestrator (data)** | Software that runs pipeline steps in order and retries failures | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | **Over-refusal** | Blocking or declining good requests | [Tools and measuring](11-guardrails-and-security/08-tools-and-measuring.md) |
 | **Overfitting** | Memorizing the training data instead of learning the pattern | [Is the model any good?](02-machine-learning/04-evaluating-models.md) |
+| **Parallel tool calls** | Several tool calls that a model asks for in one answer | [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md) |
 | **Parameter** | A number the model learns | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
 | **Parquet** | A column-based file format, common in data lakes | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
 | **Pass@k and pass^k** | The chance that at least one, or that all, of k attempts succeed | [LLM metrics](09-evaluation/02-llm-metrics.md) |
 | **PEFT** | Fine-tuning that trains only a small number of parameters. Also a Hugging Face library | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **Perplexity** | How surprised a language model is by real text | [LLM metrics](09-evaluation/02-llm-metrics.md) |
 | **Pipeline parallelism** | Each GPU holds some of the layers | [Training on many GPUs](04-deep-learning/06-training-on-many-gpus.md) |
+| **Plan mode** | A mode in which an agent may read and plan, but not change anything | [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md) |
 | **Platform engineer** | Someone who builds the shared services that developers build on | [The two viewpoints](TWO-VIEWPOINTS.md) |
 | **Pod** | The smallest unit that Kubernetes runs | [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md) |
 | **Positional encoding** | Information about word order, added to or mixed into the embeddings | [The paper: "Attention Is All You Need"](05-generative-ai-and-llms/06-attention-is-all-you-need.md) |
@@ -236,6 +241,7 @@ One line per term, with a link to the lesson that explains it.
 | **Precision** | Of the items flagged, the share that were right | [Is the model any good?](02-machine-learning/04-evaluating-models.md) |
 | **Prefill and decode** | Reading the prompt, and writing the answer | [The architecture of inference](14-mlops-and-the-ai-platform/03-inference-architecture.md) |
 | **Procedural memory** | Rules on how an agent does its work | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) |
+| **Progressive disclosure** | Showing an agent a short list first, and details only when needed | [Skills: know-how on demand](08-agentic-ai/24-skills.md) |
 | **Prometheus** | Collects numbers from services and evaluates alert rules | [Prometheus and Grafana](14-mlops-and-the-ai-platform/08-prometheus-and-grafana.md) |
 | **Prompt** | The input you give a model | [Prompting](06-using-llms/01-prompting.md) |
 | **Prompt chaining** | Splitting a job into prompts that feed one another | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) |
@@ -281,7 +287,7 @@ One line per term, with a link to the lesson that explains it.
 | **Shadow deployment** | A new model gets a copy of real traffic, and nobody sees its answers | [The architecture of inference](14-mlops-and-the-ai-platform/03-inference-architecture.md) |
 | **Shared responsibility** | The vendor protects the service, you protect how you use it | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
 | **Simulated user** | An LLM that plays a customer, to test a system over several turns | [Conversations and live traffic](09-evaluation/08-conversations-and-live-traffic.md) |
-| **Skill** | A folder of instructions an agent loads when a task needs it | [Tools and MCP](08-agentic-ai/02-tools-and-mcp.md) |
+| **Skill** | A folder of instructions for one kind of task, loaded by an agent when needed | [Skills: know-how on demand](08-agentic-ai/24-skills.md) |
 | **SLI, SLO, SLA** | What you measure, the target you set, the promise in a contract | [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md) |
 | **Snowflake** | A cloud data platform that grew out of the data warehouse | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) |
 | **Softmax** | Turns scores into probabilities that add up to 1 | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
@@ -305,12 +311,14 @@ One line per term, with a link to the lesson that explains it.
 | **Temperature** | How adventurous a model is when choosing the next token | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
 | **Tensor parallelism** | Each layer's grid of numbers is split over several GPUs | [Training on many GPUs](04-deep-learning/06-training-on-many-gpus.md) |
 | **Text-to-SQL** | Having a model write a database query from a question | [Advanced patterns](07-rag/03-advanced-patterns.md) |
+| **Thinking effort** | The setting for how much a model thinks before it answers | [Thinking effort and batch jobs](06-using-llms/15-thinking-effort-and-batch-jobs.md) |
 | **Throughput** | How much work is done per second in total | [Speed and cost](10-production/01-speed-and-cost.md) |
 | **Timing side channel** | Learning a secret from how long an answer takes | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
 | **Toil** | Manual, repeated work that could be automated | [What SRE means for AI](12-sre-for-ai/01-what-sre-means-for-ai.md) |
 | **Token** | A chunk of text: a word, part of a word, or punctuation | [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md) |
 | **Token exchange** | Swapping a token for a smaller one that names both person and agent | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
 | **Tool** | A function a model can ask your code to run | [Tools and MCP](08-agentic-ai/02-tools-and-mcp.md) |
+| **Tool choice** | The setting that says whether a model may, must or must not call a tool | [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md) |
 | **Tool poisoning** | Hidden instructions in a tool's description | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **TPU** | Google's chip, built only for neural networks | [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md) |
 | **Trace** | A record of every step in one task | [Monitoring and tracing](10-production/03-monitoring-and-tracing.md) |

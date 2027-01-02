@@ -120,6 +120,20 @@ The first says that your text doesn't shape later models. It may still be stored
 *Read more:* [How vendors protect your data](14-how-vendors-protect-your-data.md)
 </details>
 
+<details><summary>How do you choose the thinking effort?</summary>
+
+Start low for sorting and extracting, medium for ordinary work, high for code, math and plans. Then measure on your own tasks: right answers, cost and time per level. Thinking is billed as output, so the highest level can cost many times more without being better.
+
+*Read more:* [Thinking effort and batch jobs](15-thinking-effort-and-batch-jobs.md)
+</details>
+
+<details><summary>When is a batch job the right choice?</summary>
+
+When nobody is waiting: tests, tagging an archive, training data. It usually costs half and may take up to a day. Try a few requests first, give each an ID because results come in any order, and repeat only the ones that failed.
+
+*Read more:* [Thinking effort and batch jobs](15-thinking-effort-and-batch-jobs.md)
+</details>
+
 ## Scenarios
 
 <details><summary>A prompt works in testing and fails on 10% of real inputs. What do you do?</summary>
