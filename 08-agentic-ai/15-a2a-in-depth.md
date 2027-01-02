@@ -42,18 +42,19 @@ It's at a fixed address, `https://their-domain/.well-known/agent-card.json`:
 ## The life of a task
 
 ```mermaid
-stateDiagram-v2
-    [*] --> Submitted
-    Submitted --> Working
-    Submitted --> Rejected
-    Working --> InputRequired: needs an answer
-    InputRequired --> Working: answer arrives
-    Working --> AuthRequired: needs permission
-    AuthRequired --> Working: permission given
-    Working --> Completed
-    Working --> Failed
-    Working --> Canceled
+graph TD
+    S["Submitted"] --> W["Working"]
+    S --> R["Rejected"]
+    W -->|"needs an answer"| I["Input required"]
+    W -->|"needs permission"| H["Auth required"]
+    I -.-> W
+    H -.-> W
+    W --> C["Completed"]
+    W --> F["Failed"]
+    W --> X["Canceled"]
 ```
+
+A dotted arrow means: as soon as the answer or the permission arrives, work goes on.
 
 A finished task stays finished. If you want a change, you start a new one in the same conversation (`contextId`).
 
