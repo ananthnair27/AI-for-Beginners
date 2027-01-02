@@ -41,6 +41,20 @@ When their text changes, and not by the calendar, because the same text and mode
 *Read more:* [Keeping the index fresh](11-keeping-the-index-fresh.md)
 </details>
 
+<details><summary>Why must the question be embedded with the same model as the passages?</summary>
+
+Each model learns its own map. The same place on two maps means something different, so distances between them say nothing. Nothing crashes, especially if both have the same number of dimensions. The rest of the recipe must fit too: version, dimensions, instructions for question and passage, and text cleaning. The exception is a model family that its maker built to share one space.
+
+*Read more:* [Semantic search](12-semantic-search.md)
+</details>
+
+<details><summary>What is the difference between a semantic layer and semantic search?</summary>
+
+A semantic layer defines what numbers in tables mean, and answers with exact calculations. Semantic search finds texts with a similar meaning, and answers with the nearest passages. "Revenue in May" needs the first, and "what is our refund policy" needs the second. A router can send each question to the right one.
+
+*Read more:* [Semantic search](12-semantic-search.md)
+</details>
+
 ## Going deeper
 
 <details><summary>What does a reranker do that embedding search doesn't?</summary>
@@ -120,6 +134,13 @@ Create a second table or index, and write changes to both. Fill in old passages 
 *Read more:* [Keeping the index fresh](11-keeping-the-index-fresh.md)
 </details>
 
+<details><summary>A colleague copied "similarity above 0.8 is a match" from a blog. What do you say?</summary>
+
+Every model has its own scale. With one model, 0.5 is a strong match, and with another, even unrelated texts score 0.8. So take questions with known answers, and some without any, score them with your own model, and choose the limit from that. Do it again when the model changes.
+
+*Read more:* [Gotchas in embeddings and RAG](13-embedding-and-rag-gotchas.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Users say the assistant gives wrong answers. How do you debug it?</summary>
@@ -155,6 +176,13 @@ Ask for 30 real questions, and test ordinary RAG on them. Help center questions 
 Search always returns the closest passage, here one about another project. Nobody checked that it was about the same thing, and every later step was built on it. Grade each passage, allow an empty result, and add questions without an answer to the test set.
 
 *Read more:* [Agentic RAG in depth](09-agentic-rag-in-depth.md)
+</details>
+
+<details><summary>Since last week's release, RAG answers are poor, but there are no errors. Where do you look?</summary>
+
+At what silently changed: the embedding model or its version in the question path, its instruction, the number of dimensions, text cleaning, or an index that is only half rebuilt. Count passages by model in the index. Embed one known passage again and compare it with the stored vector: it should be nearly identical. Then run the fixed test questions, and roll back to the release that passes.
+
+*Read more:* [Gotchas in embeddings and RAG](13-embedding-and-rag-gotchas.md)
 </details>
 
 ---

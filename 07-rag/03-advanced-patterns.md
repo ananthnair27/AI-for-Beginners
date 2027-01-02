@@ -69,7 +69,7 @@ A lot of knowledge sits in charts, drawings and slides. Two approaches:
 "What was our revenue in May?" shouldn't be answered from a paragraph. Let the model write SQL against a clean table, run it, and explain the result. This is **text-to-SQL**.
 
 - Give it read-only access, a time limit and a row limit.
-- Describe tables and columns well, ideally through a [semantic layer](../03-data-engineering/05-data-modeling.md).
+- Describe tables and columns well, ideally through a [semantic layer](../03-data-engineering/14-semantic-layer.md).
 - Show the query, so that someone can check it.
 
 A **router** can send each question to the right place: documents, database, or the web.

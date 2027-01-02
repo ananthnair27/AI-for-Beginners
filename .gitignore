@@ -7,3 +7,4 @@ mlflow.db
 mlruns/
 local_outputs/
 labs/mlops/pipeline.yaml
+labs/embeddings/models/

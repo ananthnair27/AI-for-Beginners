@@ -65,7 +65,7 @@ Too many tiny partitions slow things down. This is called the **small files prob
 
 Ask three teams for "active customers" and you may get three answers. A **semantic layer** (or *metrics layer*) defines each measure once, in one place, and every dashboard uses it.
 
-This now matters for AI too. When an assistant turns "how many active customers?" into SQL, it needs to know what your company means by *active*. Without that, it will guess.
+This now matters for AI too. When an assistant turns "how many active customers?" into SQL, it needs to know what your company means by *active*. Without that, it will guess. [The semantic layer](14-semantic-layer.md) has a whole lesson, with code and the usual traps.
 
 ## Key points
 

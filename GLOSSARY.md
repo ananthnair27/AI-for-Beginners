@@ -29,6 +29,7 @@ One line per term, with a link to the lesson that explains it.
 | **Approximate nearest neighbor (ANN)** | Finding very similar vectors quickly, with a small chance of missing the best | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
 | **Artifact (A2A)** | The result of a task | [A2A in depth](08-agentic-ai/15-a2a-in-depth.md) |
 | **Artificial intelligence (AI)** | Machines doing things that seem to need intelligence | [What is AI?](01-the-big-picture/01-what-is-ai.md) |
+| **Asymmetric search** | Searching long passages with a short question, often with an instruction for each side | [Semantic search](07-rag/12-semantic-search.md) |
 | **Attack success rate (ASR)** | The share of attack attempts that work | [Red teaming](11-guardrails-and-security/07-red-teaming.md) |
 | **Attack vector** | A way in for an attacker | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **Attention** | The method by which each token gathers relevant information from others | [Transformers and attention](05-generative-ai-and-llms/02-transformers-and-attention.md) |
@@ -121,6 +122,7 @@ One line per term, with a link to the lesson that explains it.
 | **Elicitation** | A server asks the person a question in the middle of a tool call | [MCP in depth](08-agentic-ai/14-mcp-in-depth.md) |
 | **ELT** | Loading raw data first, then transforming it in place | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | **Embedding** | A list of numbers that captures meaning | [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md) |
+| **Embedding recipe** | Everything that must match between questions and passages: model, version, dimensions, cleaning | [Semantic search](07-rag/12-semantic-search.md) |
 | **Entity resolution** | Finding out which names mean the same thing | [Building a knowledge graph](07-rag/08-building-a-knowledge-graph.md) |
 | **Episodic memory** | What an agent remembers having happened | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) |
 | **Epoch** | One full pass through the training data | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
@@ -135,6 +137,7 @@ One line per term, with a link to the lesson that explains it.
 | **Fail open, fail closed** | Letting requests through, or stopping them, when a check breaks | [Layers of guardrails](11-guardrails-and-security/03-layers-of-guardrails.md) |
 | **Failover** | Switching to the spare when the main part fails | [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md) |
 | **Faithfulness** | Whether every claim in an answer is supported by its sources | [RAG metrics](07-rag/04-rag-metrics.md) |
+| **Fan-out** | A join that repeats rows, so that sums come out too high | [The semantic layer](03-data-engineering/14-semantic-layer.md) |
 | **Feature** | A measurable property used as input | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
 | **Feature engineering** | Turning raw data into columns that help a model | [Preparing the columns](02-machine-learning/08-preparing-the-columns.md) |
 | **Feature store** | A place that serves the same model inputs for training and real use | [Data for AI](03-data-engineering/09-data-for-ai.md) |
@@ -211,6 +214,7 @@ One line per term, with a link to the lesson that explains it.
 | **MCP (Model Context Protocol)** | An open standard for connecting AI apps to tools and data | [Tools and MCP](08-agentic-ai/02-tools-and-mcp.md) |
 | **MCP Apps** | An extension that lets a tool bring its own small web page | [A2UI and AG-UI: agents that show screens](08-agentic-ai/16-a2ui-and-ag-ui.md) |
 | **Medallion layout** | Organizing data as bronze, silver and gold layers | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
+| **Metric** | A number the business watches, with one agreed calculation | [The semantic layer](03-data-engineering/14-semantic-layer.md) |
 | **Microsoft Foundry** | Microsoft's platform for AI models and agents, formerly Azure AI Foundry | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) |
 | **Mixed precision** | Using small number formats where possible, and exact ones where needed | [Training in practice](04-deep-learning/05-training-in-practice.md) |
 | **Mixture of experts** | A model design that uses only some of its parts for each token | [Transformers and attention](05-generative-ai-and-llms/02-transformers-and-attention.md) |
@@ -250,6 +254,7 @@ One line per term, with a link to the lesson that explains it.
 | **Planner** | An agent that writes the steps for a goal, without carrying them out | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 | **Platform engineer** | Someone who builds the shared services that developers build on | [The two viewpoints](TWO-VIEWPOINTS.md) |
 | **Pod** | The smallest unit that Kubernetes runs | [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md) |
+| **Pooling** | Turning the vectors of all tokens into one vector for the text | [Semantic search](07-rag/12-semantic-search.md) |
 | **Positional encoding** | Information about word order, added to or mixed into the embeddings | [The paper: "Attention Is All You Need"](05-generative-ai-and-llms/06-attention-is-all-you-need.md) |
 | **Postmortem** | A review after an incident, without blame | [Incidents](12-sre-for-ai/06-incidents.md) |
 | **Pre-training** | The first, largest stage of training, on broad data | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
@@ -301,8 +306,9 @@ One line per term, with a link to the lesson that explains it.
 | **Seasonality** | A pattern that repeats, such as every week or year | [Forecasting: time series](02-machine-learning/11-time-series-forecasting.md) |
 | **Self-consistency** | Asking several times and taking the most common answer | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) |
 | **Self-supervised learning** | Learning by predicting hidden parts of the data | [Types of learning](02-machine-learning/02-types-of-learning.md) |
-| **Semantic layer** | One shared definition for each business measure | [Organizing data for questions](03-data-engineering/05-data-modeling.md) |
+| **Semantic layer** | One place where each business number is defined, for people, dashboards and agents | [The semantic layer](03-data-engineering/14-semantic-layer.md) |
 | **Semantic memory** | What an agent knows to be true, such as facts about a user | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) |
+| **Semantic search** | Finding texts by meaning, by comparing embeddings of question and passages | [Semantic search](07-rag/12-semantic-search.md) |
 | **Semantic similarity** | How close two texts are in meaning | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
 | **Server-side tool** | A tool that the model provider runs for you | [Server-side and client-side agents](08-agentic-ai/09-server-side-and-client-side-agents.md) |
 | **SFT (supervised fine-tuning)** | Fine-tuning on questions with ideal answers | [How to fine-tune, step by step](06-using-llms/05-how-to-fine-tune.md) |
@@ -354,6 +360,7 @@ One line per term, with a link to the lesson that explains it.
 | **Transfer learning** | Reusing a trained model for a new job | [How a network learns](04-deep-learning/02-how-networks-learn.md) |
 | **Transformer** | The network design behind modern LLMs, built on attention | [Transformers and attention](05-generative-ai-and-llms/02-transformers-and-attention.md) |
 | **Triple** | One fact: thing, relation, thing | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
+| **Truncation** | Cutting off text that is longer than a model can read | [Gotchas in embeddings and RAG](07-rag/13-embedding-and-rag-gotchas.md) |
 | **Unsupervised learning** | Finding structure in data with no answers given | [Types of learning](02-machine-learning/02-types-of-learning.md) |
 | **Uplift modeling** | Predicting the effect of an action, and not just the outcome | [A project, start to finish](02-machine-learning/09-a-project-start-to-finish.md) |
 | **Vanishing gradient** | The learning signal fading away in the early layers of a deep network | [How a network learns](04-deep-learning/02-how-networks-learn.md) |

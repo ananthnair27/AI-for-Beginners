@@ -1,6 +1,6 @@
 # Labs
 
-Small, real setups to go with [section 14](../14-mlops-and-the-ai-platform/README.md) the agents in [section 8](../08-agentic-ai/README.md), and RAG in [section 7](../07-rag/README.md). Unlike the [examples](../README.md#run-the-examples), they need packages or Docker. None of them needs an API key.
+Small, real setups to go with [section 14](../14-mlops-and-the-ai-platform/README.md), the agents in [section 8](../08-agentic-ai/README.md), and RAG in [section 7](../07-rag/README.md). Unlike the [examples](../README.md#run-the-examples), they need packages or Docker. None of them needs an API key.
 
 Use a fresh virtual environment for each Python lab:
 
@@ -102,6 +102,23 @@ python measure.py    # accuracy, filters, size and aging of an index
 With `DATABASE_URL`, it uses your own *test* database. It then deletes and creates a schema called `rag_lab`.
 
 Explained in [RAG with PostgreSQL and pgvector](../07-rag/10-rag-with-pgvector.md) and [Keeping the index fresh](../07-rag/11-keeping-the-index-fresh.md).
+
+## Embeddings, measured
+
+No key. Three small, free models run on your computer, on this repository's own interview questions: models mixed up, an index half moved, instructions, limits, texts cut off, and word search. About 350 MB of downloads, and a few minutes.
+
+```bash
+cd labs/embeddings
+pip install onnxruntime tokenizers numpy huggingface_hub
+hf download sentence-transformers/all-MiniLM-L6-v2 tokenizer.json onnx/model.onnx --local-dir models/minilm
+hf download Xenova/bge-small-en-v1.5 tokenizer.json onnx/model.onnx --local-dir models/bge
+hf download Xenova/multilingual-e5-small tokenizer.json onnx/model_quantized.onnx --local-dir models/e5
+python measure.py
+```
+
+We ran it with copies of these files from elsewhere, because our machine can't reach Hugging Face. So the download commands are untested. Your numbers will differ a little when questions are added.
+
+Explained in [Semantic search](../07-rag/12-semantic-search.md) and [Gotchas in embeddings and RAG](../07-rag/13-embedding-and-rag-gotchas.md).
 
 ## A deep agent
 

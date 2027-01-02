@@ -74,6 +74,7 @@ Where good data comes from, and why AI depends on it.
 - [Preparing training data](03-data-engineering/11-preparing-training-data.md): cleaning, splitting, labeling
 - [Watching data for AI](03-data-engineering/12-watching-data-for-ai.md): checks, drift and alarms
 - [Data terms in one place](03-data-engineering/13-data-terms.md): a reference
+- [The semantic layer](03-data-engineering/14-semantic-layer.md): one definition for each number, for people and agents
 
 ### [4. Deep learning](04-deep-learning/README.md)
 What is inside a neural network.
@@ -130,6 +131,8 @@ Answering from your own documents, and measuring how well.
 - [Agentic RAG in depth](07-rag/09-agentic-rag-in-depth.md): five decisions, how to build it, and when it is worth it
 - [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md): tables, indexes, filters and hybrid search in PostgreSQL
 - [Keeping the index fresh](07-rag/11-keeping-the-index-fresh.md): what to embed again, how often, and how to change the model
+- [Semantic search](07-rag/12-semantic-search.md): how it works, and why questions and passages need the same embedding model
+- [Gotchas in embeddings and RAG](07-rag/13-embedding-and-rag-gotchas.md): mistakes that raise no error, with measurements and tests
 
 ### [8. Agentic AI](08-agentic-ai/README.md)
 From answering to doing.
@@ -324,6 +327,8 @@ python examples/01_rules_vs_learning.py
 | [45_agent_cards.py](examples/45_agent_cards.py) | Checks agent cards, and chooses a specialist by its skills | [Agent cards in depth](08-agentic-ai/28-agent-cards.md) |
 | [46_agent_failover.py](examples/46_agent_failover.py) | An agent crashes during a refund: paid once, twice or never? | [Agents that survive failures](12-sre-for-ai/09-agents-that-survive-failures.md) |
 | [47_llm_capacity.py](examples/47_llm_capacity.py) | Pay per token, reserve capacity, or rent GPUs? One day, hour by hour | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
+| [48_semantic_layer.py](examples/48_semantic_layer.py) | The same question, with guessed SQL and with agreed definitions | [The semantic layer](03-data-engineering/14-semantic-layer.md) |
+| [49_same_embedding_model.py](examples/49_same_embedding_model.py) | What happens when questions use another embedding model | [Semantic search](07-rag/12-semantic-search.md) |
 
 The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, RAG on PostgreSQL, a deep agent, and agent memory. They don't need an API key either.
 

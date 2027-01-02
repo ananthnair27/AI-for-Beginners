@@ -103,7 +103,7 @@
 | **OLTP / OLAP** | Everyday transactions / large-scale analysis |
 | **Fact / dimension** | [An event / a description](05-data-modeling.md) |
 | **Grain** | What one row stands for |
-| **Semantic layer** | One shared definition for each measure |
+| **[Semantic layer](14-semantic-layer.md)** | One shared definition for each measure |
 | **Feature store** | Shared, consistent inputs for ML models |
 | **Vector database** | Finds items by similar meaning |
 | **Big data** | Too large, fast or varied for one ordinary machine. Often described by volume, velocity and variety |
@@ -115,4 +115,4 @@
 
 ---
 
-**Next:** [section 4. Deep learning](../04-deep-learning/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [The semantic layer](14-semantic-layer.md) · [Section overview](README.md) · [Home](../README.md)

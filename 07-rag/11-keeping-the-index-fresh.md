@@ -116,7 +116,7 @@ The numbers of two models can't be compared. In the lab, we asked with the old m
      questions from the OLD model in the NEW table: 0 of 4
 ```
 
-There's no error message. Search simply returns nonsense. So:
+There's no error message. Search simply returns nonsense, or, with two related models, [quietly worse results](12-semantic-search.md#measured-with-real-models). So:
 
 ```mermaid
 graph TD
@@ -209,4 +209,4 @@ The numbers vary a little from run to run. Our new data was *completely* differe
 
 ---
 
-**Next:** [section 8. Agentic AI](../08-agentic-ai/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Semantic search](12-semantic-search.md) · [Section overview](README.md) · [Home](../README.md)

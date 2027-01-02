@@ -68,7 +68,7 @@ The usual measure is **cosine similarity**, which compares the direction two emb
 - close to **0**: unrelated
 - below **0**: pointing in opposite directions
 
-This powers **semantic search**. Search for "money back" and find a page titled "refund policy", with no words in common. You'll use it in [RAG](../06-using-llms/03-rag.md). [Semantic similarity](07-semantic-similarity.md) has real scores, including the ones that go wrong.
+This powers **semantic search**. Search for "money back" and find a page titled "refund policy", with no words in common. You'll use it in [RAG](../06-using-llms/03-rag.md), always with the [same model for questions and passages](../07-rag/12-semantic-search.md). [Semantic similarity](07-semantic-similarity.md) has real scores, including the ones that go wrong.
 
 Both steps together:
 

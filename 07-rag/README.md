@@ -17,6 +17,8 @@ You know [the basic idea](../06-using-llms/03-rag.md): find the right passages, 
 9. [Agentic RAG in depth](09-agentic-rag-in-depth.md): five decisions, how to build it, and when it is worth it
 10. [RAG with PostgreSQL and pgvector](10-rag-with-pgvector.md): tables, indexes, filters and hybrid search in PostgreSQL
 11. [Keeping the index fresh](11-keeping-the-index-fresh.md): what to embed again, how often, and how to change the model
+12. [Semantic search](12-semantic-search.md): how it works, and why questions and passages need the same embedding model
+13. [Gotchas in embeddings and RAG](13-embedding-and-rag-gotchas.md): mistakes that raise no error, with measurements and tests
 
 ## Is RAG still needed, now that models read so much?
 
@@ -42,6 +44,11 @@ Yes. If the retrieved document is out of date, the model can repeat it faithfull
 <details><summary>What does a reranker do?</summary>
 
 It rereads the first results, each one together with the question, and puts the best on top. It's more accurate than the first search and too slow to run on everything.
+</details>
+
+<details><summary>You switch the embedding model in the app, but not in the index. What happens?</summary>
+
+No error. Questions and passages now live on different maps, so search returns wrong passages, or quietly worse ones. Embed all passages again into a second index, and switch both together.
 </details>
 
 ## How is it built?

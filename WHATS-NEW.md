@@ -2,6 +2,14 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: sixteenth update
+
+- **[The semantic layer](03-data-engineering/14-semantic-layer.md)**: one definition for each number, for people and agents.
+- **[Semantic search](07-rag/12-semantic-search.md)**: how it works, and why questions and passages need the same embedding model.
+- **[Gotchas in embeddings and RAG](07-rag/13-embedding-and-rag-gotchas.md)**: mistakes that raise no error, with measurements and tests.
+- Two new examples, a [lab](labs/README.md#embeddings-measured) that measures three real embedding models, and 274 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: fifteenth update
 
 - **[LLM deployment models](06-using-llms/16-llm-deployment-models.md)**: pay per token, batch, reserved or your own endpoint, and which region.
@@ -168,6 +176,8 @@ These move fastest, so look at them first when updating.
 | Interview formats | [How these interviews work](15-big-tech-interviews/01-how-these-interviews-work.md) | January 2027 |
 | The meaning of "harness" | [What people mean by "harness"](08-agentic-ai/06-the-harness.md) | January 2027 |
 | Which models to fine-tune, and which services offer it | [How to fine-tune](06-using-llms/05-how-to-fine-tune.md) | January 2027 |
+| Semantic layer tools, and the shared format | [The semantic layer](03-data-engineering/14-semantic-layer.md) | January 2027 |
+| Embedding models, their instructions, and which share a map | [Semantic search](07-rag/12-semantic-search.md) | January 2027 |
 | Names and surcharges of capacity options | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) | January 2027 |
 | pgvector's version and defaults | [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md) | January 2027 |
 | Prices and end dates of embedding models | [Keeping the index fresh](07-rag/11-keeping-the-index-fresh.md) | January 2027 |
