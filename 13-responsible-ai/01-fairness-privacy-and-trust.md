@@ -43,7 +43,7 @@ graph LR
 - **Models can remember.** A model can sometimes repeat rare text it saw in training, including personal details.
 - **Mask it.** Remove names and numbers before sending data to a model, when they aren't needed.
 
-Techniques for going further include **differential privacy**, which adds carefully measured noise so that no individual stands out, and **federated learning**, which trains on people's devices so that raw data never leaves them.
+Techniques for going further include **differential privacy**, which adds carefully measured noise so that no individual stands out, and **federated learning**, which trains on people's devices so that raw data never leaves them. [Privacy methods](03-privacy-methods.md) shows both with numbers.
 
 ## Transparency and explanations
 

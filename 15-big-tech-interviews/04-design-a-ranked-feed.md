@@ -6,6 +6,8 @@
 
 This is the best-known ML design question, and the same skeleton answers videos, products, jobs and ads. Try it alone for 45 minutes first. Then compare. This is *one* good answer, and there are others.
 
+New to this? Read [Recommender systems](../02-machine-learning/10-recommender-systems.md) first.
+
 ## 1. Clarify
 
 | Question | Assumed answer |

@@ -57,6 +57,20 @@ Collect less. Remove or mask it before it reaches prompts, logs and training set
 *Read more:* [Fairness, privacy and trust](01-fairness-privacy-and-trust.md)
 </details>
 
+<details><summary>Is federated learning private?</summary>
+
+Not by itself. The raw data stays where it is, but the changes sent to the server can give away parts of it. Combine it with secure aggregation, so that the server sees only the sum, and with differential privacy.
+
+*Read more:* [Privacy methods](03-privacy-methods.md)
+</details>
+
+<details><summary>What does epsilon mean in differential privacy?</summary>
+
+How much a result may reveal about one person. Smaller is more private and less exact. Every question uses up part of a budget. Large groups hardly notice the noise, and small groups do.
+
+*Read more:* [Privacy methods](03-privacy-methods.md)
+</details>
+
 ## Scenarios
 
 <details><summary>You're asked to build a tool that ranks job applicants. What do you raise?</summary>

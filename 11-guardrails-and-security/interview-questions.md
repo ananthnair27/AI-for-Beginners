@@ -92,6 +92,13 @@ Its tool descriptions are text the model reads, so they can hide instructions. I
 *Read more:* [Guardrails for agents](06-guardrails-for-agents.md)
 </details>
 
+<details><summary>What do guardrails cost, and how do you keep that low?</summary>
+
+Each check with a model is another call, with rules, input and output, and agents make them at every step. Use rules in code first, a small or dedicated model next, and a large one only for suspicious cases. Send only what's needed, and ask for one word. Count false alarms and waiting too.
+
+*Read more:* [What guardrails cost](09-what-guardrails-cost.md)
+</details>
+
 ## Scenarios
 
 <details><summary>An agent reads incoming email and can send replies. What worries you?</summary>

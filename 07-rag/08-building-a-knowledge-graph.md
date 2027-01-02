@@ -139,4 +139,4 @@ Only then choose a database.
 
 ---
 
-**Next:** [section 8. Agentic AI](../08-agentic-ai/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Agentic RAG in depth](09-agentic-rag-in-depth.md) · [Section overview](README.md) · [Home](../README.md)

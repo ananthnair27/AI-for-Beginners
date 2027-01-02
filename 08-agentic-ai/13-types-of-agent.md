@@ -46,6 +46,8 @@ graph TD
 | **Coding** | Reads, changes and runs code | Needs a sandbox and a review |
 | **Data** | Writes queries, makes charts | Wrong joins that look right |
 | **Workflow** | Moves work between systems | Doing something twice |
+| [**Voice**](21-voice-agents.md) | Talks on the phone or through a speaker | Pauses, misheard names, interruptions |
+| [**Deep**](20-deep-agents.md) | Works for a long time, with a plan, files and helpers | Cost, and losing the goal |
 | **Ambient** | Watches for events, and speaks up when needed | Nobody is looking when it goes wrong |
 | **Browser, computer use** | Clicks and types like a person | Slow, and every page it reads is untrusted |
 | **Voice** | Listens and speaks | Must answer in under a second |

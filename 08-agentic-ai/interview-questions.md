@@ -134,6 +134,20 @@ When the steps are a straight line, or a model simply calls tools until it's don
 *Read more:* [Agent workflows as graphs](19-agent-workflows-as-graphs.md)
 </details>
 
+<details><summary>What is a deep agent, and how does it differ from a simple one?</summary>
+
+It's the same loop, with a written plan, a file system for notes and large results, helpers with their own context, and detailed instructions. It's for tasks with many steps, such as research or moving code to a new version. It costs many times more, so the task must be worth it.
+
+*Read more:* [Deep agents](20-deep-agents.md)
+</details>
+
+<details><summary>Why give a helper its own context?</summary>
+
+So that the main agent stays clear. The helper may read a hundred thousand tokens and return a few sentences. The price is that it knows only what it was told, so its job must be described completely.
+
+*Read more:* [Deep agents](20-deep-agents.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Your agent keeps calling the same tool in a loop. What do you do?</summary>
@@ -169,6 +183,13 @@ The parts that each would otherwise build badly: a model gateway with limits, an
 First find what's waiting: workers, the model, or a tool. Put tasks in a queue, save state after each step, and scale by the age of the oldest task. Limit calls for each tool and each customer. Check cache use for the model. Name the number you'd watch for each.
 
 *Read more:* [Load balancing and scaling agents](17-load-balancing-and-scaling-agents.md)
+</details>
+
+<details><summary>Design a voice agent for a dentist's appointments.</summary>
+
+Start with the time to the first sound, under about a second. Use speech to text, a small LLM with tools, and text to speech, all overlapping, in one region. Handle interruptions and pauses. Read names and dates back, confirm before booking, offer a person at any time, and say that it's an AI. Measure bookings that were right.
+
+*Read more:* [Voice agents](21-voice-agents.md)
 </details>
 
 ---

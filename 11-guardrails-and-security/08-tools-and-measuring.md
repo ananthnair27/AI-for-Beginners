@@ -81,6 +81,8 @@ Put a price on each mistake. If a missed attack costs about $500 and annoying a 
 
 To see NeMo Guardrails and a gateway check at work, go to [Responsible AI in the gateway](../14-mlops-and-the-ai-platform/11-responsible-ai-and-nemo.md).
 
+Their prices, and how to keep them low: [What guardrails cost](09-what-guardrails-cost.md).
+
 ### How to choose
 
 - **Already on one cloud?** Try its service first. It's one setting away.
@@ -119,4 +121,4 @@ To see NeMo Guardrails and a gateway check at work, go to [Responsible AI in the
 
 ---
 
-**Next:** [section 12. SRE for AI](../12-sre-for-ai/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [What guardrails cost](09-what-guardrails-cost.md) · [Section overview](README.md) · [Home](../README.md)

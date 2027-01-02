@@ -56,6 +56,8 @@ Reinforcement learning produced AlphaGo. It is also a key step in making LLMs he
 
 > The word "agent" here comes from reinforcement learning. The LLM agents in section 8 borrow the idea of acting and observing, but they don't usually learn from rewards while they run.
 
+[Reinforcement learning](13-reinforcement-learning.md) has its own lesson, with a robot that learns in front of you.
+
 ## Self-supervised learning
 
 Take any sentence, hide part of it, and ask the model to fill the gap:

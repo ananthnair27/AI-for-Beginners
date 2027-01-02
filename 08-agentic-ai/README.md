@@ -25,6 +25,8 @@ Turning a model that answers into a system that gets things done. Each lesson ad
 17. [Load balancing and scaling agents](17-load-balancing-and-scaling-agents.md): where each step should run, and surviving crashes
 18. [Agent identity, registries and payments](18-agent-identity-registries-and-payments.md): who is acting, for whom, and what it may spend
 19. [Agent workflows as graphs](19-agent-workflows-as-graphs.md): when a graph helps, and when it is overkill
+20. [Deep agents](20-deep-agents.md): a plan, files and helpers for long tasks, and one to build
+21. [Voice agents](21-voice-agents.md): fast answers, interruptions, and writing for the ear
 
 ## Check yourself
 

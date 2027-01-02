@@ -83,4 +83,4 @@ A light record is enough for most projects:
 
 ---
 
-**Next:** [section 14. MLOps and the AI platform](../14-mlops-and-the-ai-platform/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Privacy methods: learning without looking](03-privacy-methods.md) · [Section overview](README.md) · [Home](../README.md)

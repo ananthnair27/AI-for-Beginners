@@ -14,6 +14,7 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Human oversight** | Builds the approval and appeal screens | Keeps the record of who approved what |
 | **Records for the rules** | Writes what it's for and what it isn't | Keeps an inventory of every AI system, with owner and risk level |
 | **Off switch** | Makes the product useful without AI | Runs the switch, and tests it |
+| **Privacy methods** | Leaves out or masks what isn't needed | Runs masking at the gateway, and keeps the privacy budget for statistics |
 
 ## How it fits together
 

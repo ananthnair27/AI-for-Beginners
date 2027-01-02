@@ -14,6 +14,7 @@ How AI systems are attacked, how to keep them on their task, and how to limit th
 6. [Guardrails for agents](06-guardrails-for-agents.md): tools, permissions, memory and MCP
 7. [Red teaming](07-red-teaming.md): attacking your own system
 8. [Tools and measuring](08-tools-and-measuring.md): which software, and how to know it works
+9. [What guardrails cost](09-what-guardrails-cost.md): every check is a model call, and how to pay less
 
 ## The section in one picture
 

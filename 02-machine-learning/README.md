@@ -15,6 +15,10 @@ How a machine learns from examples, and how you tell whether it has learned the 
 7. [Trees, forests and boosting](07-trees-and-boosting.md): the workhorses for data in tables
 8. [Preparing the columns](08-preparing-the-columns.md): feature engineering, rare events, and the peeking trap
 9. [A project, start to finish](09-a-project-start-to-finish.md): from a wish to the third month
+10. [Recommender systems](10-recommender-systems.md): finding, ranking, and the loop they create
+11. [Forecasting: time series](11-time-series-forecasting.md): simple rules first, and testing without peeking
+12. [Cause and effect](12-cause-and-effect.md): experiments, and what to do without one
+13. [Reinforcement learning](13-reinforcement-learning.md): trying, rewards, and a robot by the cliff
 
 On a first read, you can skip lessons 5 to 8 and come back when you have a model to build. Lesson 9 is a story, and shows how it all comes together.
 

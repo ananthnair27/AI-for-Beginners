@@ -8,6 +8,7 @@ Whether you *should*, as well as whether you can. These questions apply to every
 
 1. [Fairness, privacy and trust](01-fairness-privacy-and-trust.md)
 2. [Rules and oversight](02-rules-and-oversight.md)
+3. [Privacy methods: learning without looking](03-privacy-methods.md): noise, federated learning, and the rest of the toolbox
 
 ## Check yourself
 

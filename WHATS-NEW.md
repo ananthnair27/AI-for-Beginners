@@ -2,6 +2,23 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: tenth update
+
+- **[Recommender systems](02-machine-learning/10-recommender-systems.md)**: finding, ranking, and the loop they create.
+- **[Forecasting: time series](02-machine-learning/11-time-series-forecasting.md)**: simple rules first, and testing without peeking.
+- **[Cause and effect](02-machine-learning/12-cause-and-effect.md)**: experiments, and what to do without one.
+- **[Reinforcement learning](02-machine-learning/13-reinforcement-learning.md)**: trying, rewards, and a robot by the cliff.
+- **[Reinforcement learning for LLMs](05-generative-ai-and-llms/10-reinforcement-learning-for-llms.md)**: graders, GRPO, and how models cheat.
+- **[Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md)**: recognition, voices, and word error rate.
+- **[Agentic RAG in depth](07-rag/09-agentic-rag-in-depth.md)**: five decisions, how to build it, and when it is worth it.
+- **[Deep agents](08-agentic-ai/20-deep-agents.md)**: a plan, files and helpers for long tasks, and one to build.
+- **[Voice agents](08-agentic-ai/21-voice-agents.md)**: fast answers, interruptions, and writing for the ear.
+- **[What guardrails cost](11-guardrails-and-security/09-what-guardrails-cost.md)**: every check is a model call, and how to pay less.
+- **[Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md)**: noise, federated learning, and the rest of the toolbox.
+- The [cost lesson](10-production/02-cost-control-and-budgets.md) now counts the model calls that guardrails make.
+- A [lab](labs/README.md) with a deep agent that really runs, seven new examples, and 233 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: ninth update
 
 - **[Types of agent](08-agentic-ai/13-types-of-agent.md)**: five classic types, and those you meet today.
@@ -121,6 +138,11 @@ These move fastest, so look at them first when updating.
 | Agent payments, identity standards, MCP Registry | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) | January 2027 |
 | Scores of computer-use agents | [Types of agent](08-agentic-ai/13-types-of-agent.md) | January 2027 |
 | Graph databases and tools for building graphs | [Building a knowledge graph](07-rag/08-building-a-knowledge-graph.md) | January 2027 |
+| Deep Agents: version, defaults, permissions | [Deep agents](08-agentic-ai/20-deep-agents.md) | January 2027 |
+| Voice: speed, tools, and the rules for AI calls | [Voice agents](08-agentic-ai/21-voice-agents.md) | January 2027 |
+| Open speech models | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) | January 2027 |
+| Prices of guardrail services | [What guardrails cost](11-guardrails-and-security/09-what-guardrails-cost.md) | January 2027 |
+| Federated learning and private models | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) | January 2027 |
 | The whole snapshot | [AI right now](AI-RIGHT-NOW.md) | January 2027 |
 | Snowflake and Databricks products | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) | January 2027 |
 | Data tools and mergers | [The tools](03-data-engineering/07-the-data-toolbox.md) | January 2027 |
@@ -130,8 +152,6 @@ These move fastest, so look at them first when updating.
 
 ## Ideas for later
 
-- Reinforcement learning in more depth
-- Voice agents
 - Agents that use a computer or a browser
 - Running a model on your own laptop, step by step
 - How researchers look inside models (interpretability)

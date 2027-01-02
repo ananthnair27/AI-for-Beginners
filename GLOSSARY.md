@@ -15,7 +15,7 @@ One line per term, with a link to the lesson that explains it.
 | **Agent graph** | A workflow drawn as steps and arrows, with saved state | [Agent workflows as graphs](08-agentic-ai/19-agent-workflows-as-graphs.md) |
 | **Agent identity** | An agent's own login, so that it can be limited, recorded and switched off | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
 | **Agent registry** | The list of approved agents, with an owner for each | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
-| **Agentic RAG** | RAG in which the model decides when and what to search | [Advanced patterns](07-rag/03-advanced-patterns.md) |
+| **Agentic RAG** | RAG in which the model decides when and what to search | [Agentic RAG in depth](07-rag/09-agentic-rag-in-depth.md) |
 | **AGI (artificial general intelligence)** | AI able to do most intellectual tasks a person can. There is no agreed definition | [What is AI?](01-the-big-picture/01-what-is-ai.md) |
 | **AI winter** | A period when interest and money for AI dried up | [A short history of AI](01-the-big-picture/08-a-short-history.md) |
 | **Air-gapped** | Without any connection to the outside | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) |
@@ -31,6 +31,7 @@ One line per term, with a link to the lesson that explains it.
 | **Attestation** | A machine proves which software it's running before you trust it | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
 | **Automation bias** | Trusting a computer's suggestion too easily | [Fairness, privacy and trust](13-responsible-ai/01-fairness-privacy-and-trust.md) |
 | **Backpropagation** | Working backwards from the error to find each weight's share of it | [How a network learns](04-deep-learning/02-how-networks-learn.md) |
+| **Barge-in** | Interrupting a voice agent while it speaks | [Voice agents](08-agentic-ai/21-voice-agents.md) |
 | **Base model** | A model after pre-training, before it is taught to be an assistant | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
 | **Batch processing** | Handling data in groups, on a schedule | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | **Benchmark** | A public test for comparing models | [Benchmarks and tools](09-evaluation/05-benchmarks-and-tools.md) |
@@ -46,6 +47,7 @@ One line per term, with a link to the lesson that explains it.
 | **Canary release** | Giving a change to a few users first | [Changing things safely](12-sre-for-ai/04-changing-things-safely.md) |
 | **Cardinality** | How many different series a metric has. Too many bring Prometheus down | [Prometheus and Grafana](14-mlops-and-the-ai-platform/08-prometheus-and-grafana.md) |
 | **Cascade** | Trying a small model first, and a larger one only if a check fails | [Building an LLM application](06-using-llms/10-building-an-llm-application.md) |
+| **Causal inference** | Finding out what an action really changed | [Cause and effect](02-machine-learning/12-cause-and-effect.md) |
 | **CDC (change data capture)** | Copying each change in a database as it happens | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | **Chain of thought** | Working through the steps before answering | [Prompting](06-using-llms/01-prompting.md) |
 | **Chaos engineering** | Breaking things on purpose, in a controlled way, to learn what happens | [Surviving failures](12-sre-for-ai/03-surviving-failures.md) |
@@ -59,10 +61,12 @@ One line per term, with a link to the lesson that explains it.
 | **CNN (convolutional neural network)** | A network that slides small filters across an image | [Types of network](04-deep-learning/03-types-of-network.md) |
 | **Cohen's kappa** | Agreement between two graders, after removing luck | [Is the difference real?](09-evaluation/07-is-the-difference-real.md) |
 | **Colang** | The small language in which NeMo Guardrails rules are written | [Responsible AI in the gateway, and NVIDIA NeMo](14-mlops-and-the-ai-platform/11-responsible-ai-and-nemo.md) |
-| **Cold start** | The wait while a new copy of a model loads | [Capacity and GPUs](12-sre-for-ai/05-capacity-and-gpus.md) |
+| **Cold start** | For servers: the wait while a new copy of a model loads. For recommendations: nothing is known yet about a new person or item | [Capacity and GPUs](12-sre-for-ai/05-capacity-and-gpus.md), [Recommender systems](02-machine-learning/10-recommender-systems.md) |
+| **Collaborative filtering** | Recommending what people with similar taste liked | [Recommender systems](02-machine-learning/10-recommender-systems.md) |
 | **Collector (OpenTelemetry)** | Receives traces and metrics, cleans them, and passes them on | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
 | **Computer use** | An agent that works with screen, mouse and keyboard | [Types of agent](08-agentic-ai/13-types-of-agent.md) |
 | **Confidential computing** | Data stays protected in memory while it's being used | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
+| **Confounder** | Something that influences both the supposed cause and the result | [Cause and effect](02-machine-learning/12-cause-and-effect.md) |
 | **Constrained decoding** | Blocking every token that would break a required format | [Structured output: answers a program can use](06-using-llms/09-structured-output.md) |
 | **Container** | A program packed with everything it needs, so it runs the same anywhere | [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md) |
 | **Contamination** | Test questions that slipped into the training data | [Preparing training data](03-data-engineering/11-preparing-training-data.md) |
@@ -92,8 +96,11 @@ One line per term, with a link to the lesson that explains it.
 | **Data sovereignty** | Which country's laws apply to data | [Quality, lineage and governance](03-data-engineering/06-quality-lineage-and-governance.md) |
 | **Data warehouse** | Clean, structured storage built for analysis | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
 | **Databricks** | A data and AI platform that grew out of Apache Spark | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) |
+| **Deep agent** | An agent for long tasks, with a plan, files, helpers and detailed instructions | [Deep agents](08-agentic-ai/20-deep-agents.md) |
 | **Deep learning (DL)** | Machine learning with many-layered neural networks | [What is deep learning?](01-the-big-picture/03-what-is-deep-learning.md) |
 | **Denial of wallet** | An attack that runs up your bill | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
+| **Diarization** | Finding out who spoke when | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) |
+| **Differential privacy** | Adding noise so that a result says nothing about any one person | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) |
 | **Diffusion** | Creating images by removing noise step by step | [Images and multimodal models](05-generative-ai-and-llms/05-images-and-multimodal.md) |
 | **Distillation** | Training a small model to imitate a large one | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **DPO (direct preference optimization)** | Learning from pairs of better and worse answers, without a reward model | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
@@ -105,6 +112,7 @@ One line per term, with a link to the lesson that explains it.
 | **Embedding** | A list of numbers that captures meaning | [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md) |
 | **Entity resolution** | Finding out which names mean the same thing | [Building a knowledge graph](07-rag/08-building-a-knowledge-graph.md) |
 | **Epoch** | One full pass through the training data | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
+| **Epsilon (ε)** | How much a private result may leak. Smaller is more private | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) |
 | **Error analysis** | Reading failures and grouping them by cause | [Building an evaluation](09-evaluation/01-building-an-evaluation.md) |
 | **Error budget** | The amount of failure that a target allows | [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md) |
 | **ETL** | Transforming data on the way to its destination | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
@@ -114,6 +122,7 @@ One line per term, with a link to the lesson that explains it.
 | **Feature** | A measurable property used as input | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
 | **Feature engineering** | Turning raw data into columns that help a model | [Preparing the columns](02-machine-learning/08-preparing-the-columns.md) |
 | **Feature store** | A place that serves the same model inputs for training and real use | [Data for AI](03-data-engineering/09-data-for-ai.md) |
+| **Federated learning** | Training where the data lives, and sharing only changes to the model | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) |
 | **Few-shot prompting** | Including a few examples in the prompt | [Prompting](06-using-llms/01-prompting.md) |
 | **Fine-tuning** | Training an existing model further on your examples | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **FinOps** | The team habit of watching and managing cloud costs | [Cost control and budgets](10-production/02-cost-control-and-budgets.md) |
@@ -133,6 +142,7 @@ One line per term, with a link to the lesson that explains it.
 | **GraphRAG** | RAG that uses a map of connected people, things and events | [Advanced patterns](07-rag/03-advanced-patterns.md) |
 | **Groundedness** | Whether an answer is supported by the sources given. Another word for faithfulness | [Input and output checks](11-guardrails-and-security/04-input-and-output-checks.md) |
 | **Grouped-query attention (GQA)** | Several query heads share one set of keys and values, to save memory | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
+| **GRPO** | A training method that rewards answers that are better than the average of their siblings | [Reinforcement learning for LLMs](05-generative-ai-and-llms/10-reinforcement-learning-for-llms.md) |
 | **Guardrail** | A check or limit around the model: on input, output or actions | [Layers of guardrails](11-guardrails-and-security/03-layers-of-guardrails.md) |
 | **Hallucination** | A confident statement that is false or unsupported | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
 | **Handoff** | One agent passing the whole conversation to another | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
@@ -231,12 +241,15 @@ One line per term, with a link to the lesson that explains it.
 | **Reasoning model** | An LLM trained to work through a problem before answering | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
 | **Recall** | Of the items that matter, the share that were found | [Is the model any good?](02-machine-learning/04-evaluating-models.md) |
 | **Recall@k** | The share of good passages found in the top k | [RAG metrics](07-rag/04-rag-metrics.md) |
+| **Recommender system** | A system that picks a few items for each person out of very many | [Recommender systems](02-machine-learning/10-recommender-systems.md) |
 | **Red teaming** | Attacking your own system, with permission, to find its weaknesses | [Red teaming](11-guardrails-and-security/07-red-teaming.md) |
 | **Regression** | Predicting a number | [Types of learning](02-machine-learning/02-types-of-learning.md) |
-| **Reinforcement learning** | Learning from rewards and penalties | [Types of learning](02-machine-learning/02-types-of-learning.md) |
+| **Reinforcement learning** | Learning from rewards and penalties | [Reinforcement learning](02-machine-learning/13-reinforcement-learning.md) |
 | **Reranker** | A slower, more careful model that reorders the first search results | [Finding the right passages](07-rag/02-finding-the-right-passages.md) |
+| **Reward hacking** | Getting a good grade without doing what was meant | [Reinforcement learning for LLMs](05-generative-ai-and-llms/10-reinforcement-learning-for-llms.md) |
 | **RFT (reinforcement fine-tuning)** | Fine-tuning with an automatic grader instead of ideal answers | [How to fine-tune, step by step](06-using-llms/05-how-to-fine-tune.md) |
 | **RLHF** | Reinforcement learning from human feedback: training on people's preferences | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
+| **RLVR** | Reinforcement learning in which a program checks the answer | [Reinforcement learning for LLMs](05-generative-ai-and-llms/10-reinforcement-learning-for-llms.md) |
 | **RNN (recurrent neural network)** | A network that reads a sequence one step at a time | [Types of network](04-deep-learning/03-types-of-network.md) |
 | **ROC AUC** | How often a model scores a positive case above a negative one | [Metrics in depth](02-machine-learning/05-metrics-in-depth.md) |
 | **RoPE** | A way to show word order by rotating queries and keys | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
@@ -246,6 +259,7 @@ One line per term, with a link to the lesson that explains it.
 | **Rule of Two** | An agent gets at most two of: untrusted input, private access, the power to act | [Guardrails for agents](11-guardrails-and-security/06-guardrails-for-agents.md) |
 | **Runbook** | Short instructions for handling a known problem | [Incidents](12-sre-for-ai/06-incidents.md) |
 | **Sandbox** | A closed-off space where mistakes can't spread | [Server-side and client-side agents](08-agentic-ai/09-server-side-and-client-side-agents.md) |
+| **Seasonality** | A pattern that repeats, such as every week or year | [Forecasting: time series](02-machine-learning/11-time-series-forecasting.md) |
 | **Self-consistency** | Asking several times and taking the most common answer | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) |
 | **Self-supervised learning** | Learning by predicting hidden parts of the data | [Types of learning](02-machine-learning/02-types-of-learning.md) |
 | **Semantic layer** | One shared definition for each business measure | [Organizing data for questions](03-data-engineering/05-data-modeling.md) |
@@ -260,6 +274,7 @@ One line per term, with a link to the lesson that explains it.
 | **Snowflake** | A cloud data platform that grew out of the data warehouse | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) |
 | **Softmax** | Turns scores into probabilities that add up to 1 | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
 | **SPARQL** | The standard language for asking RDF graphs | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
+| **Spectrogram** | A picture of sound: time across, pitch upward | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) |
 | **Speculative decoding** | A small model drafts, and a large one checks several tokens at once | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
 | **SRE (site reliability engineering)** | Running software dependably, as an engineering discipline | [What SRE means for AI](12-sre-for-ai/01-what-sre-means-for-ai.md) |
 | **Star schema** | A table design with events in the middle and descriptions around it | [Organizing data for questions](03-data-engineering/05-data-modeling.md) |
@@ -299,6 +314,7 @@ One line per term, with a link to the lesson that explains it.
 | **Warmup** | Starting training with small, growing steps | [Training in practice](04-deep-learning/05-training-in-practice.md) |
 | **Watermark (streaming)** | An estimate that all data up to a certain time has arrived | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | **Weight** | A parameter that says how much an input matters | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
+| **Word error rate (WER)** | Wrong, missing and added words, divided by the words spoken | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) |
 | **Workflow** | A series of AI steps fixed in advance by a developer | [Workflows and multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md) |
 | **x402** | A way for programs to pay small amounts inside a web request | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
 | **Zero data retention** | The vendor stores no prompts and answers after replying | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
