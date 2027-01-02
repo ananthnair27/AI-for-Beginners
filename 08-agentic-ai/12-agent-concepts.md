@@ -27,9 +27,12 @@ You don't need to read this from top to bottom. Come back when a term puzzles yo
 | [**Workflow**](05-workflows-and-multi-agent.md) | Steps fixed by a developer |
 | [**Supervisor and subagents**](05-workflows-and-multi-agent.md) | One agent divides the work among others |
 | **Handoff** | One agent passes the whole conversation to another, like a receptionist transferring your call |
-| [**A2A**](05-workflows-and-multi-agent.md) | A common language between agents |
-| **Ambient agent** | Works in the background and starts on an event, such as a new email, instead of a chat message |
-| **Computer use** | Operating a screen, mouse and keyboard, like a person |
+| [**A2A**](15-a2a-in-depth.md) | A common language between agents |
+| [**A2UI**](16-a2ui-and-ag-ui.md) | A way for agents to describe a screen, built from parts your app has |
+| [**AG-UI**](16-a2ui-and-ag-ui.md) | A live line between an agent and the app that shows it |
+| [**Agent graph**](19-agent-workflows-as-graphs.md) | Steps and arrows that say what may come next |
+| [**Ambient agent**](13-types-of-agent.md) | Works in the background and starts on an event, such as a new email, instead of a chat message |
+| [**Computer use**](13-types-of-agent.md) | Operating a screen, mouse and keyboard, like a person |
 
 ## Keeping it running
 
@@ -37,7 +40,7 @@ You don't need to read this from top to bottom. Come back when a term puzzles yo
 | --- | --- |
 | **State** | Everything needed to continue: history, results, where it is |
 | **Checkpoint** | A saved copy of the state, like a saved game |
-| **Durable execution** | Continuing after a crash without repeating finished steps |
+| [**Durable execution**](17-load-balancing-and-scaling-agents.md) | Continuing after a crash without repeating finished steps |
 | **Idempotent action** | One that is safe to repeat. Sending "set the price to $5" twice is fine. "Add $5" twice isn't |
 | **Session** | One user's ongoing work, kept apart from everyone else's |
 | **Retry with backoff** | Trying again after longer and longer waits |
@@ -51,7 +54,7 @@ You don't need to read this from top to bottom. Come back when a term puzzles yo
 | [**Prompt injection**](../11-guardrails-and-security/01-why-ai-needs-guardrails.md) | Text that tries to hijack the agent |
 | **Least privilege** | Only the access the job needs |
 | **Sandbox** | A closed-off space where mistakes can't spread |
-| **Agent identity** | The agent has its own login, so you can limit it, see what *it* did, and switch it off |
+| [**Agent identity**](18-agent-identity-registries-and-payments.md) | The agent has its own login, so you can limit it, see what *it* did, and switch it off |
 | **Policy** | Rules enforced in code outside the model, such as "no refunds over $100" |
 | [**Human in, on, out of the loop**](10-human-in-the-loop.md) | Who approves, watches or checks |
 | **Kill switch** | Stops it at once |
@@ -92,4 +95,4 @@ You don't need to read this from top to bottom. Come back when a term puzzles yo
 
 ---
 
-**Next:** [section 9. Evaluating AI systems](../09-evaluation/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Types of agent](13-types-of-agent.md) · [Section overview](README.md) · [Home](../README.md)

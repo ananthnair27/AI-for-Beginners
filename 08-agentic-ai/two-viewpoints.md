@@ -16,6 +16,10 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Server or client side** | Decides what runs on the device | Keeps keys on the server, and offers a safe way in |
 | **Human approval** | Writes the message the person sees | Delivers it by chat or email, records the answer, and handles timeouts |
 | **Sandbox** | Lists the packages and files needed | Starts a fresh one in seconds, closed to the network, then destroys it |
+| **A2A** | Writes the card and handles questions in the middle of a task | Publishes approved agents in a registry, and checks who's calling |
+| **Screens (A2UI, AG-UI)** | Builds the catalog of parts, and checks what comes back | Keeps long connections open through the balancer |
+| **Load** | Keeps the start of the prompt stable, and steps repeatable | Scales by the age of waiting tasks, and limits calls to each tool |
+| **Agent identity** | Asks for the smallest permission, for a short time | Runs the login service, and replaces tokens |
 
 ## How it fits together
 

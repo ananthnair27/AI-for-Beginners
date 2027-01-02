@@ -2,6 +2,20 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: ninth update
+
+- **[Types of agent](08-agentic-ai/13-types-of-agent.md)**: five classic types, and those you meet today.
+- **[MCP in depth](08-agentic-ai/14-mcp-in-depth.md)**: one message, what changed, and safe servers.
+- **[A2A in depth](08-agentic-ai/15-a2a-in-depth.md)**: cards, tasks, and trust between companies.
+- **[A2UI and AG-UI: agents that show screens](08-agentic-ai/16-a2ui-and-ag-ui.md)**: forms and live updates instead of only chat.
+- **[Load balancing and scaling agents](08-agentic-ai/17-load-balancing-and-scaling-agents.md)**: where each step should run, and surviving crashes.
+- **[Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md)**: who is acting, for whom, and what it may spend.
+- **[Agent workflows as graphs](08-agentic-ai/19-agent-workflows-as-graphs.md)**: when a graph helps, and when it is overkill.
+- **[Knowledge graphs](07-rag/07-knowledge-graphs.md)**: facts as connections, when they help, and when they are overkill.
+- **[Building a knowledge graph](07-rag/08-building-a-knowledge-graph.md)**: seven steps, and the usual tools.
+- A [lab](labs/README.md) that really runs MCP and A2A, three new examples, and 219 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: eighth update
 
 - **[Can you change the weights, and should you?](06-using-llms/12-can-you-change-the-weights.md)**: when to fine-tune and when not to, in twelve cases, and what's possible with very large and closed models.
@@ -102,6 +116,11 @@ These move fastest, so look at them first when updating.
 | Which closed models can be tuned | [Can you change the weights, and should you?](06-using-llms/12-can-you-change-the-weights.md) | January 2027 |
 | Models for on-premises and edge, and closed models in your own building | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) | January 2027 |
 | What vendors store, for which model | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) | January 2027 |
+| MCP changes after 2026-07-28 | [MCP in depth](08-agentic-ai/14-mcp-in-depth.md) | January 2027 |
+| A2UI, AG-UI and MCP Apps | [A2UI and AG-UI: agents that show screens](08-agentic-ai/16-a2ui-and-ag-ui.md) | January 2027 |
+| Agent payments, identity standards, MCP Registry | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) | January 2027 |
+| Scores of computer-use agents | [Types of agent](08-agentic-ai/13-types-of-agent.md) | January 2027 |
+| Graph databases and tools for building graphs | [Building a knowledge graph](07-rag/08-building-a-knowledge-graph.md) | January 2027 |
 | The whole snapshot | [AI right now](AI-RIGHT-NOW.md) | January 2027 |
 | Snowflake and Databricks products | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) | January 2027 |
 | Data tools and mergers | [The tools](03-data-engineering/07-the-data-toolbox.md) | January 2027 |

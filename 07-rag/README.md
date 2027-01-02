@@ -12,6 +12,8 @@ You know [the basic idea](../06-using-llms/03-rag.md): find the right passages, 
 4. [RAG metrics](04-rag-metrics.md): measuring each half separately
 5. [Ragas, hands on](05-ragas-hands-on.md): scoring your system with a popular library
 6. [Running and fixing RAG](06-running-and-fixing-rag.md): what goes wrong, and what to do first
+7. [Knowledge graphs](07-knowledge-graphs.md): facts as connections, when they help, and when they are overkill
+8. [Building a knowledge graph](08-building-a-knowledge-graph.md): seven steps, and the usual tools
 
 ## Is RAG still needed, now that models read so much?
 

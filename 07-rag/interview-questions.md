@@ -71,6 +71,20 @@ About four of every five claims in the answers are supported by the retrieved pa
 *Read more:* [Ragas, hands on](05-ragas-hands-on.md)
 </details>
 
+<details><summary>Knowledge graph or vector search?</summary>
+
+Vector search finds passages that look like the question, and is cheaper and better for single facts. A graph finds answers that are a path through several facts. In practice, combine them: search finds the start, and the graph follows the connections.
+
+*Read more:* [Knowledge graphs](07-knowledge-graphs.md)
+</details>
+
+<details><summary>What is the hardest part of building a knowledge graph?</summary>
+
+Entity resolution: deciding which names mean the same thing. Too little, and paths break. Too much, and two people become one. Use known numbers first, then similar spelling and neighbors, and a person for unclear pairs. Keep a record, so that merges can be undone.
+
+*Read more:* [Building a knowledge graph](08-building-a-knowledge-graph.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Users say the assistant gives wrong answers. How do you debug it?</summary>
@@ -92,6 +106,13 @@ Store access rights with every chunk and filter *during the search*, using the s
 Measure each step first. Then, depending on what's slow: stream the answer, pass fewer chunks, rerank fewer candidates, run searches in parallel, use a smaller model, or cache repeated questions. Check quality after each change.
 
 *Read more:* [Running and fixing RAG](06-running-and-fixing-rag.md)
+</details>
+
+<details><summary>Your manager wants GraphRAG for the help center. What do you say?</summary>
+
+Ask for 30 real questions, and test ordinary RAG on them. Help center questions are usually answered by one page, so a graph adds cost and may be worse. Offer better search, and filters by product. If many failures need facts joined from several places, try a small graph on those.
+
+*Read more:* [Knowledge graphs](07-knowledge-graphs.md)
 </details>
 
 ---

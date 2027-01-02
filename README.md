@@ -117,6 +117,8 @@ Answering from your own documents, and measuring how well.
 - [RAG metrics](07-rag/04-rag-metrics.md): recall, faithfulness and the rest, with worked examples
 - [Ragas, hands on](07-rag/05-ragas-hands-on.md): scoring a RAG system with a popular library
 - [Running and fixing RAG](07-rag/06-running-and-fixing-rag.md): what to do when answers are wrong
+- [Knowledge graphs](07-rag/07-knowledge-graphs.md): facts as connections, when they help, and when they are overkill
+- [Building a knowledge graph](07-rag/08-building-a-knowledge-graph.md): seven steps, and the usual tools
 
 ### [8. Agentic AI](08-agentic-ai/README.md)
 From answering to doing.
@@ -132,6 +134,13 @@ From answering to doing.
 - [Human in, on and out of the loop](08-agentic-ai/10-human-in-the-loop.md): how much freedom to give
 - [Build your first agent](08-agentic-ai/11-building-your-first-agent.md)
 - [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md): a reference
+- [Types of agent](08-agentic-ai/13-types-of-agent.md): five classic types, and those you meet today
+- [MCP in depth](08-agentic-ai/14-mcp-in-depth.md): one message, what changed, and safe servers
+- [A2A in depth](08-agentic-ai/15-a2a-in-depth.md): cards, tasks, and trust between companies
+- [A2UI and AG-UI: agents that show screens](08-agentic-ai/16-a2ui-and-ag-ui.md): forms and live updates instead of only chat
+- [Load balancing and scaling agents](08-agentic-ai/17-load-balancing-and-scaling-agents.md): where each step should run, and surviving crashes
+- [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md): who is acting, for whom, and what it may spend
+- [Agent workflows as graphs](08-agentic-ai/19-agent-workflows-as-graphs.md): when a graph helps, and when it is overkill
 
 ### [9. Evaluating AI systems](09-evaluation/README.md)
 Knowing whether it works, instead of hoping.
@@ -266,8 +275,11 @@ python examples/01_rules_vs_learning.py
 | [25_ml_coding.py](examples/25_ml_coding.py) | Ten classic interview algorithms, tested | [ML coding](15-big-tech-interviews/08-ml-coding.md) |
 | [26_where_to_run.py](examples/26_where_to_run.py) | Does a model fit, and is an own server cheaper than an API? | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) |
 | [27_tenant_isolation.py](examples/27_tenant_isolation.py) | Two customers, one service, and an attempt to cross the border | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
+| [28_agent_load_balancing.py](examples/28_agent_load_balancing.py) | Which server should take an agent's next step? | [Load balancing and scaling agents](08-agentic-ai/17-load-balancing-and-scaling-agents.md) |
+| [29_knowledge_graph.py](examples/29_knowledge_graph.py) | Building a small graph, merging names, and following a path | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
+| [30_agent_graph.py](examples/30_agent_graph.py) | A workflow that pauses for a person and continues later | [Agent workflows as graphs](08-agentic-ai/19-agent-workflows-as-graphs.md) |
 
-The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, and an LLM gateway with guardrails. They don't need an API key either.
+The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, and agents that talk over MCP and A2A. They don't need an API key either.
 
 ## Reference
 

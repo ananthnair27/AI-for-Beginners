@@ -6,17 +6,24 @@ One line per term, with a link to the lesson that explains it.
 | --- | --- | --- |
 | **A/B test** | Showing two versions to different users and comparing outcomes | [Comparing models fairly](02-machine-learning/06-comparing-models-fairly.md) |
 | **A2A (Agent2Agent)** | An open standard that lets agents find each other and exchange tasks | [Workflows and multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md) |
+| **A2UI** | A format in which an agent describes a screen, built from parts the app already has | [A2UI and AG-UI: agents that show screens](08-agentic-ai/16-a2ui-and-ag-ui.md) |
 | **Activation function** | The bend applied to a neuron's output, which lets networks learn more than straight lines | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
 | **AdamW** | The standard optimizer for training transformers | [Training in practice](04-deep-learning/05-training-in-practice.md) |
+| **AG-UI** | A stream of events between an agent and the app that shows it | [A2UI and AG-UI: agents that show screens](08-agentic-ai/16-a2ui-and-ag-ui.md) |
 | **Agent** | A system in which a model chooses actions, uses tools, and works toward a goal | [The agent loop](08-agentic-ai/01-the-agent-loop.md) |
+| **Agent card** | The file in which an A2A agent says what it can do and where to reach it | [A2A in depth](08-agentic-ai/15-a2a-in-depth.md) |
+| **Agent graph** | A workflow drawn as steps and arrows, with saved state | [Agent workflows as graphs](08-agentic-ai/19-agent-workflows-as-graphs.md) |
 | **Agent identity** | An agent's own login, so that it can be limited, recorded and switched off | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
+| **Agent registry** | The list of approved agents, with an owner for each | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
 | **Agentic RAG** | RAG in which the model decides when and what to search | [Advanced patterns](07-rag/03-advanced-patterns.md) |
 | **AGI (artificial general intelligence)** | AI able to do most intellectual tasks a person can. There is no agreed definition | [What is AI?](01-the-big-picture/01-what-is-ai.md) |
 | **AI winter** | A period when interest and money for AI dried up | [A short history of AI](01-the-big-picture/08-a-short-history.md) |
 | **Air-gapped** | Without any connection to the outside | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) |
 | **Alias (model)** | A movable name, such as "champion", that points to one version of a model | [MLflow: the lab notebook](14-mlops-and-the-ai-platform/04-mlflow.md) |
 | **Amazon Bedrock** | Amazon's platform for using many AI models and running agents | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) |
+| **Ambient agent** | Starts on an event or a clock, and not on a chat message | [Types of agent](08-agentic-ai/13-types-of-agent.md) |
 | **Approximate nearest neighbor (ANN)** | Finding very similar vectors quickly, with a small chance of missing the best | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
+| **Artifact (A2A)** | The result of a task | [A2A in depth](08-agentic-ai/15-a2a-in-depth.md) |
 | **Artificial intelligence (AI)** | Machines doing things that seem to need intelligence | [What is AI?](01-the-big-picture/01-what-is-ai.md) |
 | **Attack success rate (ASR)** | The share of attack attempts that work | [Red teaming](11-guardrails-and-security/07-red-teaming.md) |
 | **Attack vector** | A way in for an attacker | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
@@ -54,6 +61,7 @@ One line per term, with a link to the lesson that explains it.
 | **Colang** | The small language in which NeMo Guardrails rules are written | [Responsible AI in the gateway, and NVIDIA NeMo](14-mlops-and-the-ai-platform/11-responsible-ai-and-nemo.md) |
 | **Cold start** | The wait while a new copy of a model loads | [Capacity and GPUs](12-sre-for-ai/05-capacity-and-gpus.md) |
 | **Collector (OpenTelemetry)** | Receives traces and metrics, cleans them, and passes them on | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
+| **Computer use** | An agent that works with screen, mouse and keyboard | [Types of agent](08-agentic-ai/13-types-of-agent.md) |
 | **Confidential computing** | Data stays protected in memory while it's being used | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
 | **Constrained decoding** | Blocking every token that would break a required format | [Structured output: answers a program can use](06-using-llms/09-structured-output.md) |
 | **Container** | A program packed with everything it needs, so it runs the same anywhere | [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md) |
@@ -69,6 +77,7 @@ One line per term, with a link to the lesson that explains it.
 | **Cross-attention** | Attention from one text to another, such as from a translation to its source | [The paper: "Attention Is All You Need"](05-generative-ai-and-llms/06-attention-is-all-you-need.md) |
 | **Cross-encoder** | A model that reads two texts together to compare them | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
 | **Cross-validation** | Testing on a different slice of the data each time and averaging | [From data to a working model](02-machine-learning/03-from-data-to-model.md) |
+| **Cypher** | The best-known language for asking property graphs | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
 | **Data catalog** | A searchable inventory of an organization's data | [Quality, lineage and governance](03-data-engineering/06-quality-lineage-and-governance.md) |
 | **Data contract** | An agreed promise about a dataset's structure, meaning and freshness | [Quality, lineage and governance](03-data-engineering/06-quality-lineage-and-governance.md) |
 | **Data engineering** | Collecting, moving, cleaning and looking after data | [Why data matters](03-data-engineering/01-why-data-matters.md) |
@@ -91,8 +100,10 @@ One line per term, with a link to the lesson that explains it.
 | **Drift** | The world changing after a model was trained, so that it gets worse | [From data to a working model](02-machine-learning/03-from-data-to-model.md) |
 | **Durable execution** | Continuing after a crash without repeating finished steps | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
 | **Edge** | Running on the device itself, such as a phone or a camera | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) |
+| **Elicitation** | A server asks the person a question in the middle of a tool call | [MCP in depth](08-agentic-ai/14-mcp-in-depth.md) |
 | **ELT** | Loading raw data first, then transforming it in place | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | **Embedding** | A list of numbers that captures meaning | [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md) |
+| **Entity resolution** | Finding out which names mean the same thing | [Building a knowledge graph](07-rag/08-building-a-knowledge-graph.md) |
 | **Epoch** | One full pass through the training data | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
 | **Error analysis** | Reading failures and grouping them by cause | [Building an evaluation](09-evaluation/01-building-an-evaluation.md) |
 | **Error budget** | The amount of failure that a target allows | [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md) |
@@ -142,6 +153,7 @@ One line per term, with a link to the lesson that explains it.
 | **Jailbreak** | Talking a model out of its safety rules | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **Kafka** | A widely used log for streaming events | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | **Katib** | Kubeflow's tool for trying many settings automatically | [Kubeflow: the workshop](14-mlops-and-the-ai-platform/05-kubeflow.md) |
+| **Knowledge graph** | Facts stored as things and the connections between them | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
 | **KServe** | Turns a model into an API on Kubernetes | [Kubeflow: the workshop](14-mlops-and-the-ai-platform/05-kubeflow.md) |
 | **Kubeflow** | Open source tools that run machine learning on Kubernetes | [Kubeflow: the workshop](14-mlops-and-the-ai-platform/05-kubeflow.md) |
 | **Kubernetes (K8s)** | Software that keeps many containers running, and adds or removes copies | [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md) |
@@ -162,7 +174,9 @@ One line per term, with a link to the lesson that explains it.
 | **LoRA** | Fine-tuning that trains a small add-on and leaves the model frozen | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **Loss** | A number that says how wrong a model is | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
 | **Machine learning (ML)** | Building AI that finds its own rules from data | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
+| **Mandate (payments)** | Signed proof of what a person allowed an agent to buy | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
 | **MCP (Model Context Protocol)** | An open standard for connecting AI apps to tools and data | [Tools and MCP](08-agentic-ai/02-tools-and-mcp.md) |
+| **MCP Apps** | An extension that lets a tool bring its own small web page | [A2UI and AG-UI: agents that show screens](08-agentic-ai/16-a2ui-and-ag-ui.md) |
 | **Medallion layout** | Organizing data as bronze, silver and gold layers | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
 | **Microsoft Foundry** | Microsoft's platform for AI models and agents, formerly Azure AI Foundry | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) |
 | **Mixed precision** | Using small number formats where possible, and exact ones where needed | [Training in practice](04-deep-learning/05-training-in-practice.md) |
@@ -183,6 +197,7 @@ One line per term, with a link to the lesson that explains it.
 | **OLTP / OLAP** | Everyday transactions, and large-scale analysis | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
 | **On-premises** | On your own servers, in your own building | [Where should the model run?](06-using-llms/13-where-should-the-model-run.md) |
 | **One-hot encoding** | One yes or no column for each category | [Preparing the columns](02-machine-learning/08-preparing-the-columns.md) |
+| **Ontology** | The agreed types and relations of a knowledge graph | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
 | **Open weights** | The finished model can be downloaded. Data and recipe often can't | [Can you change the weights, and should you?](06-using-llms/12-can-you-change-the-weights.md) |
 | **OpenTelemetry** | The open standard for traces, metrics and logs | [Observability: knowing what's going on](14-mlops-and-the-ai-platform/07-observability-foundations.md) |
 | **Orchestrator (data)** | Software that runs pipeline steps in order and retries failures | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
@@ -244,10 +259,12 @@ One line per term, with a link to the lesson that explains it.
 | **SLI, SLO, SLA** | What you measure, the target you set, the promise in a contract | [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md) |
 | **Snowflake** | A cloud data platform that grew out of the data warehouse | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) |
 | **Softmax** | Turns scores into probabilities that add up to 1 | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
+| **SPARQL** | The standard language for asking RDF graphs | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
 | **Speculative decoding** | A small model drafts, and a large one checks several tokens at once | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
 | **SRE (site reliability engineering)** | Running software dependably, as an engineering discipline | [What SRE means for AI](12-sre-for-ai/01-what-sre-means-for-ai.md) |
 | **Star schema** | A table design with events in the middle and descriptions around it | [Organizing data for questions](03-data-engineering/05-data-modeling.md) |
 | **Step-back prompting** | Asking for the general principle before the specific case | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) |
+| **Sticky routing** | Sending a conversation to the same server each time | [Load balancing and scaling agents](08-agentic-ai/17-load-balancing-and-scaling-agents.md) |
 | **Streaming (data)** | Handling each event soon after it happens | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | **Structured output** | An answer in fixed fields that a program can read | [Structured output: answers a program can use](06-using-llms/09-structured-output.md) |
 | **Supervised learning** | Learning from examples with correct answers | [Types of learning](02-machine-learning/02-types-of-learning.md) |
@@ -263,6 +280,7 @@ One line per term, with a link to the lesson that explains it.
 | **Timing side channel** | Learning a secret from how long an answer takes | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |
 | **Toil** | Manual, repeated work that could be automated | [What SRE means for AI](12-sre-for-ai/01-what-sre-means-for-ai.md) |
 | **Token** | A chunk of text: a word, part of a word, or punctuation | [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md) |
+| **Token exchange** | Swapping a token for a smaller one that names both person and agent | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
 | **Tool** | A function a model can ask your code to run | [Tools and MCP](08-agentic-ai/02-tools-and-mcp.md) |
 | **Tool poisoning** | Hidden instructions in a tool's description | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **TPU** | Google's chip, built only for neural networks | [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md) |
@@ -272,6 +290,7 @@ One line per term, with a link to the lesson that explains it.
 | **Trajectory** | The full record of steps an agent took | [Testing agents](09-evaluation/04-testing-agents.md) |
 | **Transfer learning** | Reusing a trained model for a new job | [How a network learns](04-deep-learning/02-how-networks-learn.md) |
 | **Transformer** | The network design behind modern LLMs, built on attention | [Transformers and attention](05-generative-ai-and-llms/02-transformers-and-attention.md) |
+| **Triple** | One fact: thing, relation, thing | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
 | **Unsupervised learning** | Finding structure in data with no answers given | [Types of learning](02-machine-learning/02-types-of-learning.md) |
 | **Uplift modeling** | Predicting the effect of an action, and not just the outcome | [A project, start to finish](02-machine-learning/09-a-project-start-to-finish.md) |
 | **Vanishing gradient** | The learning signal fading away in the early layers of a deep network | [How a network learns](04-deep-learning/02-how-networks-learn.md) |
@@ -281,4 +300,5 @@ One line per term, with a link to the lesson that explains it.
 | **Watermark (streaming)** | An estimate that all data up to a certain time has arrived | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | **Weight** | A parameter that says how much an input matters | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
 | **Workflow** | A series of AI steps fixed in advance by a developer | [Workflows and multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md) |
+| **x402** | A way for programs to pay small amounts inside a web request | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
 | **Zero data retention** | The vendor stores no prompts and answers after replying | [How vendors protect your data](06-using-llms/14-how-vendors-protect-your-data.md) |

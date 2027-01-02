@@ -105,6 +105,8 @@ It accepts [OpenTelemetry](../10-production/03-monitoring-and-tracing.md) data, 
 
 > **Changing quickly.** LangChain changed a lot at version 1.0, and many tutorials online use the old style with "chains". Check that a tutorial is for version 1 or later. *Checked January 2027.*
 
+Do you need a graph at all? See [Agent workflows as graphs](19-agent-workflows-as-graphs.md).
+
 ## Key points
 
 - LangChain and LangGraph build. LangSmith and Langfuse observe.
