@@ -102,7 +102,9 @@ One line per term, with a link to the lesson that explains it.
 | **Data residency** | The place where data is physically stored | [Quality, lineage and governance](03-data-engineering/06-quality-lineage-and-governance.md) |
 | **Data sovereignty** | Which country's laws apply to data | [Quality, lineage and governance](03-data-engineering/06-quality-lineage-and-governance.md) |
 | **Data warehouse** | Clean, structured storage built for analysis | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
+| **Data zone** | An area, such as the EU, inside which your text is processed | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
 | **Databricks** | A data and AI platform that grew out of Apache Spark | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) |
+| **Dedicated endpoint** | Your own copy of a model on rented GPUs | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
 | **Deep agent** | An agent for long tasks, with a plan, files, helpers and detailed instructions | [Deep agents](08-agentic-ai/20-deep-agents.md) |
 | **Deep learning (DL)** | Machine learning with many-layered neural networks | [What is deep learning?](01-the-big-picture/03-what-is-deep-learning.md) |
 | **Denial of wallet** | An attack that runs up your bill | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
@@ -239,6 +241,7 @@ One line per term, with a link to the lesson that explains it.
 | **Parameter** | A number the model learns | [How a model learns](02-machine-learning/01-how-a-model-learns.md) |
 | **Parquet** | A column-based file format, common in data lakes | [Databases, warehouses, lakes and lakehouses](03-data-engineering/02-warehouses-lakes-and-lakehouses.md) |
 | **Pass@k and pass^k** | The chance that at least one, or that all, of k attempts succeed | [LLM metrics](09-evaluation/02-llm-metrics.md) |
+| **Pay per token** | Using shared model capacity and paying only for what you use. Also called serverless or on demand | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
 | **PEFT** | Fine-tuning that trains only a small number of parameters. Also a Hugging Face library | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **Perplexity** | How surprised a language model is by real text | [LLM metrics](09-evaluation/02-llm-metrics.md) |
 | **pgvector** | An extension that adds vectors and vector search to PostgreSQL | [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md) |
@@ -259,7 +262,9 @@ One line per term, with a link to the lesson that explains it.
 | **Prompt chaining** | Splitting a job into prompts that feed one another | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) |
 | **Prompt injection** | Text that tricks a model into following an attacker's instructions | [Why AI needs guardrails](11-guardrails-and-security/01-why-ai-needs-guardrails.md) |
 | **PromQL** | The language for asking Prometheus questions | [Prometheus and Grafana](14-mlops-and-the-ai-platform/08-prometheus-and-grafana.md) |
+| **Provisioned throughput** | Reserved model capacity, paid by time whether it is used or not | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
 | **PSI (population stability index)** | A number for how far data has shifted | [Watching data for AI](03-data-engineering/12-watching-data-for-ai.md) |
+| **PTU** | Provisioned throughput unit: the unit in which Azure sells reserved capacity | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
 | **Quantization** | Storing numbers with fewer bits to save memory | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **Quarantine** | A place for bad records, so they don't spread and aren't lost | [Pipelines for RAG and agents](03-data-engineering/10-pipelines-for-rag-and-agents.md) |
 | **RAG (retrieval-augmented generation)** | Finding relevant passages first, then answering from them | [Retrieval-augmented generation (RAG)](06-using-llms/03-rag.md) |
@@ -312,6 +317,7 @@ One line per term, with a link to the lesson that explains it.
 | **SPARQL** | The standard language for asking RDF graphs | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
 | **Spectrogram** | A picture of sound: time across, pitch upward | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) |
 | **Speculative decoding** | A small model drafts, and a large one checks several tokens at once | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
+| **Spillover** | Requests that do not fit into reserved capacity are paid per token instead | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) |
 | **Split brain** | Two sides both believe that they are in charge | [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md) |
 | **SRE (site reliability engineering)** | Running software dependably, as an engineering discipline | [What SRE means for AI](12-sre-for-ai/01-what-sre-means-for-ai.md) |
 | **Star schema** | A table design with events in the middle and descriptions around it | [Organizing data for questions](03-data-engineering/05-data-modeling.md) |

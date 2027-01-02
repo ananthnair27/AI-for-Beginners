@@ -233,6 +233,8 @@ Yes, then each question goes to a few parts only, and costs less. But topics ove
 | 7. Turbines | The original page is the answer |
 | 8. A billion | Coarse in memory, fine from disk |
 
+How to buy the model's capacity for each of the eight: [LLM deployment models](../06-using-llms/16-llm-deployment-models.md#for-the-eight-rag-designs).
+
 **What's the same in all:** who may see what, how fresh, what happens if nothing is found, how you notice that it's getting worse, and what the user sees when a part fails. If you run out of ideas in an interview, go through these five.
 
 ## Key points

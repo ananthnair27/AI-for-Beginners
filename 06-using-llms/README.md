@@ -21,6 +21,7 @@ Getting useful, reliable work out of a model that already exists. Most people ne
 13. [Where should the model run?](13-where-should-the-model-run.md): on-premises, edge, hybrid or vendor hosted, and which models fit
 14. [How vendors protect your data](14-how-vendors-protect-your-data.md): storage, training, and how customers are kept apart
 15. [Thinking effort and batch jobs](15-thinking-effort-and-batch-jobs.md): two settings that change the bill
+16. [LLM deployment models](16-llm-deployment-models.md): pay per token, batch, reserved or your own endpoint, and which region
 
 ## Which should I use?
 

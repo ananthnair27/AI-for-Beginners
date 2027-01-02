@@ -120,4 +120,4 @@ The same model and the same prompt, 26 times cheaper. Test beforehand whether th
 
 ---
 
-**Next:** [section 7. RAG in depth](../07-rag/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [LLM deployment models](16-llm-deployment-models.md) · [Section overview](README.md) · [Home](../README.md)

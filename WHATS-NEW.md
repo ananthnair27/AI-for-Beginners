@@ -2,6 +2,12 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: fifteenth update
+
+- **[LLM deployment models](06-using-llms/16-llm-deployment-models.md)**: pay per token, batch, reserved or your own endpoint, and which region.
+- A new example that compares them for a whole day, and 268 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: fourteenth update
 
 - **[RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md)**: tables, indexes, filters and hybrid search in PostgreSQL.
@@ -162,6 +168,7 @@ These move fastest, so look at them first when updating.
 | Interview formats | [How these interviews work](15-big-tech-interviews/01-how-these-interviews-work.md) | January 2027 |
 | The meaning of "harness" | [What people mean by "harness"](08-agentic-ai/06-the-harness.md) | January 2027 |
 | Which models to fine-tune, and which services offer it | [How to fine-tune](06-using-llms/05-how-to-fine-tune.md) | January 2027 |
+| Names and surcharges of capacity options | [LLM deployment models](06-using-llms/16-llm-deployment-models.md) | January 2027 |
 | pgvector's version and defaults | [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md) | January 2027 |
 | Prices and end dates of embedding models | [Keeping the index fresh](07-rag/11-keeping-the-index-fresh.md) | January 2027 |
 | RAG services on Azure and AWS | [Four RAG designs on real platforms](15-big-tech-interviews/11-four-rag-designs-on-real-platforms.md) | January 2027 |
