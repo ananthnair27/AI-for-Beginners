@@ -172,7 +172,7 @@ From answering to doing.
 - [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md): may, must or must not, several at once, and errors that help
 - [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md): six jobs in a team, how to build each, and which you need
 - [Agent cards in depth](08-agentic-ai/28-agent-cards.md): every field, logins, signatures, and a router that chooses by card
-- [Workflow, agent or agentic AI?](08-agentic-ai/29-workflow-agent-or-agentic-ai.md): six questions, ten cases, and what each design costs
+- [Workflow, agent or agentic AI?](08-agentic-ai/29-workflow-agent-or-agentic-ai.md): five questions, ten cases, and what each design costs
 
 ### [9. Evaluating AI systems](09-evaluation/README.md)
 Knowing whether it works, instead of hoping.

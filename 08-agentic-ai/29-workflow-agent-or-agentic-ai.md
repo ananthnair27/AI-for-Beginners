@@ -26,7 +26,7 @@ First be sure that the task is worth it: [How to identify an AI use case](../01-
 
 A workflow with an LLM in it is still a workflow, as long as the code decides what comes next. Anthropic draws [the same line](https://www.anthropic.com/research/building-effective-agents). For "agentic AI" there's no agreed definition, and some people use it for anything with an agent. We use it for [the whole way of working](../01-the-big-picture/09-from-software-to-agent-teams.md), which isn't the same as multi-agent. So say which one you mean.
 
-## Six questions, in this order
+## Five questions, in this order
 
 ```mermaid
 graph TD
@@ -39,7 +39,7 @@ graph TD
     G -->|No| H["Workflow, and a person decides the hard part"]
     G -->|Yes| I{"5. Is it one task?"}
     I -->|Yes| J["One agent"]
-    I -->|"No, a whole process"| K["6. Agentic system: workflow outside, agents inside"]
+    I -->|"No, a whole process"| K["Agentic system: workflow outside, agents inside"]
 ```
 
 The third question has a simple test. **Ask an expert to draw the steps for ten real cases.** If the ten drawings look alike, it's a workflow. If each looks different, and they say "it depends on what I find", it's work for an agent. If eight look alike and two don't, build both.

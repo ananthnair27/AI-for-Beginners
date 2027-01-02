@@ -34,7 +34,7 @@ Turning a model that answers into a system that gets things done. Each lesson ad
 26. [Tool calling in depth](26-tool-calling-in-depth.md): may, must or must not, several at once, and errors that help
 27. [Agents by role: router, planner, executor and the rest](27-agents-by-role.md): six jobs in a team, how to build each, and which you need
 28. [Agent cards in depth](28-agent-cards.md): every field, logins, signatures, and a router that chooses by card
-29. [Workflow, agent or agentic AI?](29-workflow-agent-or-agentic-ai.md): six questions, ten cases, and what each design costs
+29. [Workflow, agent or agentic AI?](29-workflow-agent-or-agentic-ai.md): five questions, ten cases, and what each design costs
 
 ## Check yourself
 

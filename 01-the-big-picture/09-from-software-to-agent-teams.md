@@ -62,7 +62,7 @@ People use both terms loosely, and some use them for the same thing. In a meetin
 
 You don't need a restaurant to make toast. Start low, and climb only when the stage below fails.
 
-Six questions and ten worked cases: [Workflow, agent or agentic AI?](../08-agentic-ai/29-workflow-agent-or-agentic-ai.md)
+Five questions and ten worked cases: [Workflow, agent or agentic AI?](../08-agentic-ai/29-workflow-agent-or-agentic-ai.md)
 
 ## Key points
 
