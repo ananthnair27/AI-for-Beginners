@@ -100,6 +100,8 @@ They're the same mechanism. A [tool call](../08-agentic-ai/02-tools-and-mcp.md) 
 | **Structured output** | The answer *is* the result: extracting, classifying, scoring |
 | **Tool call** | Something should *happen*, and the model chooses whether and what |
 
+For calls in particular, see [Tool calling in depth](../08-agentic-ai/26-tool-calling-in-depth.md).
+
 ## Key points
 
 - Enforce the shape, and then check the truth yourself.

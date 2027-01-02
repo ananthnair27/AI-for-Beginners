@@ -70,6 +70,12 @@ A short list on purpose. Each one is worth the time.
 - [How Anthropic built its research system](https://www.anthropic.com/engineering/multi-agent-research-system): helpers, mistakes, and costs.
 - [Is agentic RAG worth it?](https://aclanthology.org/2026.acl-industry.5.pdf): a careful comparison.
 
+## Skills and coding agents
+
+- [The skill format](https://agentskills.io/specification), and [a study of weaknesses in public skills](https://arxiv.org/html/2601.10338).
+- [Do instruction files help coding agents?](https://arxiv.org/abs/2602.11988): a study, with costs.
+- [Attacks on coding agents in CI/CD](https://arxiv.org/html/2606.09935): what worked, and what helped.
+
 ## Memory and governance
 
 - [Memory in LangGraph](https://docs.langchain.com/oss/python/concepts/memory) and [compaction in the Claude API](https://platform.claude.com/docs/en/build-with-claude/compaction).

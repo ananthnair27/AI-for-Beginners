@@ -78,6 +78,8 @@ graph LR
 
 [Reinforcement learning for LLMs](10-reinforcement-learning-for-llms.md) explains the grading, step by step.
 
+How much a model should think is a setting: [Thinking effort and batch jobs](../06-using-llms/15-thinking-effort-and-batch-jobs.md).
+
 ## Open and closed
 
 | Kind | What you get | Trade-off |

@@ -177,4 +177,4 @@ context_management={"edits": [
 
 ---
 
-**Next:** [section 9. Evaluating AI systems](../09-evaluation/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Skills: know-how on demand](24-skills.md) · [Section overview](README.md) · [Home](../README.md)

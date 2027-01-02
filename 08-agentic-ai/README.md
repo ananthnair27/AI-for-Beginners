@@ -29,6 +29,9 @@ Turning a model that answers into a system that gets things done. Each lesson ad
 21. [Voice agents](21-voice-agents.md): fast answers, interruptions, and writing for the ear
 22. [Building agent memory](22-building-agent-memory.md): four kinds, each with code, and summaries that keep what matters
 23. [Long chats and their cost](23-long-chats-and-their-cost.md): why the bill explodes, seven ways out, and what those cost
+24. [Skills: know-how on demand](24-skills.md): what they are, when to use one, and how to write it
+25. [Coding agents: instructions, hooks and plans](25-coding-agents.md): project instructions, plan mode, hooks, large codebases, and CI/CD
+26. [Tool calling in depth](26-tool-calling-in-depth.md): may, must or must not, several at once, and errors that help
 
 ## Check yourself
 

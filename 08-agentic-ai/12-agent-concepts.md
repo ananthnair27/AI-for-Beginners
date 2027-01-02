@@ -12,7 +12,11 @@ You don't need to read this from top to bottom. Come back when a term puzzles yo
 | [**Harness**](06-the-harness.md) | The code around the model: loop, tools, limits, memory |
 | [**Tool**](02-tools-and-mcp.md) | Something the model can ask your code to do |
 | [**MCP**](02-tools-and-mcp.md) | The common plug between agents and tools |
-| [**Skill**](02-tools-and-mcp.md) | A folder of instructions loaded when needed |
+| [**Skill**](24-skills.md) | A folder of instructions loaded when needed |
+| [**Hook**](25-coding-agents.md) | Code that runs at a fixed moment, and may refuse a step |
+| [**Project instructions**](25-coding-agents.md) | A text file such as AGENTS.md that is read at the start of each session |
+| [**Plan mode**](25-coding-agents.md) | The agent may read and plan, but not change anything yet |
+| [**Tool choice**](26-tool-calling-in-depth.md) | The setting that says whether the model may, must or must not call a tool |
 | [**Memory**](03-memory-and-context.md) | Short-term is the conversation. Long-term is stored and looked up |
 | [**Context engineering**](03-memory-and-context.md) | Choosing what the model sees at each step |
 | **Compaction** | Replacing old history with a summary when the context fills up |

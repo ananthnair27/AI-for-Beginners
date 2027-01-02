@@ -2,6 +2,16 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: twelfth update
+
+- **[Skills: know-how on demand](08-agentic-ai/24-skills.md)**: what they are, when to use one, and how to write it.
+- **[Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md)**: project instructions, plan mode, hooks, large codebases, and CI/CD.
+- **[Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md)**: may, must or must not, several at once, and errors that help.
+- **[Thinking effort and batch jobs](06-using-llms/15-thinking-effort-and-batch-jobs.md)**: two settings that change the bill.
+- [Human in, on and out of the loop](08-agentic-ai/10-human-in-the-loop.md) now says when an agent should hand a case to a person, and how.
+- Three new examples, [two small skills](examples/skills/release-notes/SKILL.md) to copy, and 249 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: eleventh update
 
 - **[Building agent memory](08-agentic-ai/22-building-agent-memory.md)**: four kinds, each with code, and summaries that keep what matters.
@@ -157,6 +167,10 @@ These move fastest, so look at them first when updating.
 | Colorado's law, and federal rules in the US | [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md) | January 2027 |
 | Prices and rules of prompt caching | [Long chats and their cost](08-agentic-ai/23-long-chats-and-their-cost.md) | January 2027 |
 | LangChain's summary settings | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) | January 2027 |
+| The skill format, and who supports it | [Skills: know-how on demand](08-agentic-ai/24-skills.md) | January 2027 |
+| AGENTS.md, hooks, and attacks on agents in CI | [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md) | January 2027 |
+| Tool choice settings by vendor | [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md) | January 2027 |
+| Effort levels, and limits of batch jobs | [Thinking effort and batch jobs](06-using-llms/15-thinking-effort-and-batch-jobs.md) | January 2027 |
 | The whole snapshot | [AI right now](AI-RIGHT-NOW.md) | January 2027 |
 | Snowflake and Databricks products | [Snowflake and Databricks](03-data-engineering/08-snowflake-and-databricks.md) | January 2027 |
 | Data tools and mergers | [The tools](03-data-engineering/07-the-data-toolbox.md) | January 2027 |

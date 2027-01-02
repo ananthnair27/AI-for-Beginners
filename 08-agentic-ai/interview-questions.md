@@ -55,6 +55,13 @@ MCP connects an agent to tools. A2A connects it to other agents. A2UI describes 
 *Read more:* [A2UI and AG-UI](16-a2ui-and-ag-ui.md)
 </details>
 
+<details><summary>What is a skill, and how does it differ from a tool?</summary>
+
+A skill is a folder with instructions for one kind of task, and sometimes scripts. The agent always sees only its name and description, and loads the rest when the task fits. A tool gives access to something. A skill explains how to do something well, often with the help of tools.
+
+*Read more:* [Skills: know-how on demand](24-skills.md)
+</details>
+
 ## Going deeper
 
 <details><summary>LangChain, LangGraph, LangSmith, Langfuse: who does what?</summary>
@@ -169,6 +176,27 @@ The window moves at every turn, so the beginning of the request changes each tim
 *Read more:* [Long chats and their cost](23-long-chats-and-their-cost.md)
 </details>
 
+<details><summary>Why can an agent have a hundred skills without filling its context?</summary>
+
+Because of progressive disclosure. About a hundred tokens of name and description per skill are always there. The instructions are loaded only when a task fits, and extra files or scripts only in special cases. So the description decides whether a skill is ever used.
+
+*Read more:* [Skills: know-how on demand](24-skills.md)
+</details>
+
+<details><summary>When do you use a hook instead of a line in the project instructions?</summary>
+
+When it must happen every time. Instructions are a strong request that a model can forget. A hook is code that runs at a fixed moment and can refuse. It still isn't complete protection, so add a sandbox and few rights.
+
+*Read more:* [Coding agents](25-coding-agents.md)
+</details>
+
+<details><summary>A model calls three tools at once and one fails. What do you send back?</summary>
+
+A result for all three, matched by ID, in one message. The failed one says what kind of error it was, what to do, and whether to try again. Repeat temporary errors in the program. Run calls that change something one after the other, and mark the ones you skipped.
+
+*Read more:* [Tool calling in depth](26-tool-calling-in-depth.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Your agent keeps calling the same tool in a loop. What do you do?</summary>
@@ -218,6 +246,20 @@ Start with the time to the first sound, under about a second. Use speech to text
 The allergy was lost when old messages were summarized, or the summarizer never saw it. Save such limits as facts outside the chat, ask for them by name in the summary prompt, check how much the summarizer reads, and add a test that states a limit first and asks about it much later.
 
 *Read more:* [Building agent memory](22-building-agent-memory.md)
+</details>
+
+<details><summary>You want a coding agent to review every pull request of a public project. What could go wrong?</summary>
+
+The pull request is text from strangers and can contain instructions, even in the agent's own instruction file. Take that file from the main branch, give read-only rights and no secrets, limit money and time, and let a person start it for strangers. The agent comments, and people merge.
+
+*Read more:* [Coding agents](25-coding-agents.md)
+</details>
+
+<details><summary>Your support agent solves easy cases but keeps angry customers too long. How do you decide when it hands over?</summary>
+
+With clear triggers in code: the customer asks, no rule fits, a limit is reached, no progress after a few tries, or high stakes. Don't use the model's own confidence. Pass on a short summary with what was done. Measure needless and missed handovers.
+
+*Read more:* [Human in, on and out of the loop](10-human-in-the-loop.md)
 </details>
 
 ---

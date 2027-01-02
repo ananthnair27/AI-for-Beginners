@@ -79,6 +79,32 @@ Decide what happens if nobody answers. The safe default is that the action does 
 - Regular checks of a random sample, and not just of complaints
 - An automatic return to "on" or "in" when error rates rise
 
+## When should an agent hand over?
+
+Approval is about one action. Sometimes the agent should pass on the *whole case*. Write down when, because "if you're not sure" doesn't work: models are often sure and wrong.
+
+| Hand over if | How you notice |
+| --- | --- |
+| The person asks for a human | At once. Don't argue, and don't ask three more questions |
+| The rules don't cover the case, or contradict each other | Nothing fitting was found |
+| It isn't allowed to do what's needed | The tool says no |
+| No progress | The same step twice, or three failed attempts |
+| A lot is at stake | A limit in code: amounts, contracts, health, threats of legal action |
+| Somebody is in distress | A check on the message, and a fixed answer |
+
+**Anger alone isn't a reason,** if the problem is easy to solve. Solve it, and offer a person. And don't rely on the model's own "I'm 70% sure". Such numbers are rarely [calibrated](../02-machine-learning/05-metrics-in-depth.md).
+
+**Hand over well,** so that nobody has to tell the story twice:
+
+```text
+Customer: Dana R., order 1182
+Wants: refund of $640, arrived broken, photo attached
+Done: order and photo checked. The refund is above my limit of $500
+Suggestion: approve. The return window is open until Friday
+```
+
+Measure both mistakes: cases that came to a person for nothing, and cases that should have come and didn't. The second kind is rarer, and much more expensive.
+
 ## Three ways it goes wrong
 
 - **Approval fatigue.** After fifty harmless requests, people click yes without reading. Ask less often, about things that matter. If 99% are approved, that action may belong on the loop.
