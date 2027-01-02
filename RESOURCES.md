@@ -70,6 +70,13 @@ A short list on purpose. Each one is worth the time.
 - [How Anthropic built its research system](https://www.anthropic.com/engineering/multi-agent-research-system): helpers, mistakes, and costs.
 - [Is agentic RAG worth it?](https://aclanthology.org/2026.acl-industry.5.pdf): a careful comparison.
 
+## Memory and governance
+
+- [Memory in LangGraph](https://docs.langchain.com/oss/python/concepts/memory) and [compaction in the Claude API](https://platform.claude.com/docs/en/build-with-claude/compaction).
+- [Emptying tool results against summaries](https://arxiv.org/html/2508.21433v3), and [memory against long context](https://arxiv.org/html/2603.04814): two studies with costs.
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework), with its playbook.
+- [Singapore's framework for agents](https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/mgf-for-agentic-ai.pdf).
+
 ## Data protection at vendors
 
 - [OpenAI: your data](https://developers.openai.com/api/docs/guides/your-data), [Anthropic: data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention), [Microsoft Foundry: data and privacy](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy) and [Amazon Bedrock: data protection](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html): read the page itself before you decide, since these rules change.

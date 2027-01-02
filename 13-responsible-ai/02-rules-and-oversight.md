@@ -32,6 +32,8 @@ The law can apply to companies outside the EU whose systems are used there.
 
 Other laws still apply to AI, including those on privacy, discrimination, consumer protection and copyright.
 
+How both are used in practice: [Governance frameworks](05-governance-frameworks.md).
+
 ## Keeping people in control
 
 | Arrangement | Meaning | Suits |
@@ -74,6 +76,8 @@ A light record is enough for most projects:
 - how it was tested, and the results
 - known weaknesses
 - who owns it, and how to switch it off
+
+How a company does this every day, with [a template](../templates/ai-system-record.md): [AI governance, day to day](04-ai-governance.md).
 
 ## Key points
 

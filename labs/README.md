@@ -98,9 +98,21 @@ python research.py
 
 Explained in [Deep agents](../08-agentic-ai/20-deep-agents.md).
 
+## Agent memory
+
+No key. Facts that outlive a chat and stay with their user, and a summary that forgets an allergy until one setting is changed.
+
+```bash
+cd labs/agent-memory
+pip install "langchain==1.7.1" langgraph
+python remember.py
+```
+
+Explained in [Building agent memory](../08-agentic-ai/22-building-agent-memory.md).
+
 ## Tested with
 
-January 2027: Prometheus 3.17, Jaeger 2.23, OpenTelemetry Collector 0.167, Grafana 13.4, MLflow 3.19, kfp 2.18, NeMo Guardrails 0.25, LiteLLM 1.116, MCP SDK 2.4.1 (protocol 2026-07-28), A2A SDK 1.4.1 (protocol 1.0), Deep Agents 0.7.58.
+January 2027: Prometheus 3.17, Jaeger 2.23, OpenTelemetry Collector 0.167, Grafana 13.4, MLflow 3.19, kfp 2.18, NeMo Guardrails 0.25, LiteLLM 1.116, MCP SDK 2.4.1 (protocol 2026-07-28), A2A SDK 1.4.1 (protocol 1.0), Deep Agents 0.7.58, LangChain 1.7.1.
 
 ---
 

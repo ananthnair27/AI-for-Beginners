@@ -27,6 +27,13 @@ By risk: banned uses, high-risk uses with strict duties, uses that require telli
 *Read more:* [Rules and oversight](02-rules-and-oversight.md)
 </details>
 
+<details><summary>What is AI governance?</summary>
+
+The roles and routines that decide about AI systems and prove what was decided: a list of all uses, an owner and a risk level for each, checks that match the risk, and records. Principles say what's right, and governance makes sure it happens.
+
+*Read more:* [AI governance, day to day](04-ai-governance.md)
+</details>
+
 ## Going deeper
 
 <details><summary>What is automation bias, and how do you reduce it?</summary>
@@ -71,6 +78,20 @@ How much a result may reveal about one person. Smaller is more private and less 
 *Read more:* [Privacy methods](03-privacy-methods.md)
 </details>
 
+<details><summary>How do NIST AI RMF, ISO 42001 and the EU AI Act differ?</summary>
+
+NIST is a free way of thinking about risks: govern, map, measure, manage. ISO 42001 describes how an organization manages AI and can be certified, but doesn't prove that a system is safe. The EU AI Act is law, with duties by risk and role. One set of records can serve all three.
+
+*Read more:* [Governance frameworks](05-governance-frameworks.md)
+</details>
+
+<details><summary>How does governing an agent differ from governing a model?</summary>
+
+You approve what it may do, and not a list of outputs. Give it its own identity, an owner, few tools, limits and an end date, all enforced in code. Let it earn more freedom step by step, and move it back after a change or an incident.
+
+*Read more:* [Governing agents](06-governing-agents.md)
+</details>
+
 ## Scenarios
 
 <details><summary>You're asked to build a tool that ranks job applicants. What do you raise?</summary>
@@ -92,6 +113,13 @@ Stop or limit it, and help the person affected. Keep the records, find the cause
 The input, the model, prompt and data versions, the result, any human decision, and who made it. Keep it protected, and only as long as the rules allow. You can't rebuild this later, so record it from the first day.
 
 *Read more:* [Two viewpoints](two-viewpoints.md)
+</details>
+
+<details><summary>You're asked to set up AI governance for 300 people. What do you do in the first 90 days?</summary>
+
+One page of rules and a person in charge. Then an inventory with owners, compared with bills and gateway logs, sorted by risk. Look closely at the three riskiest. Then a gate for new systems: quick for low risk, thorough for high. Measure the time for a decision and how often a review changes something.
+
+*Read more:* [AI governance, day to day](04-ai-governance.md)
 </details>
 
 ---

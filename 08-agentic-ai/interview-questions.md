@@ -148,6 +148,27 @@ So that the main agent stays clear. The helper may read a hundred thousand token
 *Read more:* [Deep agents](20-deep-agents.md)
 </details>
 
+<details><summary>How would you build long-term memory for an assistant?</summary>
+
+Start with a table of facts: user, key, value, date and source. A new value replaces the old one. Load the facts at the start of a chat. Add searchable events only if needed. Filter by user in code, accept facts only from trusted sources, and let people see and delete them.
+
+*Read more:* [Building agent memory](22-building-agent-memory.md)
+</details>
+
+<details><summary>Why does a chat that is twice as long cost about four times as much?</summary>
+
+Each call sends the whole history again. So the number of calls doubles, and so does the average size of each. Caching the repeated beginning makes this much cheaper, but the shape stays.
+
+*Read more:* [Long chats and their cost](23-long-chats-and-their-cost.md)
+</details>
+
+<details><summary>You send only the last ten messages, and the bill goes up. Why?</summary>
+
+The window moves at every turn, so the beginning of the request changes each time and the prompt cache no longer helps. Cut a large block once in a while instead, and leave the rest unchanged in between.
+
+*Read more:* [Long chats and their cost](23-long-chats-and-their-cost.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Your agent keeps calling the same tool in a loop. What do you do?</summary>
@@ -190,6 +211,13 @@ First find what's waiting: workers, the model, or a tool. Put tasks in a queue, 
 Start with the time to the first sound, under about a second. Use speech to text, a small LLM with tools, and text to speech, all overlapping, in one region. Handle interruptions and pauses. Read names and dates back, confirm before booking, offer a person at any time, and say that it's an AI. Measure bookings that were right.
 
 *Read more:* [Voice agents](21-voice-agents.md)
+</details>
+
+<details><summary>After a long chat, the assistant recommends nuts to someone with an allergy. What went wrong, and what do you change?</summary>
+
+The allergy was lost when old messages were summarized, or the summarizer never saw it. Save such limits as facts outside the chat, ask for them by name in the summary prompt, check how much the summarizer reads, and add a test that states a limit first and asks about it much later.
+
+*Read more:* [Building agent memory](22-building-agent-memory.md)
 </details>
 
 ---

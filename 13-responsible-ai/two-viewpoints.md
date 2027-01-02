@@ -15,6 +15,8 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Records for the rules** | Writes what it's for and what it isn't | Keeps an inventory of every AI system, with owner and risk level |
 | **Off switch** | Makes the product useful without AI | Runs the switch, and tests it |
 | **Privacy methods** | Leaves out or masks what isn't needed | Runs masking at the gateway, and keeps the privacy budget for statistics |
+| **Inventory and risk level** | Fills in the record, and updates it with each change | Gives no key without a record, and checks it before release |
+| **Governing agents** | States what the agent must never do | Enforces limits, end dates, and a stop that has been tested |
 
 ## How it fits together
 
