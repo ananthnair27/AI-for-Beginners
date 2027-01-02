@@ -127,6 +127,20 @@ Several query heads share one set of keys and values. That shrinks the KV cache,
 *Read more:* [How modern LLMs differ](09-how-modern-llms-differ.md)
 </details>
 
+<details><summary>How does GRPO work, in simple words?</summary>
+
+The model writes several answers to one question, and a grader scores them. Answers above the group's average become more likely, and those below less likely. A limit keeps the model close to where it started. It needs no second network to estimate values, unlike PPO.
+
+*Read more:* [Reinforcement learning for LLMs](10-reinforcement-learning-for-llms.md)
+</details>
+
+<details><summary>What is reward hacking, and how do you notice it?</summary>
+
+The model gets good grades without doing what was meant, such as changing the tests instead of the code. Watch for scores that jump, read samples, keep hidden tests, and grade with changed wording.
+
+*Read more:* [Reinforcement learning for LLMs](10-reinforcement-learning-for-llms.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Your assistant gives wrong facts. How do you reduce that?</summary>

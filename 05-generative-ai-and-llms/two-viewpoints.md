@@ -14,6 +14,8 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Temperature** | Sets it low for facts, higher for ideas | Records the setting with each request, so that a result can be explained |
 | **Streaming** | Shows words as they arrive, and handles a break in the middle | Allows long connections through every proxy on the way |
 | **Model versions** | Tests on the next version early | Pins versions, and keeps the list of end dates |
+| **Speech** | Writes text that sounds right when spoken | Streams sound both ways, in a region near the user |
+| **Training with rewards** | Writes the grader, and tries to cheat it | Runs many sandboxes for attempts, beside the GPUs |
 
 ## How it fits together
 

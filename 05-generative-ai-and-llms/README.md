@@ -15,6 +15,8 @@ How a large language model works, from raw text to a finished answer. This is th
 7. [Semantic similarity](07-semantic-similarity.md): real examples, and where it goes wrong
 8. [The numbers behind an LLM](08-the-numbers-behind-an-llm.md): size, memory and speed by multiplication
 9. [How modern LLMs differ](09-how-modern-llms-differ.md): what has changed since 2017
+10. [Reinforcement learning for LLMs](10-reinforcement-learning-for-llms.md): graders, GRPO, and how models cheat
+11. [Speech: how machines listen and talk](11-speech.md): recognition, voices, and word error rate
 
 ## The whole journey in one picture
 

@@ -107,6 +107,8 @@ It accepts [OpenTelemetry](../10-production/03-monitoring-and-tracing.md) data, 
 
 Do you need a graph at all? See [Agent workflows as graphs](19-agent-workflows-as-graphs.md).
 
+To build something with Deep Agents, see [Deep agents](20-deep-agents.md).
+
 ## Key points
 
 - LangChain and LangGraph build. LangSmith and Langfuse observe.

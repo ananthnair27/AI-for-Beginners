@@ -15,6 +15,7 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Permissions** | Uses the *user's* rights | Issues short-lived keys, and can cancel them at once |
 | **MCP safety** | Asks only for the tools needed | Approves servers, pins versions, and notices changed descriptions |
 | **Red teaming** | Attacks their own feature | Runs scans on a schedule, and keeps the findings |
+| **Cost of checks** | Sends each check only what it needs, and asks for one word | Labels guardrail calls, and shows their share of the bill |
 
 ## How it fits together
 

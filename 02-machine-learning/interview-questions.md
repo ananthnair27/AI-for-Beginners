@@ -34,6 +34,13 @@ You learn from the first, make choices with the second, and use the third once f
 *Read more:* [From data to a working model](03-from-data-to-model.md)
 </details>
 
+<details><summary>How does a recommender system work with millions of items?</summary>
+
+In two stages. First find a few hundred candidates cheaply, for example with embeddings. Then rank them with a stronger model that knows more about the person and the moment. At the end come rules, such as variety and what must not be shown.
+
+*Read more:* [Recommender systems](10-recommender-systems.md)
+</details>
+
 ## Going deeper
 
 <details><summary>Of 1,000 emails, 100 are spam. Your filter flags 120, and 90 of those really are spam. Give the precision, recall and F1.</summary>
@@ -97,6 +104,27 @@ It replaces a category with the average result for that category. If a row's own
 From the value of each outcome, and not 0.5. If a call costs $5, a saved customer is worth $200, and a call works one time in four, then act when 0.25 × 200 × p is above 5, so from p = 10%. This needs calibrated probabilities. If capacity is fixed, take the top k instead.
 
 *Read more:* [Preparing the columns](08-preparing-the-columns.md)
+</details>
+
+<details><summary>How do you test a forecast fairly?</summary>
+
+Never with a random split, because that lets the model see the future. Walk forward: train on the past, predict the next stretch, move on, repeat. Always compare with a simple rule such as the same day last week.
+
+*Read more:* [Forecasting](11-time-series-forecasting.md)
+</details>
+
+<details><summary>Customers who use a feature stay longer. Does the feature cause it?</summary>
+
+Not necessarily. Loyal customers may be the ones who find the feature. Test it with a random experiment. If that's impossible, compare similar customers, or a group that got it later, and say which assumptions you make.
+
+*Read more:* [Cause and effect](12-cause-and-effect.md)
+</details>
+
+<details><summary>What is the difference between exploring and exploiting?</summary>
+
+Exploiting takes the best option known so far. Exploring tries others to learn more. Only exploiting gets stuck with the first decent choice, and only exploring never uses what it learned. So explore a lot at first, then less, and only where a mistake is harmless.
+
+*Read more:* [Reinforcement learning](13-reinforcement-learning.md)
 </details>
 
 ## Scenarios

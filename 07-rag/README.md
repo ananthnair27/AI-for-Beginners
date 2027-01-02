@@ -14,6 +14,7 @@ You know [the basic idea](../06-using-llms/03-rag.md): find the right passages, 
 6. [Running and fixing RAG](06-running-and-fixing-rag.md): what goes wrong, and what to do first
 7. [Knowledge graphs](07-knowledge-graphs.md): facts as connections, when they help, and when they are overkill
 8. [Building a knowledge graph](08-building-a-knowledge-graph.md): seven steps, and the usual tools
+9. [Agentic RAG in depth](09-agentic-rag-in-depth.md): five decisions, how to build it, and when it is worth it
 
 ## Is RAG still needed, now that models read so much?
 

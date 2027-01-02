@@ -14,6 +14,8 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Evaluation** | Chooses the metric and the threshold | Runs the same evaluation on each candidate, and keeps the results |
 | **Serving** | Writes the prediction function and its input checks | Deploys it behind an address, with scaling and a way back |
 | **Drift** | Decides which change matters | Calculates it daily and raises the alarm |
+| **Recommendations** | Defines what a good suggestion is, and filters what nobody should see | Serves candidates and features in a few milliseconds, and logs what was shown |
+| **Forecasts** | Compares with "same as last week" first | Runs them on time, and stores each forecast to compare it later |
 
 ## How it fits together
 

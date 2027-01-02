@@ -44,6 +44,7 @@ The model is only one part of the bill:
 | **Output tokens** | Hidden *thinking* tokens from reasoning models usually count as output |
 | **Tools** | Web searches, paid APIs, sandbox time |
 | **Search and storage** | Vector databases billed by the hour |
+| **Guardrails** | Each check with a model is another call, with its own rules and input. For agents, at every step |
 | **Evaluation** | LLM judges also cost money |
 | **Failures and retries** | You pay for those too |
 | **People** | Reviewing, correcting, maintaining |
@@ -57,6 +58,21 @@ cost per successful task = total cost ÷ tasks that really succeeded
 Model A costs $0.05 a try and succeeds 50% of the time: **$0.10** per success. Model B costs $0.08 and succeeds 95% of the time: about **$0.084**. The "expensive" one is cheaper, before you even count the trouble caused by failures.
 
 Then compare with the value. An agent that costs $2 and saves an hour is cheap. One that costs $0.02 and saves nothing isn't.
+
+### The calls that protect you
+
+A bot answers 1,000 messages for $21.60. Around each answer stand four checks: attack, topic, harm, and "is this backed by the documents?". From [examples/37_guardrail_cost.py](../examples/37_guardrail_cost.py), with invented prices:
+
+| The checks | Per 1,000 messages | On top of the answer |
+| --- | --- | --- |
+| The same large model, reading everything and explaining itself | $46.20 | **214%** |
+| A small model | $3.85 | 18% |
+| It also reads only what it needs, and says one word | $1.62 | 8% |
+| A guard model takes over the three simple checks | $1.25 | 6% |
+
+So carelessly built checks cost *twice as much as the answers*. And an agent with 12 steps and two checks at each makes 24 extra calls per task.
+
+Give guardrail calls their own label in your traces, count them in the limit per task, and never switch them off to save money when the budget runs out. Stop the answer instead. [What guardrails cost](../11-guardrails-and-security/09-what-guardrails-cost.md) has the prices of cloud services, and seven ways to pay less.
 
 ## Making a budget
 

@@ -1,6 +1,6 @@
 # Labs
 
-Small, real setups to go with [section 14](../14-mlops-and-the-ai-platform/README.md) and the protocols in [section 8](../08-agentic-ai/README.md). Unlike the [examples](../README.md#run-the-examples), they need packages or Docker. None of them needs an API key.
+Small, real setups to go with [section 14](../14-mlops-and-the-ai-platform/README.md) and the agents in [section 8](../08-agentic-ai/README.md). Unlike the [examples](../README.md#run-the-examples), they need packages or Docker. None of them needs an API key.
 
 Use a fresh virtual environment for each Python lab:
 
@@ -86,9 +86,21 @@ python a2a_travel.py    # a hotel's agent and a traveler's agent
 
 Explained in [MCP in depth](../08-agentic-ai/14-mcp-in-depth.md) and [A2A in depth](../08-agentic-ai/15-a2a-in-depth.md).
 
+## A deep agent
+
+No key: a script plays the model. It plans, sends a helper, is refused at a protected file, writes a report, and waits for a person before it publishes.
+
+```bash
+cd labs/deep-agent
+pip install "deepagents==0.7.58"
+python research.py
+```
+
+Explained in [Deep agents](../08-agentic-ai/20-deep-agents.md).
+
 ## Tested with
 
-January 2027: Prometheus 3.17, Jaeger 2.23, OpenTelemetry Collector 0.167, Grafana 13.4, MLflow 3.19, kfp 2.18, NeMo Guardrails 0.25, LiteLLM 1.116, MCP SDK 2.4.1 (protocol 2026-07-28), A2A SDK 1.4.1 (protocol 1.0).
+January 2027: Prometheus 3.17, Jaeger 2.23, OpenTelemetry Collector 0.167, Grafana 13.4, MLflow 3.19, kfp 2.18, NeMo Guardrails 0.25, LiteLLM 1.116, MCP SDK 2.4.1 (protocol 2026-07-28), A2A SDK 1.4.1 (protocol 1.0), Deep Agents 0.7.58.
 
 ---
 

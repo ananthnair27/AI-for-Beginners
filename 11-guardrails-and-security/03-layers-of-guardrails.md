@@ -111,6 +111,8 @@ graph LR
 - **Streaming is a problem:** once a word is shown, you can't take it back. Check in small pieces before showing them, or hold back the whole answer when the risk is high.
 - Skip slow checks where there's nothing at stake.
 
+Every check with a model costs money as well as time: [What guardrails cost](09-what-guardrails-cost.md).
+
 ## Key points
 
 - Mix different kinds of check. Similar ones fail together.

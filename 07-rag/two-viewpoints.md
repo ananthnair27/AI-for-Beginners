@@ -15,6 +15,7 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Freshness** | Says how old is too old | Measures the time from a change to a new answer |
 | **Empty results** | Says "I don't know" | Raises an alarm when empty results suddenly rise |
 | **Knowledge graph** | Chooses types and relations, extracts, merges, checks a sample | Runs the graph store, updates it when documents change, and enforces rights per fact |
+| **Agentic RAG** | Writes the tool's description, grades passages, sets the limit of searches | Watches searches per question, and keeps rights inside the search tool |
 
 ## How it fits together
 

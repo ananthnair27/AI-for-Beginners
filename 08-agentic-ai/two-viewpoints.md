@@ -20,6 +20,8 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Screens (A2UI, AG-UI)** | Builds the catalog of parts, and checks what comes back | Keeps long connections open through the balancer |
 | **Load** | Keeps the start of the prompt stable, and steps repeatable | Scales by the age of waiting tasks, and limits calls to each tool |
 | **Agent identity** | Asks for the smallest permission, for a short time | Runs the login service, and replaces tokens |
+| **Deep agents** | Writes the plan's rules, the helpers' jobs, and what "finished" means | Provides the sandbox, storage for files, resuming, and one budget for all helpers |
+| **Voice agents** | Keeps answers short, and handles interruptions | Measures the time to the first sound, and runs all parts in one region |
 
 ## How it fits together
 

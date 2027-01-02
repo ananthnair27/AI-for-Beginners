@@ -85,6 +85,13 @@ Entity resolution: deciding which names mean the same thing. Too little, and pat
 *Read more:* [Building a knowledge graph](08-building-a-knowledge-graph.md)
 </details>
 
+<details><summary>What does agentic RAG decide that basic RAG doesn't?</summary>
+
+Whether to search at all, where, with which words, whether the results are useful, and whether they're enough. That helps when one search depends on the last. It costs more tokens and time, and a fixed pipeline with a good reranker is often better at picking passages.
+
+*Read more:* [Agentic RAG in depth](09-agentic-rag-in-depth.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Users say the assistant gives wrong answers. How do you debug it?</summary>
@@ -113,6 +120,13 @@ Measure each step first. Then, depending on what's slow: stream the answer, pass
 Ask for 30 real questions, and test ordinary RAG on them. Help center questions are usually answered by one page, so a graph adds cost and may be worse. Offer better search, and filters by product. If many failures need facts joined from several places, try a small graph on those.
 
 *Read more:* [Knowledge graphs](07-knowledge-graphs.md)
+</details>
+
+<details><summary>Your agentic RAG gives a well-sourced answer about a project that doesn't exist. What happened?</summary>
+
+Search always returns the closest passage, here one about another project. Nobody checked that it was about the same thing, and every later step was built on it. Grade each passage, allow an empty result, and add questions without an answer to the test set.
+
+*Read more:* [Agentic RAG in depth](09-agentic-rag-in-depth.md)
 </details>
 
 ---

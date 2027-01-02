@@ -54,6 +54,10 @@ How machines learn from examples, and how to measure them.
 - [Trees, forests and boosting](02-machine-learning/07-trees-and-boosting.md): the workhorses for data in tables
 - [Preparing the columns](02-machine-learning/08-preparing-the-columns.md): feature engineering, rare events, and the peeking trap
 - [A project, start to finish](02-machine-learning/09-a-project-start-to-finish.md): from a wish to the third month
+- [Recommender systems](02-machine-learning/10-recommender-systems.md): finding, ranking, and the loop they create
+- [Forecasting: time series](02-machine-learning/11-time-series-forecasting.md): simple rules first, and testing without peeking
+- [Cause and effect](02-machine-learning/12-cause-and-effect.md): experiments, and what to do without one
+- [Reinforcement learning](02-machine-learning/13-reinforcement-learning.md): trying, rewards, and a robot by the cliff
 
 ### [3. Data engineering](03-data-engineering/README.md)
 Where good data comes from, and why AI depends on it.
@@ -91,6 +95,8 @@ How a language model works, step by step.
 - [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md): real examples, and where it goes wrong
 - [The numbers behind an LLM](05-generative-ai-and-llms/08-the-numbers-behind-an-llm.md): size, memory and speed by multiplication
 - [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md): what has changed since 2017
+- [Reinforcement learning for LLMs](05-generative-ai-and-llms/10-reinforcement-learning-for-llms.md): graders, GRPO, and how models cheat
+- [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md): recognition, voices, and word error rate
 
 ### [6. Using LLMs](06-using-llms/README.md)
 Getting reliable work out of a model.
@@ -119,6 +125,7 @@ Answering from your own documents, and measuring how well.
 - [Running and fixing RAG](07-rag/06-running-and-fixing-rag.md): what to do when answers are wrong
 - [Knowledge graphs](07-rag/07-knowledge-graphs.md): facts as connections, when they help, and when they are overkill
 - [Building a knowledge graph](07-rag/08-building-a-knowledge-graph.md): seven steps, and the usual tools
+- [Agentic RAG in depth](07-rag/09-agentic-rag-in-depth.md): five decisions, how to build it, and when it is worth it
 
 ### [8. Agentic AI](08-agentic-ai/README.md)
 From answering to doing.
@@ -141,6 +148,8 @@ From answering to doing.
 - [Load balancing and scaling agents](08-agentic-ai/17-load-balancing-and-scaling-agents.md): where each step should run, and surviving crashes
 - [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md): who is acting, for whom, and what it may spend
 - [Agent workflows as graphs](08-agentic-ai/19-agent-workflows-as-graphs.md): when a graph helps, and when it is overkill
+- [Deep agents](08-agentic-ai/20-deep-agents.md): a plan, files and helpers for long tasks, and one to build
+- [Voice agents](08-agentic-ai/21-voice-agents.md): fast answers, interruptions, and writing for the ear
 
 ### [9. Evaluating AI systems](09-evaluation/README.md)
 Knowing whether it works, instead of hoping.
@@ -171,6 +180,7 @@ How AI systems are attacked, and how to keep them safe and on task.
 - [Guardrails for agents](11-guardrails-and-security/06-guardrails-for-agents.md): tools, permissions, memory and MCP
 - [Red teaming](11-guardrails-and-security/07-red-teaming.md): attacking your own system
 - [Tools and measuring](11-guardrails-and-security/08-tools-and-measuring.md)
+- [What guardrails cost](11-guardrails-and-security/09-what-guardrails-cost.md): every check is a model call, and how to pay less
 
 ### [12. SRE for AI](12-sre-for-ai/README.md)
 Keeping AI dependable, when "up" doesn't mean "right".
@@ -186,6 +196,7 @@ Keeping AI dependable, when "up" doesn't mean "right".
 Fairness, privacy, rules and human control.
 - [Fairness, privacy and trust](13-responsible-ai/01-fairness-privacy-and-trust.md)
 - [Rules and oversight](13-responsible-ai/02-rules-and-oversight.md)
+- [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md): noise, federated learning, and the rest of the toolbox
 
 ### [14. MLOps and the AI platform](14-mlops-and-the-ai-platform/README.md)
 The machinery behind AI: training, serving, gateways and observability.
@@ -278,8 +289,15 @@ python examples/01_rules_vs_learning.py
 | [28_agent_load_balancing.py](examples/28_agent_load_balancing.py) | Which server should take an agent's next step? | [Load balancing and scaling agents](08-agentic-ai/17-load-balancing-and-scaling-agents.md) |
 | [29_knowledge_graph.py](examples/29_knowledge_graph.py) | Building a small graph, merging names, and following a path | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
 | [30_agent_graph.py](examples/30_agent_graph.py) | A workflow that pauses for a person and continues later | [Agent workflows as graphs](08-agentic-ai/19-agent-workflows-as-graphs.md) |
+| [31_recommender.py](examples/31_recommender.py) | Learning hidden tastes from ratings | [Recommender systems](02-machine-learning/10-recommender-systems.md) |
+| [32_forecasting.py](examples/32_forecasting.py) | Simple forecasts, tested by walking forward | [Forecasting: time series](02-machine-learning/11-time-series-forecasting.md) |
+| [33_causal_inference.py](examples/33_causal_inference.py) | Why a good program can look harmful | [Cause and effect](02-machine-learning/12-cause-and-effect.md) |
+| [34_reinforcement_learning.py](examples/34_reinforcement_learning.py) | A robot learns to avoid a cliff | [Reinforcement learning](02-machine-learning/13-reinforcement-learning.md) |
+| [35_privacy.py](examples/35_privacy.py) | Hiding one person in noise, and three hospitals learning together | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) |
+| [36_agentic_rag.py](examples/36_agentic_rag.py) | Three searches that depend on each other, and a check that prevents a confident mistake | [Agentic RAG in depth](07-rag/09-agentic-rag-in-depth.md) |
+| [37_guardrail_cost.py](examples/37_guardrail_cost.py) | What four checks add to the bill, and four ways to lower it | [What guardrails cost](11-guardrails-and-security/09-what-guardrails-cost.md) |
 
-The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, and agents that talk over MCP and A2A. They don't need an API key either.
+The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, and a deep agent. They don't need an API key either.
 
 ## Reference
 

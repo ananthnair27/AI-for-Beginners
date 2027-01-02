@@ -185,6 +185,8 @@ spec:
 
 Each section of this repository has a page like this. Start with [the two viewpoints](../TWO-VIEWPOINTS.md).
 
+A harness made for very long tasks is often called a [deep agent](20-deep-agents.md).
+
 ## Build or take?
 
 | Take a ready-made harness | Build your own |

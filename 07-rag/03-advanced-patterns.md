@@ -30,6 +30,8 @@ Research assistants that read dozens of sources and write a report, often called
 
 Set a limit on the number of searches. And fix your basic search first, because an agent using a poor search tool just fails more slowly.
 
+How to build it, what it costs, and when it makes things worse: [Agentic RAG in depth](09-agentic-rag-in-depth.md).
+
 ## Corrective RAG
 
 Add a check after retrieval: *do these passages actually help?* If not, rewrite the question, try another source, or admit that you don't know. It's a small addition with a big effect on trust.

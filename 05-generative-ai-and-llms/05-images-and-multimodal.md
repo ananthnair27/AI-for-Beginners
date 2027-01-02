@@ -49,6 +49,8 @@ The trick is to turn everything into tokens. An image is cut into small squares,
 
 Not every image generator uses diffusion. Some models generate images as a sequence of tokens, much as an LLM writes text, and some combine the two.
 
+For sound, see [Speech: how machines listen and talk](11-speech.md).
+
 ## Worth being careful about
 
 - **Reading mistakes.** Vision models can misread small text, count wrongly, or mix up left and right. Check numbers taken from a chart.

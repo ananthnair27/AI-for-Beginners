@@ -64,6 +64,12 @@ A short list on purpose. Each one is worth the time.
 - [Agent Skills](https://agentskills.io/home): the open format for skills.
 - [When to use graphs in RAG](https://arxiv.org/html/2506.05690v3): a careful comparison, with costs.
 
+## Deep agents and agentic RAG
+
+- [Deep Agents documentation](https://docs.langchain.com/oss/python/deepagents/overview) and [the article that made the term popular](https://www.langchain.com/blog/deep-agents).
+- [How Anthropic built its research system](https://www.anthropic.com/engineering/multi-agent-research-system): helpers, mistakes, and costs.
+- [Is agentic RAG worth it?](https://aclanthology.org/2026.acl-industry.5.pdf): a careful comparison.
+
 ## Data protection at vendors
 
 - [OpenAI: your data](https://developers.openai.com/api/docs/guides/your-data), [Anthropic: data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention), [Microsoft Foundry: data and privacy](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy) and [Amazon Bedrock: data protection](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html): read the page itself before you decide, since these rules change.

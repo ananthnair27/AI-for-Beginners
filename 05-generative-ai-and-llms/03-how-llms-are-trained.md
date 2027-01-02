@@ -76,6 +76,8 @@ graph LR
     G --> H["Reinforcement learning on checkable problems"] --> I["Reasoning model"]
 ```
 
+[Reinforcement learning for LLMs](10-reinforcement-learning-for-llms.md) explains the grading, step by step.
+
 ## Open and closed
 
 | Kind | What you get | Trade-off |

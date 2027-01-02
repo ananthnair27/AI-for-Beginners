@@ -91,4 +91,4 @@ A small **router** sends each token to a few experts.
 
 ---
 
-**Next:** [section 6. Using LLMs](../06-using-llms/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Reinforcement learning for LLMs](10-reinforcement-learning-for-llms.md) · [Section overview](README.md) · [Home](../README.md)
