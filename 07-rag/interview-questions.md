@@ -22,7 +22,7 @@ Too small loses the context, and too large buries the answer and adds cost. Star
 
 <details><summary>What is hybrid search, and why use it?</summary>
 
-Keyword search and meaning search together, often merged with reciprocal rank fusion. Keywords catch exact codes and names. Meaning catches different wording. Each covers the other's blind spot.
+Keyword search and semantic search together, often merged with reciprocal rank fusion. Keywords catch exact codes and names. Semantic search catches different wording. Each covers the other's blind spot.
 
 *Read more:* [Finding the right passages](02-finding-the-right-passages.md)
 </details>
@@ -53,6 +53,20 @@ Each model learns its own map. The same place on two maps means something differ
 A semantic layer defines what numbers in tables mean, and answers with exact calculations. Semantic search finds texts with a similar meaning, and answers with the nearest passages. "Revenue in May" needs the first, and "what is our refund policy" needs the second. A router can send each question to the right one.
 
 *Read more:* [Semantic search](12-semantic-search.md)
+</details>
+
+<details><summary>How does an embedding model know which meaning of "bank" is meant?</summary>
+
+Each token starts with the same vector everywhere. Then attention lets it take over something from the words around it, layer by layer, so the bank by the river moves away from the bank with the loan. At the end, all tokens are pooled into one vector. A single word without a sentence has no neighbors, and so stays vague.
+
+*Read more:* [How embeddings capture meaning and context](14-how-embeddings-capture-meaning.md)
+</details>
+
+<details><summary>A user asks "And for interns?" Why does your RAG find nothing, and what do you do?</summary>
+
+The search sees only these three words. Let a small model rewrite the message into a complete question, with the last few turns as context, and without changing codes or adding facts. Log the rewritten version, and search with the original too, in case the rewrite is wrong.
+
+*Read more:* [Understanding the question](17-understanding-the-question.md)
 </details>
 
 ## Going deeper
@@ -141,6 +155,27 @@ Every model has its own scale. With one model, 0.5 is a strong match, and with a
 *Read more:* [Gotchas in embeddings and RAG](13-embedding-and-rag-gotchas.md)
 </details>
 
+<details><summary>Explain BM25 and why it is still used.</summary>
+
+For each word of the question, it multiplies how rare the word is by how often it appears in the passage, with less and less gain for repeats, and a correction for long passages. It's quick, needs no model, and is strong on names and codes. It doesn't know other words for the same thing, so it's combined with semantic search.
+
+*Read more:* [Ranking in depth: keyword, semantic, hybrid, reranking](16-ranking-in-depth.md)
+</details>
+
+<details><summary>When does a reranker not help?</summary>
+
+When the right passage isn't among the candidates, because it only sorts what the search found. Also when the first place is already right, when there's no time for it, or when it was trained on very different text. So first measure whether the right passage is in the top 50.
+
+*Read more:* [Ranking in depth: keyword, semantic, hybrid, reranking](16-ranking-in-depth.md)
+</details>
+
+<details><summary>How would you find the best way to split your documents?</summary>
+
+Collect 50 questions, and mark the sentence that answers each. Try a few sizes, and splitting at headings with the title in front. Compare how often that sentence reaches the model, with the same number of words each time, since large chunks win unfairly otherwise. Then read the worst ten chunks.
+
+*Read more:* [Chunking in depth](15-chunking-in-depth.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Users say the assistant gives wrong answers. How do you debug it?</summary>
@@ -183,6 +218,20 @@ Search always returns the closest passage, here one about another project. Nobod
 At what silently changed: the embedding model or its version in the question path, its instruction, the number of dimensions, text cleaning, or an index that is only half rebuilt. Count passages by model in the index. Embed one known passage again and compare it with the stored vector: it should be nearly identical. Then run the fixed test questions, and roll back to the release that passes.
 
 *Read more:* [Gotchas in embeddings and RAG](13-embedding-and-rag-gotchas.md)
+</details>
+
+<details><summary>Two retrieved documents contradict each other. What should the system do?</summary>
+
+Best of all, never let it happen: one valid version, filtered by date. If it does, each passage carries its source and date in the prompt, and the instructions say to name the contradiction and prefer the newer one. Test it with planted contradictions, and report them to the owners of the documents, because that's where the fault is.
+
+*Read more:* [From passages to an answer](18-from-passages-to-an-answer.md)
+</details>
+
+<details><summary>How do you stop invented citations and figures?</summary>
+
+With code first: the cited source must be among the passages, the quote must occur in it, and every number in the sentence must be there too. Then a small model can check whether each statement is supported. If a check fails, try once more, and then say honestly that it couldn't be confirmed.
+
+*Read more:* [From passages to an answer](18-from-passages-to-an-answer.md)
 </details>
 
 ---

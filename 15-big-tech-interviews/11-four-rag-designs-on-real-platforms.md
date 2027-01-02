@@ -38,7 +38,7 @@ graph TD
     R -->|"large"| H["HNSW on its own partition"]
     DB --> E
     DB --> H
-    E --> F["Merge with word search, rerank"]
+    E --> F["Merge with keyword search, rerank"]
     H --> F
     F --> L["Small model answers, with links"]
 ```
@@ -200,7 +200,7 @@ graph TD
 | | OpenSearch | Aurora with pgvector | S3 Vectors |
 | --- | --- | --- | --- |
 | **Typical time** | 31 ms | 32 ms | 82 to 294 ms |
-| **Word search too** | Yes | Yes | [No](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-bedrock-kb.html) |
+| **Keyword search too** | Yes | Yes | [No](https://docs.aws.amazon.com/AmazonS3/latest/userguide/s3-vectors-bedrock-kb.html) |
 | **Good for** | Active cases | If the data is in PostgreSQL anyway | Archives |
 
 - **Case numbers need exact words,** so active cases go to OpenSearch. In the archive, people look for *similar* cases, and meaning is enough.

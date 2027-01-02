@@ -7,7 +7,7 @@ You know [the basic idea](../06-using-llms/03-rag.md): find the right passages, 
 ## Lessons
 
 1. [Preparing documents](01-preparing-documents.md): parsing, chunking, embedding, indexing
-2. [Finding the right passages](02-finding-the-right-passages.md): keyword, meaning, hybrid, reranking
+2. [Finding the right passages](02-finding-the-right-passages.md): keyword, semantic, hybrid, reranking
 3. [Advanced patterns](03-advanced-patterns.md): agentic RAG, graphs, images, long context
 4. [RAG metrics](04-rag-metrics.md): measuring each half separately
 5. [Ragas, hands on](05-ragas-hands-on.md): scoring your system with a popular library
@@ -19,6 +19,27 @@ You know [the basic idea](../06-using-llms/03-rag.md): find the right passages, 
 11. [Keeping the index fresh](11-keeping-the-index-fresh.md): what to embed again, how often, and how to change the model
 12. [Semantic search](12-semantic-search.md): how it works, and why questions and passages need the same embedding model
 13. [Gotchas in embeddings and RAG](13-embedding-and-rag-gotchas.md): mistakes that raise no error, with measurements and tests
+14. [How embeddings capture meaning and context](14-how-embeddings-capture-meaning.md): how the same word gets another vector in another sentence
+15. [Chunking in depth](15-chunking-in-depth.md): eight ways to split, measurements, and what suits which document
+16. [Ranking in depth: keyword, semantic, hybrid, reranking](16-ranking-in-depth.md): BM25, fusion and rerankers, with numbers
+17. [Understanding the question](17-understanding-the-question.md): follow-ups, filters, routing, and when rewriting hurts
+18. [From passages to an answer](18-from-passages-to-an-answer.md): choosing, arranging, instructing and checking
+19. [A RAG system from start to finish](19-rag-from-start-to-finish.md): one question through every step, with code that runs
+
+### Which one do I need?
+
+The lessons are numbered in the order they were written. You can also go by subject:
+
+| Subject | Start | Go deeper |
+| --- | --- | --- |
+| **The whole system** | [Basics](../06-using-llms/03-rag.md) | [From start to finish](19-rag-from-start-to-finish.md) |
+| **Documents** | [Preparing documents](01-preparing-documents.md) | [Chunking in depth](15-chunking-in-depth.md), [Keeping the index fresh](11-keeping-the-index-fresh.md) |
+| **Embeddings** | [Semantic search](12-semantic-search.md) | [How they capture meaning](14-how-embeddings-capture-meaning.md), [Gotchas](13-embedding-and-rag-gotchas.md) |
+| **Finding** | [Finding the right passages](02-finding-the-right-passages.md) | [Ranking in depth](16-ranking-in-depth.md), [pgvector](10-rag-with-pgvector.md) |
+| **The question** | [Understanding the question](17-understanding-the-question.md) | [Agentic RAG](09-agentic-rag-in-depth.md) |
+| **The answer** | [From passages to an answer](18-from-passages-to-an-answer.md) | [Running and fixing RAG](06-running-and-fixing-rag.md) |
+| **Measuring** | [RAG metrics](04-rag-metrics.md) | [Ragas](05-ragas-hands-on.md) |
+| **Connections** | [Advanced patterns](03-advanced-patterns.md) | [Knowledge graphs](07-knowledge-graphs.md), [Building one](08-building-a-knowledge-graph.md) |
 
 ## Is RAG still needed, now that models read so much?
 
@@ -31,9 +52,9 @@ Yes, though the bar has moved. Many models now accept around a million tokens, s
 Faithfulness, or correctness of the answer. Retrieval metrics such as recall would look fine.
 </details>
 
-<details><summary>Why combine keyword and meaning search?</summary>
+<details><summary>Why combine keyword and semantic search?</summary>
 
-They fail on different questions. Keyword search finds exact codes and names. Meaning search finds the same idea in different words.
+They fail on different questions. Keyword search finds exact codes and names. Semantic search finds the same idea in different words.
 </details>
 
 <details><summary>Can an answer be perfectly faithful and still wrong?</summary>

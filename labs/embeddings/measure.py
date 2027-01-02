@@ -49,7 +49,7 @@ def load():
 
 
 def by_words(questions, passages):
-    """Scores of ordinary word search (BM25)."""
+    """Scores of ordinary keyword search (BM25)."""
     texts = [Counter(re.findall(r"[a-z0-9]+", p.lower())) for p in passages]
     has, usual = Counter(w for t in texts for w in t), sum(sum(t.values()) for t in texts) / len(texts)
 
@@ -128,9 +128,9 @@ if __name__ == "__main__":
     messy = [f'<p class="text-body mb-4"><span>{a}</span></p>' for a in answers]
     print(f"  clean  {found(Q['minilm'], A['minilm'])}\n  markup {found(Q['minilm'], embed('minilm', messy))}")
 
-    print("\n8. Words, meaning, and both (reciprocal rank fusion)")
+    print("\n8. Keyword, semantic, and both (reciprocal rank fusion)")
     words, meaning = by_words(questions, answers), Q["minilm"] @ A["minilm"].T
-    print(f"  words             {rate(words)}\n  meaning           {rate(meaning)}")
+    print(f"  keyword           {rate(words)}\n  semantic          {rate(meaning)}")
     for weight in (1, 0.2):
         both = weight / (60 + places(words)) + 1 / (60 + places(meaning))
-        print(f"  both, words x {weight:<3} {rate(both)}")
+        print(f"  both, keyword x {weight:<3} {rate(both)}")

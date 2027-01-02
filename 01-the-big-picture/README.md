@@ -15,6 +15,7 @@ What the words mean, and how they fit inside each other. Start here even if you 
 7. [Is AI the right tool?](07-is-ai-the-right-tool.md): seven questions, and a calculation
 8. [A short history of AI](08-a-short-history.md): five waves, and what each left behind
 9. [From software to a team of agents](09-from-software-to-agent-teams.md): one picture, five stages, and AI agents against agentic AI
+10. [The AI stack, layer by layer](10-the-ai-stack.md): nine layers, like the OSI model for networks, and how to find a fault with them
 
 ## One example, five times
 

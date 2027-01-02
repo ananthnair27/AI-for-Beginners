@@ -10,7 +10,15 @@ It only works if **you both use the same map.** With another map, C7 is a real p
 
 **Where the analogy breaks:** a city map has two directions. These maps have hundreds, and nobody can read them by eye.
 
-## What it can do that word search can't
+(Some people say "meaning search" or "vector search". It's the same thing. **Semantic search** is the usual term, and its counterpart is **keyword search**, which compares exact words.)
+
+## How a word gets its meaning
+
+The model doesn't look words up in a dictionary. It reads the whole passage, and each word takes over something from its neighbors. So "bank" gets one vector beside "river", and another one beside "loan". In a real model, two river banks score 0.86 with each other, and a muddy bank and a bank with an account only 0.69. Then all words of the passage become one point.
+
+That's why "I want my money back" lands near "refund", and why a single word without a sentence is a poor question. [How embeddings capture meaning and context](14-how-embeddings-capture-meaning.md) shows each step.
+
+## What it can do that keyword search can't
 
 | Question | The right passage | Words in common |
 | --- | --- | --- |
@@ -137,7 +145,7 @@ Yes, one: when the *maker* builds several models for one shared map. [Voyage 4](
 
 ## Where it's weak
 
-- **Codes, names, numbers.** Add word search: [hybrid search](02-finding-the-right-passages.md).
+- **Codes, names, numbers.** Add keyword search: [hybrid search](02-finding-the-right-passages.md).
 - **"Not", and who did what to whom.** [Shown here](../05-generative-ai-and-llms/07-semantic-similarity.md#where-it-goes-wrong).
 - **Dates and permissions.** Use filters.
 - **Counting and adding up.** "How many orders in May?" belongs to the [semantic layer](../03-data-engineering/14-semantic-layer.md).

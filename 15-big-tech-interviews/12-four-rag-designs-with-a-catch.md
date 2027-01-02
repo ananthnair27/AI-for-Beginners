@@ -189,7 +189,7 @@ graph TD
     B --> P1["Part 1: 1-bit vectors in memory"]
     B --> P2["Part 2"]
     B --> P3["Part 20"]
-    B --> K["Word search, also in parts"]
+    B --> K["Keyword search, also in parts"]
     P1 --> M["Merge: best 1,000"]
     P2 --> M
     P3 --> M

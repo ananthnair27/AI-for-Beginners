@@ -41,6 +41,13 @@ It pursues a goal by choosing actions, using tools, looking at the results, and 
 *Read more:* [What is agentic AI?](05-what-is-agentic-ai.md)
 </details>
 
+<details><summary>Describe the layers of an AI product.</summary>
+
+From the bottom: energy, chips, the platform with its clusters, the software that serves models, the models, a gateway, the context with prompts, RAG, memory and tools, the agents, and the product. Data, security, evaluation and governance run through all of them. There's no official standard as with OSI, so say that it's one useful picture. Its best use is finding faults layer by layer, and the context is to blame more often than the model.
+
+*Read more:* [The AI stack, layer by layer](10-the-ai-stack.md)
+</details>
+
 ## Going deeper
 
 <details><summary>When would you choose classic machine learning over deep learning?</summary>

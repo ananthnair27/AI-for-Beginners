@@ -63,7 +63,7 @@ Question: "How long is the battery life of the Aero 5 headphones?"
 | **Aero 5 headphones, battery:** It lasts for up to 30 hours, and charges in 90 minutes. | 0.68 |
 | **Aero 3 headphones, battery:** It lasts for up to 22 hours, and charges in 90 minutes. | 0.66 |
 
-Put the title and section in front of each passage before you embed it. But look at the last line: the *wrong product* is only 0.02 behind. For product names, versions and years, add a **filter** or word search.
+Put the title and section in front of each passage before you embed it. But look at the last line: the *wrong product* is only 0.02 behind. For product names, versions and years, add a **filter** or keyword search.
 
 ### 6. A limit copied from somewhere else
 
@@ -89,7 +89,7 @@ Menus, cookie notices and markup get embedded as well. Simply wrapping each of o
 
 `XJ-4410` and `XJ-4401` are nearly the same to an embedding, and two different parts to a mechanic. Use [hybrid search](02-finding-the-right-passages.md).
 
-But measure that too. In our test, simple word search alone found 38% in the first five, and mixing it in equally would have made the 61% *worse* (49%). With a fifth of the weight, it was 59%. Word search earns its place where people type codes and names. If it's much weaker on your questions, give it less weight.
+But measure that too. In our test, simple keyword search alone found 38% in the first five, and mixing it in equally would have made the 61% *worse* (49%). With a fifth of the weight, it was 59%. Keyword search earns its place where people type codes and names. If it's much weaker on your questions, give it less weight.
 
 ### 10. The filter that comes too late
 
@@ -121,7 +121,7 @@ First the nearest 40, and *then* only this customer's documents: often nothing i
 | **Two questions in one** | Search for each |
 | **Old and new version both found** | Mark versions, and filter |
 | **Opposites look alike:** allowed and not allowed | A [reranker](02-finding-the-right-passages.md), and let the LLM read the text |
-| **Questions that need two documents together** | The number of dimensions [limits which combinations](https://arxiv.org/html/2508.21038v2) one vector per text can find. Combine with word search, or [search in steps](09-agentic-rag-in-depth.md) |
+| **Questions that need two documents together** | The number of dimensions [limits which combinations](https://arxiv.org/html/2508.21038v2) one vector per text can find. Combine with keyword search, or [search in steps](09-agentic-rag-in-depth.md) |
 
 ### Answering
 
@@ -155,7 +155,7 @@ graph TD
     D -->|"yes, but the index doesn't"| D1["Index settings, or filter too late"]
     D -->|"no"| E{"Read the passage as it was embedded: is the answer in it?"}
     E -->|"no"| E1["Cut off, badly split, or dirty"]
-    E -->|"yes"| F["Blurred or missing context: smaller passages, titles, word search"]
+    E -->|"yes"| F["Blurred or missing context: smaller passages, titles, keyword search"]
 ```
 
 And if the right passage *is* found, the problem is in [the prompt or the model](06-running-and-fixing-rag.md).
@@ -179,4 +179,4 @@ Run them on every release:
 
 ---
 
-**Next:** [section 8. Agentic AI](../08-agentic-ai/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [How embeddings capture meaning and context](14-how-embeddings-capture-meaning.md) · [Section overview](README.md) · [Home](../README.md)

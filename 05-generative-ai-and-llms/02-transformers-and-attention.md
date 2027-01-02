@@ -96,6 +96,8 @@ Nearly all of today's chat models are decoder only.
 
 Some large models split the feedforward part into many "experts" and use only a few per token. Like a hospital, there are many specialists, but each patient sees only one or two. The model can hold a lot of knowledge while doing far less work per token.
 
+What attention does to one word in a real model, measured: [How embeddings capture meaning and context](../07-rag/14-how-embeddings-capture-meaning.md).
+
 ## Key points
 
 - Attention updates a word's meaning using its context.

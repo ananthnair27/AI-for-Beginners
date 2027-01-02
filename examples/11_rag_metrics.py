@@ -1,4 +1,4 @@
-"""Scoring retrieval: keyword search, meaning search, and the two combined.
+"""Scoring retrieval: keyword search, semantic search, and the two combined.
 
 Each search returns passages in order for four questions. We know which
 passages really answer each question, so we can score the results. The
@@ -8,7 +8,7 @@ Run: python examples/11_rag_metrics.py
 """
 import math
 
-# question: (passages that answer it, keyword ranking, meaning ranking)
+# question: (passages that answer it, keyword ranking, semantic ranking)
 QUESTIONS = {
     "error code XJ-4410":        ({"a"},      ["a", "b", "c", "d", "e"], ["c", "d", "a", "e", "b"]),
     "can I get my money back":   ({"f"},      ["g", "h", "i", "f", "j"], ["f", "g", "i", "h", "j"]),
@@ -52,7 +52,7 @@ def average(metric, rankings):
 if __name__ == "__main__":
     systems = {
         "keyword": [kw for _, kw, _ in QUESTIONS.values()],
-        "meaning": [me for _, _, me in QUESTIONS.values()],
+        "semantic": [me for _, _, me in QUESTIONS.values()],
         "hybrid":  [fuse(kw, me) for _, kw, me in QUESTIONS.values()],
     }
     print(f"{'':<9}{'recall@2':>9}{'precision@2':>13}{'MRR':>7}{'nDCG@2':>8}")

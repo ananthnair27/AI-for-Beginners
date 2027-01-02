@@ -94,7 +94,7 @@ No Docker and no key. The lab brings its own small PostgreSQL, and a stand-in fo
 ```bash
 cd labs/pgvector
 pip install "pixeltable-pgserver==0.7.2" "pgvector==0.5.1" "psycopg[binary]" numpy
-python rag.py        # store, search by meaning and words, respect permissions
+python rag.py        # store, semantic and keyword search, respect permissions
 python refresh.py    # what gets embedded again, a queue, and a new embedding model
 python measure.py    # accuracy, filters, size and aging of an index
 ```
@@ -105,7 +105,7 @@ Explained in [RAG with PostgreSQL and pgvector](../07-rag/10-rag-with-pgvector.m
 
 ## Embeddings, measured
 
-No key. Three small, free models run on your computer, on this repository's own interview questions: models mixed up, an index half moved, instructions, limits, texts cut off, and word search. About 350 MB of downloads, and a few minutes.
+No key. Four small, free models run on your computer, on this repository's own interview questions: models mixed up, an index half moved, instructions, limits, texts cut off, and keyword search. About 450 MB of downloads, and a few minutes.
 
 ```bash
 cd labs/embeddings
@@ -113,12 +113,15 @@ pip install onnxruntime tokenizers numpy huggingface_hub
 hf download sentence-transformers/all-MiniLM-L6-v2 tokenizer.json onnx/model.onnx --local-dir models/minilm
 hf download Xenova/bge-small-en-v1.5 tokenizer.json onnx/model.onnx --local-dir models/bge
 hf download Xenova/multilingual-e5-small tokenizer.json onnx/model_quantized.onnx --local-dir models/e5
-python measure.py
+hf download Xenova/ms-marco-MiniLM-L-6-v2 tokenizer.json onnx/model.onnx --local-dir models/reranker
+python measure.py                  # mixed models, limits, cut off texts
+python words_in_context.py         # 'bank' beside a river, and beside money
+python splitting_and_ranking.py    # eight ways to split, then BM25, semantic, hybrid, reranking. 5 minutes or more
 ```
 
-We ran it with copies of these files from elsewhere, because our machine can't reach Hugging Face. So the download commands are untested. Your numbers will differ a little when questions are added.
+We ran it with copies of these files from elsewhere, because our machine can't reach Hugging Face. So the download commands are untested. Your numbers will differ a little, because this repository grows, and the lessons and questions are the data.
 
-Explained in [Semantic search](../07-rag/12-semantic-search.md) and [Gotchas in embeddings and RAG](../07-rag/13-embedding-and-rag-gotchas.md).
+Explained in [Semantic search](../07-rag/12-semantic-search.md), [How embeddings capture meaning](../07-rag/14-how-embeddings-capture-meaning.md), [Chunking in depth](../07-rag/15-chunking-in-depth.md), [Ranking in depth](../07-rag/16-ranking-in-depth.md) and [Gotchas in embeddings and RAG](../07-rag/13-embedding-and-rag-gotchas.md).
 
 ## A deep agent
 

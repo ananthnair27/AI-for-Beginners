@@ -70,4 +70,4 @@ You don't need a restaurant to make toast. Start low, and climb only when the st
 
 ---
 
-**Next:** [section 2. Machine learning](../02-machine-learning/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [The AI stack, layer by layer](10-the-ai-stack.md) · [Section overview](README.md) · [Home](../README.md)
