@@ -110,4 +110,6 @@ graph LR
 
 ---
 
-**That's the whole path.** Good luck. Tell us what was missing, by opening an issue. · [Interview prep](../INTERVIEW-PREP.md) · [Section overview](README.md) · [Home](../README.md)
+**That's the whole path.** Good luck. Tell us what was missing, by opening an issue.
+
+**Next:** [Four RAG designs on real platforms](11-four-rag-designs-on-real-platforms.md), for more practice · [Interview prep](../INTERVIEW-PREP.md) · [Section overview](README.md) · [Home](../README.md)

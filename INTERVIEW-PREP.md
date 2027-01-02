@@ -1,6 +1,6 @@
 # Interview prep
 
-257 questions with short model answers, grouped by section. Each set goes from basics, to deeper questions, to scenarios. The questions were written for this repository. They cover common topics and aren't taken from any company's interviews.
+265 questions with short model answers, grouped by section. Each set goes from basics, to deeper questions, to scenarios. The questions were written for this repository. They cover common topics and aren't taken from any company's interviews.
 
 ## The questions
 
@@ -12,16 +12,16 @@
 | 4. Deep learning | [14 questions](04-deep-learning/interview-questions.md) |
 | 5. Generative AI and LLMs | [22 questions](05-generative-ai-and-llms/interview-questions.md) |
 | 6. Using LLMs | [23 questions](06-using-llms/interview-questions.md) |
-| 7. RAG in depth | [17 questions](07-rag/interview-questions.md) |
+| 7. RAG in depth | [21 questions](07-rag/interview-questions.md) |
 | 8. Agentic AI | [44 questions](08-agentic-ai/interview-questions.md) |
 | 9. Evaluating AI systems | [15 questions](09-evaluation/interview-questions.md) |
 | 10. Running AI for real | [10 questions](10-production/interview-questions.md) |
 | 11. Guardrails and security | [16 questions](11-guardrails-and-security/interview-questions.md) |
-| 12. SRE for AI | [13 questions](12-sre-for-ai/interview-questions.md) |
+| 12. SRE for AI | [17 questions](12-sre-for-ai/interview-questions.md) |
 | 13. Responsible AI | [16 questions](13-responsible-ai/interview-questions.md) |
 | 14. MLOps and the AI platform | [19 questions](14-mlops-and-the-ai-platform/interview-questions.md) |
 
-**Aiming at a company like Meta or Google?** [Section 15](15-big-tech-interviews/README.md) goes further: how the interviews work, a method for system design, nine worked designs, ML coding, depth questions, and a plan for eight weeks.
+**Aiming at a company like Meta or Google?** [Section 15](15-big-tech-interviews/README.md) goes further: how the interviews work, a method for system design, seventeen worked designs, ML coding, depth questions, and a plan for eight weeks.
 
 ## Where to focus
 

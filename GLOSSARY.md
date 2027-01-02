@@ -110,6 +110,7 @@ One line per term, with a link to the lesson that explains it.
 | **Diarization** | Finding out who spoke when | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) |
 | **Differential privacy** | Adding noise so that a result says nothing about any one person | [Privacy methods: learning without looking](13-responsible-ai/03-privacy-methods.md) |
 | **Diffusion** | Creating images by removing noise step by step | [Images and multimodal models](05-generative-ai-and-llms/05-images-and-multimodal.md) |
+| **Disaster recovery (DR)** | Coming back after a region, or the data, is lost | [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md) |
 | **Distillation** | Training a small model to imitate a large one | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **DPO (direct preference optimization)** | Learning from pairs of better and worse answers, without a reward model | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
 | **Drift** | The world changing after a model was trained, so that it gets worse | [From data to a working model](02-machine-learning/03-from-data-to-model.md) |
@@ -130,6 +131,7 @@ One line per term, with a link to the lesson that explains it.
 | **Executor** | The part that carries out a plan in the right order, often plain code | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 | **Extended card** | A second agent card with more detail, for callers who have logged in | [Agent cards in depth](08-agentic-ai/28-agent-cards.md) |
 | **Fail open, fail closed** | Letting requests through, or stopping them, when a check breaks | [Layers of guardrails](11-guardrails-and-security/03-layers-of-guardrails.md) |
+| **Failover** | Switching to the spare when the main part fails | [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md) |
 | **Faithfulness** | Whether every claim in an answer is supported by its sources | [RAG metrics](07-rag/04-rag-metrics.md) |
 | **Feature** | A measurable property used as input | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
 | **Feature engineering** | Turning raw data into columns that help a model | [Preparing the columns](02-machine-learning/08-preparing-the-columns.md) |
@@ -156,9 +158,11 @@ One line per term, with a link to the lesson that explains it.
 | **Grouped-query attention (GQA)** | Several query heads share one set of keys and values, to save memory | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
 | **GRPO** | A training method that rewards answers that are better than the average of their siblings | [Reinforcement learning for LLMs](05-generative-ai-and-llms/10-reinforcement-learning-for-llms.md) |
 | **Guardrail** | A check or limit around the model: on input, output or actions | [Layers of guardrails](11-guardrails-and-security/03-layers-of-guardrails.md) |
+| **halfvec** | A pgvector column with half the precision, for a much smaller index | [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md) |
 | **Hallucination** | A confident statement that is false or unsupported | [How LLMs write answers](05-generative-ai-and-llms/04-how-llms-write-answers.md) |
 | **Handoff** | One agent passing the whole conversation to another | [Agent concepts in one place](08-agentic-ai/12-agent-concepts.md) |
 | **Harness** | Everything around the model that makes it an agent: loop, tools, rules, records | [What people mean by "harness"](08-agentic-ai/06-the-harness.md) |
+| **High availability (HA)** | Staying up when a part breaks, with copies that take over | [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md) |
 | **HNSW** | A popular index for quick vector search | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
 | **Hook** | Code that runs at a fixed moment of an agent's work, and may refuse a step | [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md) |
 | **Hugging Face** | The main place to share open models and data, and a set of free AI libraries | [Hugging Face](06-using-llms/06-hugging-face.md) |
@@ -174,6 +178,7 @@ One line per term, with a link to the lesson that explains it.
 | **Indirect prompt injection** | Hidden instructions in something the AI reads | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **Inference** | Using a trained model | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
 | **ISO/IEC 42001** | A standard for how an organization manages AI, which can be certified | [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md) |
+| **Iterative scan** | The index goes on searching until enough results pass the filter | [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md) |
 | **Jaeger** | Stores and shows traces of any software | [Jaeger and Langfuse: two ways to see a request](14-mlops-and-the-ai-platform/09-jaeger-and-langfuse.md) |
 | **Jailbreak** | Talking a model out of its safety rules | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **JWS** | JSON Web Signature, a standard for signing data. A2A uses it for agent cards | [Agent cards in depth](08-agentic-ai/28-agent-cards.md) |
@@ -236,6 +241,7 @@ One line per term, with a link to the lesson that explains it.
 | **Pass@k and pass^k** | The chance that at least one, or that all, of k attempts succeed | [LLM metrics](09-evaluation/02-llm-metrics.md) |
 | **PEFT** | Fine-tuning that trains only a small number of parameters. Also a Hugging Face library | [Fine-tuning and shrinking models](06-using-llms/04-fine-tuning.md) |
 | **Perplexity** | How surprised a language model is by real text | [LLM metrics](09-evaluation/02-llm-metrics.md) |
+| **pgvector** | An extension that adds vectors and vector search to PostgreSQL | [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md) |
 | **Pipeline parallelism** | Each GPU holds some of the layers | [Training on many GPUs](04-deep-learning/06-training-on-many-gpus.md) |
 | **Plan mode** | A mode in which an agent may read and plan, but not change anything | [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md) |
 | **Planner** | An agent that writes the steps for a goal, without carrying them out | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
@@ -259,6 +265,7 @@ One line per term, with a link to the lesson that explains it.
 | **RAG (retrieval-augmented generation)** | Finding relevant passages first, then answering from them | [Retrieval-augmented generation (RAG)](06-using-llms/03-rag.md) |
 | **Ragas** | An open-source library that scores RAG systems and agents | [Ragas, hands on](07-rag/05-ragas-hands-on.md) |
 | **Random forest** | Many independent trees that vote | [Trees, forests and boosting](02-machine-learning/07-trees-and-boosting.md) |
+| **Re-embedding** | Calculating vectors again, for changed passages or for a new model | [Keeping the index fresh](07-rag/11-keeping-the-index-fresh.md) |
 | **ReAct** | An agent pattern that alternates reasoning and acting | [The agent loop](08-agentic-ai/01-the-agent-loop.md) |
 | **Reasoning model** | An LLM trained to work through a problem before answering | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
 | **Recall** | Of the items that matter, the share that were found | [Is the model any good?](02-machine-learning/04-evaluating-models.md) |
@@ -277,10 +284,14 @@ One line per term, with a link to the lesson that explains it.
 | **RoPE** | A way to show word order by rotating queries and keys | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
 | **ROUGE** | A score for how much of a reference text appears in the output | [LLM metrics](09-evaluation/02-llm-metrics.md) |
 | **Router (agent)** | An agent or rule that sends each request to the right handler | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
+| **Row-level security** | A rule in the database that decides which rows a user can see | [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md) |
+| **RPO** | Recovery point objective: how much data may be lost | [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md) |
 | **RRF (reciprocal rank fusion)** | A simple way to merge several ranked lists | [Finding the right passages](07-rag/02-finding-the-right-passages.md) |
+| **RTO** | Recovery time objective: how long recovery may take | [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md) |
 | **Rug pull** | A tool that changes for the worse after you approved it | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **Rule of Two** | An agent gets at most two of: untrusted input, private access, the power to act | [Guardrails for agents](11-guardrails-and-security/06-guardrails-for-agents.md) |
 | **Runbook** | Short instructions for handling a known problem | [Incidents](12-sre-for-ai/06-incidents.md) |
+| **Saga** | A chain of steps, each with a step that undoes it | [Agents that survive failures](12-sre-for-ai/09-agents-that-survive-failures.md) |
 | **Sandbox** | A closed-off space where mistakes can't spread | [Server-side and client-side agents](08-agentic-ai/09-server-side-and-client-side-agents.md) |
 | **Seasonality** | A pattern that repeats, such as every week or year | [Forecasting: time series](02-machine-learning/11-time-series-forecasting.md) |
 | **Self-consistency** | Asking several times and taking the most common answer | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) |
@@ -301,6 +312,7 @@ One line per term, with a link to the lesson that explains it.
 | **SPARQL** | The standard language for asking RDF graphs | [Knowledge graphs](07-rag/07-knowledge-graphs.md) |
 | **Spectrogram** | A picture of sound: time across, pitch upward | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) |
 | **Speculative decoding** | A small model drafts, and a large one checks several tokens at once | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
+| **Split brain** | Two sides both believe that they are in charge | [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md) |
 | **SRE (site reliability engineering)** | Running software dependably, as an engineering discipline | [What SRE means for AI](12-sre-for-ai/01-what-sre-means-for-ai.md) |
 | **Star schema** | A table design with events in the middle and descriptions around it | [Organizing data for questions](03-data-engineering/05-data-modeling.md) |
 | **Statement of Applicability** | The list that says which ISO controls you use, and why | [Governance frameworks: NIST, ISO and the law](13-responsible-ai/05-governance-frameworks.md) |

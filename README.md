@@ -127,6 +127,8 @@ Answering from your own documents, and measuring how well.
 - [Knowledge graphs](07-rag/07-knowledge-graphs.md): facts as connections, when they help, and when they are overkill
 - [Building a knowledge graph](07-rag/08-building-a-knowledge-graph.md): seven steps, and the usual tools
 - [Agentic RAG in depth](07-rag/09-agentic-rag-in-depth.md): five decisions, how to build it, and when it is worth it
+- [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md): tables, indexes, filters and hybrid search in PostgreSQL
+- [Keeping the index fresh](07-rag/11-keeping-the-index-fresh.md): what to embed again, how often, and how to change the model
 
 ### [8. Agentic AI](08-agentic-ai/README.md)
 From answering to doing.
@@ -199,6 +201,8 @@ Keeping AI dependable, when "up" doesn't mean "right".
 - [Capacity and GPUs](12-sre-for-ai/05-capacity-and-gpus.md)
 - [Incidents](12-sre-for-ai/06-incidents.md): including a runbook
 - [Production readiness checklist](12-sre-for-ai/07-production-readiness.md)
+- [High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md): RPO, RTO, regions, and which data can be made again
+- [Agents that survive failures](12-sre-for-ai/09-agents-that-survive-failures.md): saved state, no double actions, and moving to another region
 
 ### [13. Responsible AI](13-responsible-ai/README.md)
 Fairness, privacy, rules and human control.
@@ -236,6 +240,8 @@ Preparing for companies such as Meta and Google.
 - [ML coding](15-big-tech-interviews/08-ml-coding.md): ten algorithms from memory, and find the bug
 - [Depth: when they keep asking why](15-big-tech-interviews/09-depth-when-they-keep-asking.md): five ladders of questions
 - [Your stories, and a plan for eight weeks](15-big-tech-interviews/10-your-stories-and-a-plan.md): behavior, a project, and eight weeks
+- [Four RAG designs on real platforms](15-big-tech-interviews/11-four-rag-designs-on-real-platforms.md): pgvector, a knowledge graph, Microsoft Foundry and AWS
+- [Four RAG designs with a catch](15-big-tech-interviews/12-four-rag-designs-with-a-catch.md): news, a hospital without internet, manuals offline, and a billion passages
 
 ## Where to start
 
@@ -315,8 +321,9 @@ python examples/01_rules_vs_learning.py
 | [43_tool_calls.py](examples/43_tool_calls.py) | Calls side by side, and errors that say what to do | [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md) |
 | [44_agent_roles.py](examples/44_agent_roles.py) | Router, planner, executor, workers, critic and supervisor in one small team | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 | [45_agent_cards.py](examples/45_agent_cards.py) | Checks agent cards, and chooses a specialist by its skills | [Agent cards in depth](08-agentic-ai/28-agent-cards.md) |
+| [46_agent_failover.py](examples/46_agent_failover.py) | An agent crashes during a refund: paid once, twice or never? | [Agents that survive failures](12-sre-for-ai/09-agents-that-survive-failures.md) |
 
-The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, a deep agent, and agent memory. They don't need an API key either.
+The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, RAG on PostgreSQL, a deep agent, and agent memory. They don't need an API key either.
 
 ## Reference
 

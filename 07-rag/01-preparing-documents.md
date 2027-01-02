@@ -76,7 +76,7 @@ Comparing a question with ten million vectors one by one is slow. An **approxima
 
 ## 7. Keep it current
 
-An index is a copy, and copies go stale. Treat it as a [data pipeline](../03-data-engineering/03-etl-and-elt.md): detect changed files, update only those, **remove deleted ones**, and track how old the index is.
+An index is a copy, and copies go stale. Treat it as a [data pipeline](../03-data-engineering/03-etl-and-elt.md): detect changed files, update only those, **remove deleted ones**, and track how old the index is. [Keeping the index fresh](11-keeping-the-index-fresh.md) says how often to embed again. To build it all in PostgreSQL, see [RAG with pgvector](10-rag-with-pgvector.md).
 
 ## Key points
 

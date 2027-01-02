@@ -34,6 +34,20 @@ A switch in code that stops calling a service after repeated failures, and tries
 *Read more:* [Surviving failures](03-surviving-failures.md)
 </details>
 
+<details><summary>What are RPO and RTO?</summary>
+
+RPO says how much data may be lost, measured in time, such as the last five minutes. RTO says how long it may take until the service works again. The business decides both, separately for each kind of data, because smaller numbers cost more.
+
+*Read more:* [High availability and disaster recovery](08-high-availability-and-disaster-recovery.md)
+</details>
+
+<details><summary>Why isn't a replica a backup?</summary>
+
+A replica copies everything at once, including a wrong deletion or an attack. A backup lets you go back to a moment before. You need replicas for broken machines, and backups, in another account, for mistakes.
+
+*Read more:* [High availability and disaster recovery](08-high-availability-and-disaster-recovery.md)
+</details>
+
 ## Going deeper
 
 <details><summary>How would you define an SLO for answer quality?</summary>
@@ -78,6 +92,13 @@ The GPU does the work, and it can look busy at any load. Scale on waiting reques
 *Read more:* [Capacity and GPUs](05-capacity-and-gpus.md)
 </details>
 
+<details><summary>An agent crashes after a payment and before saving its state. How do you avoid paying twice?</summary>
+
+Each action gets a number made from the task and the step, and the payment service accepts each number only once. So the next worker can simply repeat the call. If the other side doesn't know such numbers, look there first whether the payment exists, and ask a person if it's unclear.
+
+*Read more:* [Agents that survive failures](09-agents-that-survive-failures.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Nothing was released, all technical signals are green, and users say the answers got worse. What do you do?</summary>
@@ -99,6 +120,13 @@ Give it a version, run the offline evaluation, try it silently beside the old on
 Stop the harm: switch off the email tool, or the agent. Then work out how many went out, tell the people affected, save the evidence, and look for the cause in the morning if it can wait. Afterward, hold a review without blame, and add a test and a limit.
 
 *Read more:* [Incidents](06-incidents.md)
+</details>
+
+<details><summary>Your region is down. How do you move a RAG assistant and its agents?</summary>
+
+First make sure that the old side can't act any more. Promote the database copy and note what's missing. Check that model, quota, secrets and search index are ready in the second region. If the index is missing, build it from stored vectors and not from documents. Let agents continue from their last note, with the same action numbers, and bring traffic back slowly.
+
+*Read more:* [High availability and disaster recovery](08-high-availability-and-disaster-recovery.md)
 </details>
 
 ---

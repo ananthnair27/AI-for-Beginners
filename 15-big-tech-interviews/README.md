@@ -28,6 +28,8 @@ graph TD
 8. [ML coding](08-ml-coding.md)
 9. [Depth: when they keep asking why](09-depth-when-they-keep-asking.md)
 10. [Your stories, and a plan for eight weeks](10-your-stories-and-a-plan.md)
+11. [Four RAG designs on real platforms](11-four-rag-designs-on-real-platforms.md)
+12. [Four RAG designs with a catch](12-four-rag-designs-with-a-catch.md)
 
 *The questions here were written for this repository, from publicly discussed topics. None comes from an interviewer, and we aren't connected with any company named. No page can promise you a job. What practice does is remove avoidable mistakes.*
 

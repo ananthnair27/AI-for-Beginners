@@ -78,7 +78,7 @@ Numbers from two different embedding models can't be compared, just as 20 degree
 4. Switch over, in one step.
 5. Keep the old one for a week, in case.
 
-This is called a **blue-green** switch. Use it for a new way of splitting documents, too.
+This is called a **blue-green** switch. Use it for a new way of splitting documents, too. [Keeping the index fresh](../07-rag/11-keeping-the-index-fresh.md) shows it with a real database.
 
 ## What to store beside each passage
 

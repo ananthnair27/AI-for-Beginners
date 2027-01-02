@@ -105,6 +105,8 @@ An agent works for three hours, and the machine restarts. What now?
 
 **When it's overkill:** if a task takes 20 seconds and can simply be started again, a retry is enough.
 
+If a whole region fails: [Agents that survive failures](../12-sre-for-ai/09-agents-that-survive-failures.md).
+
 ## Changing versions
 
 Old tasks are still running when you release a new version. Let them finish on the old one, and send new tasks to the new one. On shutdown, a worker stops taking work, finishes its step, and saves.

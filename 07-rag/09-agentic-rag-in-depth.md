@@ -165,4 +165,4 @@ Each passage is text from somewhere, and now it influences the *next action*. A 
 
 ---
 
-**Next:** [section 8. Agentic AI](../08-agentic-ai/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [RAG with PostgreSQL and pgvector](10-rag-with-pgvector.md) · [Section overview](README.md) · [Home](../README.md)

@@ -64,6 +64,8 @@ Two independent providers at 99.5% each are both down only 0.5% × 0.5% = 0.0025
 - Send it 1% of real traffic all the time, so you *know* that it works.
 - Check that your data may go there.
 
+Losing a whole region, or your data, is the subject of [High availability and disaster recovery](08-high-availability-and-disaster-recovery.md).
+
 ## Failing gracefully
 
 Between "perfect" and "down" there are many useful steps:
@@ -88,6 +90,8 @@ A ten-minute task will meet a restart sooner or later.
 - **When you aren't sure** whether the payment went through, *check*. Don't repeat it.
 - **Detect being stuck:** no progress in N steps means stop and ask.
 - **Shut down politely.** On a restart, finish the current step and save, instead of dying in the middle.
+
+More on this: [Agents that survive failures](09-agents-that-survive-failures.md).
 
 ## Surprises from suppliers
 

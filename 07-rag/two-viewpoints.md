@@ -16,6 +16,8 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Empty results** | Says "I don't know" | Raises an alarm when empty results suddenly rise |
 | **Knowledge graph** | Chooses types and relations, extracts, merges, checks a sample | Runs the graph store, updates it when documents change, and enforces rights per fact |
 | **Agentic RAG** | Writes the tool's description, grades passages, sets the limit of searches | Watches searches per question, and keeps rights inside the search tool |
+| **pgvector** | Writes tables and queries, and measures recall with the real filter | Keeps the index in memory, updates the extension, and moves heavy searches to a replica |
+| **Embedding again** | Decides what counts as changed, and compares old and new model | Runs the queue, builds the second index, and watches its age |
 
 ## How it fits together
 
