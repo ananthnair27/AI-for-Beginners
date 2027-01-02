@@ -62,6 +62,13 @@ A skill is a folder with instructions for one kind of task, and sometimes script
 *Read more:* [Skills: know-how on demand](24-skills.md)
 </details>
 
+<details><summary>What do a router, a planner and an executor do?</summary>
+
+A router sends a request to the right handler, by choosing from a fixed list. A planner writes the steps for a goal and who does them. An executor carries the steps out in the right order, in parallel where possible. The executor is often plain code, because it shouldn't have ideas of its own.
+
+*Read more:* [Agents by role](27-agents-by-role.md)
+</details>
+
 ## Going deeper
 
 <details><summary>LangChain, LangGraph, LangSmith, Langfuse: who does what?</summary>
@@ -197,6 +204,20 @@ A result for all three, matched by ID, in one message. The failed one says what 
 *Read more:* [Tool calling in depth](26-tool-calling-in-depth.md)
 </details>
 
+<details><summary>Planner and executor, or a supervisor: how do you choose?</summary>
+
+If the steps can be foreseen, plan once and carry out. That's cheaper, can be checked beforehand, and lets steps run side by side. If each result changes what comes next, use a supervisor that decides again after every round. Limit its rounds and budget in code.
+
+*Read more:* [Agents by role](27-agents-by-role.md)
+</details>
+
+<details><summary>How do you build a critic that really helps?</summary>
+
+Give it fixed criteria and let it name what's missing, and not a grade. Check facts with code: tests, sources, sums. Use a fresh conversation for the rest. Limit the rounds, allow it to say "passed", and test it with mistakes that you put in on purpose.
+
+*Read more:* [Agents by role](27-agents-by-role.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Your agent keeps calling the same tool in a loop. What do you do?</summary>
@@ -260,6 +281,13 @@ The pull request is text from strangers and can contain instructions, even in th
 With clear triggers in code: the customer asks, no rule fits, a limit is reached, no progress after a few tries, or high stakes. Don't use the model's own confidence. Pass on a short summary with what was done. Measure needless and missed handovers.
 
 *Read more:* [Human in, on and out of the loop](10-human-in-the-loop.md)
+</details>
+
+<details><summary>A colleague proposes six agents for an internal help desk. What do you say?</summary>
+
+Start with one agent and good tools, and test it on real questions. Add a role only for a failure you've seen: a router for very different requests, workers when the context fills up, a critic where mistakes can be checked. Then compare the team with the single agent on quality, cost and time.
+
+*Read more:* [Agents by role](27-agents-by-role.md)
 </details>
 
 ---

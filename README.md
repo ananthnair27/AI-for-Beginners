@@ -156,6 +156,7 @@ From answering to doing.
 - [Skills: know-how on demand](08-agentic-ai/24-skills.md): what they are, when to use one, and how to write it
 - [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md): project instructions, plan mode, hooks, large codebases, and CI/CD
 - [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md): may, must or must not, several at once, and errors that help
+- [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md): six jobs in a team, how to build each, and which you need
 
 ### [9. Evaluating AI systems](09-evaluation/README.md)
 Knowing whether it works, instead of hoping.
@@ -311,6 +312,7 @@ python examples/01_rules_vs_learning.py
 | [41_skills.py](examples/41_skills.py) | A list of skills, with the full text loaded only when needed | [Skills: know-how on demand](08-agentic-ai/24-skills.md) |
 | [42_hooks.py](examples/42_hooks.py) | Code that refuses a step, or says "not finished yet" | [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md) |
 | [43_tool_calls.py](examples/43_tool_calls.py) | Calls side by side, and errors that say what to do | [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md) |
+| [44_agent_roles.py](examples/44_agent_roles.py) | Router, planner, executor, workers, critic and supervisor in one small team | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 
 The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, a deep agent, and agent memory. They don't need an API key either.
 

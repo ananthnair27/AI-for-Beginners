@@ -46,11 +46,25 @@ graph TD
 | **Coding** | Reads, changes and runs code | Needs a sandbox and a review |
 | **Data** | Writes queries, makes charts | Wrong joins that look right |
 | **Workflow** | Moves work between systems | Doing something twice |
-| [**Voice**](21-voice-agents.md) | Talks on the phone or through a speaker | Pauses, misheard names, interruptions |
+| [**Voice**](21-voice-agents.md) | Talks on the phone or through a speaker | Must answer in about a second. Pauses, misheard names, interruptions |
 | [**Deep**](20-deep-agents.md) | Works for a long time, with a plan, files and helpers | Cost, and losing the goal |
 | **Ambient** | Watches for events, and speaks up when needed | Nobody is looking when it goes wrong |
 | **Browser, computer use** | Clicks and types like a person | Slow, and every page it reads is untrusted |
-| **Voice** | Listens and speaks | Must answer in under a second |
+
+## Types by role in a team
+
+When several agents work together, they're named after their job:
+
+| Role | Job |
+| --- | --- |
+| **Router** | Sends each request to the right place |
+| **Planner** | Writes the steps, and does nothing else |
+| **Executor** | Carries out the plan in the right order |
+| **Worker** or specialist | Does one part, with few tools |
+| **Critic** or evaluator | Compares the result with fixed points |
+| **Supervisor** or orchestrator | Hands out work, and decides what happens next |
+
+[Agents by role](27-agents-by-role.md) shows how to build each one, and when you don't need it.
 
 ## Browser and computer-use agents
 

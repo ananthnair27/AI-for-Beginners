@@ -27,6 +27,7 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Skills** | Writes them, tests whether they load, and keeps them short | Keeps approved ones in one place, with versions and a review |
 | **Coding agents** | Writes the project file, reads the plan and the diff | Provides sandbox, hooks for everyone, and safe rights in CI |
 | **Tool calls** | Writes descriptions and helpful errors | Limits calls side by side, and watches errors by tool |
+| **Agents by role** | Writes each role's job and criteria, and compares the team with a single agent | Limits rounds and budget for the whole team, and traces who did what |
 
 ## How it fits together
 

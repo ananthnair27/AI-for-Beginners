@@ -127,4 +127,4 @@ Each description is sent with every call, and similar tools get mixed up. OpenAI
 
 ---
 
-**Next:** [section 9. Evaluating AI systems](../09-evaluation/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Agents by role: router, planner, executor and the rest](27-agents-by-role.md) · [Section overview](README.md) · [Home](../README.md)

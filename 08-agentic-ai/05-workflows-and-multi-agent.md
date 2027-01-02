@@ -40,6 +40,8 @@ graph TD
 - **Pipeline:** each agent finishes its part and passes it on, as on an assembly line.
 - **Peer to peer:** agents talk to each other freely. It is flexible, and hard to control and debug.
 
+How to build a router, planner, worker, critic and supervisor: [Agents by role](27-agents-by-role.md).
+
 ### What it costs
 
 Everything that makes human teams difficult applies here too:

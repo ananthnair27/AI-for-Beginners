@@ -2,6 +2,13 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: thirteenth update
+
+- **[Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md)**: six jobs in a team, how to build each, and which you need.
+- [Types of agent](08-agentic-ai/13-types-of-agent.md) now names these roles too.
+- One new example with the whole team, and 253 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: twelfth update
 
 - **[Skills: know-how on demand](08-agentic-ai/24-skills.md)**: what they are, when to use one, and how to write it.

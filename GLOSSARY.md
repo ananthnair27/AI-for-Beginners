@@ -84,6 +84,7 @@ One line per term, with a link to the lesson that explains it.
 | **Cosine similarity** | A measure of how closely two embeddings point the same way | [Tokens and embeddings](05-generative-ai-and-llms/01-tokens-and-embeddings.md) |
 | **Cost per successful task** | Total cost divided by the tasks that really worked | [Cost control and budgets](10-production/02-cost-control-and-budgets.md) |
 | **CPU** | The general-purpose chip in every computer | [CPU, GPU and TPU: the chips behind AI](04-deep-learning/04-why-gpus.md) |
+| **Critic** | An agent or program that compares a result with criteria and says what is missing | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 | **Cross-attention** | Attention from one text to another, such as from a translation to its source | [The paper: "Attention Is All You Need"](05-generative-ai-and-llms/06-attention-is-all-you-need.md) |
 | **Cross-encoder** | A model that reads two texts together to compare them | [Semantic similarity](05-generative-ai-and-llms/07-semantic-similarity.md) |
 | **Cross-validation** | Testing on a different slice of the data each time and averaging | [From data to a working model](02-machine-learning/03-from-data-to-model.md) |
@@ -125,6 +126,7 @@ One line per term, with a link to the lesson that explains it.
 | **Error budget** | The amount of failure that a target allows | [SLOs and error budgets](12-sre-for-ai/02-slos-and-error-budgets.md) |
 | **ETL** | Transforming data on the way to its destination | [ETL and ELT](03-data-engineering/03-etl-and-elt.md) |
 | **Eval** | A repeatable test of how well an AI system does a job | [Choosing and testing a model](06-using-llms/07-choosing-a-model.md) |
+| **Executor** | The part that carries out a plan in the right order, often plain code | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 | **Fail open, fail closed** | Letting requests through, or stopping them, when a check breaks | [Layers of guardrails](11-guardrails-and-security/03-layers-of-guardrails.md) |
 | **Faithfulness** | Whether every claim in an answer is supported by its sources | [RAG metrics](07-rag/04-rag-metrics.md) |
 | **Feature** | A measurable property used as input | [What is machine learning?](01-the-big-picture/02-what-is-machine-learning.md) |
@@ -233,6 +235,7 @@ One line per term, with a link to the lesson that explains it.
 | **Perplexity** | How surprised a language model is by real text | [LLM metrics](09-evaluation/02-llm-metrics.md) |
 | **Pipeline parallelism** | Each GPU holds some of the layers | [Training on many GPUs](04-deep-learning/06-training-on-many-gpus.md) |
 | **Plan mode** | A mode in which an agent may read and plan, but not change anything | [Coding agents: instructions, hooks and plans](08-agentic-ai/25-coding-agents.md) |
+| **Planner** | An agent that writes the steps for a goal, without carrying them out | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 | **Platform engineer** | Someone who builds the shared services that developers build on | [The two viewpoints](TWO-VIEWPOINTS.md) |
 | **Pod** | The smallest unit that Kubernetes runs | [Containers and Kubernetes](10-production/04-containers-and-kubernetes.md) |
 | **Positional encoding** | Information about word order, added to or mixed into the embeddings | [The paper: "Attention Is All You Need"](05-generative-ai-and-llms/06-attention-is-all-you-need.md) |
@@ -270,6 +273,7 @@ One line per term, with a link to the lesson that explains it.
 | **ROC AUC** | How often a model scores a positive case above a negative one | [Metrics in depth](02-machine-learning/05-metrics-in-depth.md) |
 | **RoPE** | A way to show word order by rotating queries and keys | [How modern LLMs differ](05-generative-ai-and-llms/09-how-modern-llms-differ.md) |
 | **ROUGE** | A score for how much of a reference text appears in the output | [LLM metrics](09-evaluation/02-llm-metrics.md) |
+| **Router (agent)** | An agent or rule that sends each request to the right handler | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 | **RRF (reciprocal rank fusion)** | A simple way to merge several ranked lists | [Finding the right passages](07-rag/02-finding-the-right-passages.md) |
 | **Rug pull** | A tool that changes for the worse after you approved it | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) |
 | **Rule of Two** | An agent gets at most two of: untrusted input, private access, the power to act | [Guardrails for agents](11-guardrails-and-security/06-guardrails-for-agents.md) |
@@ -302,6 +306,7 @@ One line per term, with a link to the lesson that explains it.
 | **Streaming (data)** | Handling each event soon after it happens | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | **Structured output** | An answer in fixed fields that a program can read | [Structured output: answers a program can use](06-using-llms/09-structured-output.md) |
 | **Supervised learning** | Learning from examples with correct answers | [Types of learning](02-machine-learning/02-types-of-learning.md) |
+| **Supervisor** | An agent that hands out work and decides what happens next. Also called orchestrator | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 | **Sycophancy** | A model's tendency to agree with or flatter the user | [How LLMs are trained](05-generative-ai-and-llms/03-how-llms-are-trained.md) |
 | **Synthetic data** | Made-up data that resembles the real thing | [Data for AI](03-data-engineering/09-data-for-ai.md) |
 | **System card** | A record of a whole AI product, and not only its model | [AI governance, day to day](13-responsible-ai/04-ai-governance.md) |
@@ -337,6 +342,7 @@ One line per term, with a link to the lesson that explains it.
 | **Watermark (streaming)** | An estimate that all data up to a certain time has arrived | [Batch and streaming](03-data-engineering/04-batch-and-streaming.md) |
 | **Weight** | A parameter that says how much an input matters | [Neurons and layers](04-deep-learning/01-neurons-and-layers.md) |
 | **Word error rate (WER)** | Wrong, missing and added words, divided by the words spoken | [Speech: how machines listen and talk](05-generative-ai-and-llms/11-speech.md) |
+| **Worker agent** | An agent that does one part of a job, with few tools | [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md) |
 | **Workflow** | A series of AI steps fixed in advance by a developer | [Workflows and multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md) |
 | **Working memory** | What an agent has in front of it right now | [Building agent memory](08-agentic-ai/22-building-agent-memory.md) |
 | **x402** | A way for programs to pay small amounts inside a web request | [Agent identity, registries and payments](08-agentic-ai/18-agent-identity-registries-and-payments.md) |
