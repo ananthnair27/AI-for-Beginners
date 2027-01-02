@@ -29,6 +29,9 @@ You don't need to read this from top to bottom. Come back when a term puzzles yo
 | [**Plan and execute**](04-planning-and-reasoning.md) | Plan first, then do |
 | [**Reflection**](04-planning-and-reasoning.md) | Checking its own work |
 | [**Workflow**](05-workflows-and-multi-agent.md) | Steps fixed by a developer |
+| [**Router**](27-agents-by-role.md) | Sends each request to the right handler |
+| [**Planner and executor**](27-agents-by-role.md) | One writes the steps, and the other carries them out |
+| [**Critic**](27-agents-by-role.md) | Compares a result with criteria, and says what is missing |
 | [**Supervisor and subagents**](05-workflows-and-multi-agent.md) | One agent divides the work among others |
 | **Handoff** | One agent passes the whole conversation to another, like a receptionist transferring your call |
 | [**A2A**](15-a2a-in-depth.md) | A common language between agents |

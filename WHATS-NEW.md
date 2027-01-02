@@ -2,6 +2,14 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: thirteenth update
+
+- **[Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md)**: six jobs in a team, how to build each, and which you need.
+- **[Agent cards in depth](08-agentic-ai/28-agent-cards.md)**: every field, logins, signatures, and a router that chooses by card.
+- [Types of agent](08-agentic-ai/13-types-of-agent.md) now names these roles too.
+- Two new examples, a [lab](labs/README.md) that signs a real card, and 257 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: twelfth update
 
 - **[Skills: know-how on demand](08-agentic-ai/24-skills.md)**: what they are, when to use one, and how to write it.
@@ -124,7 +132,7 @@ These move fastest, so look at them first when updating.
 | Topic | Where | Last checked |
 | --- | --- | --- |
 | MCP version and features | [Tools and MCP](08-agentic-ai/02-tools-and-mcp.md) | January 2027 |
-| A2A version | [Multi-agent systems](08-agentic-ai/05-workflows-and-multi-agent.md) | January 2027 |
+| A2A version, and the fields of a card | [Agent cards in depth](08-agentic-ai/28-agent-cards.md) | January 2027 |
 | Agent frameworks | [Agent frameworks](08-agentic-ai/07-agent-frameworks.md) | January 2027 |
 | OpenTelemetry names for AI | [Monitoring and tracing](10-production/03-monitoring-and-tracing.md) | January 2027 |
 | OWASP lists and recent attacks | [Attack vectors](11-guardrails-and-security/02-attack-vectors.md) | January 2027 |

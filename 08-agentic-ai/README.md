@@ -32,6 +32,8 @@ Turning a model that answers into a system that gets things done. Each lesson ad
 24. [Skills: know-how on demand](24-skills.md): what they are, when to use one, and how to write it
 25. [Coding agents: instructions, hooks and plans](25-coding-agents.md): project instructions, plan mode, hooks, large codebases, and CI/CD
 26. [Tool calling in depth](26-tool-calling-in-depth.md): may, must or must not, several at once, and errors that help
+27. [Agents by role: router, planner, executor and the rest](27-agents-by-role.md): six jobs in a team, how to build each, and which you need
+28. [Agent cards in depth](28-agent-cards.md): every field, logins, signatures, and a router that chooses by card
 
 ## Check yourself
 

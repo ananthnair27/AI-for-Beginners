@@ -38,6 +38,8 @@ Benefits:
 
 A simple version is a to-do list that the agent writes and ticks off. It keeps a long task on course surprisingly well.
 
+Planner and executor can also be two separate agents. See [Agents by role](27-agents-by-role.md).
+
 ## Reflection
 
 Have the agent check its work and try again:
