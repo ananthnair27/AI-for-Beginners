@@ -78,6 +78,13 @@ Progress comes when methods, data and hardware are ready together. Each wave pro
 *Read more:* [A short history of AI](08-a-short-history.md)
 </details>
 
+<details><summary>How do you find good AI use cases in a company?</summary>
+
+I'd watch the work and ask what people repeat, copy, wait for and look up. Each task becomes one sentence with its time, frequency and a better result. Then stop signs, such as an exact rule or data we may not use. The rest gets points for value, feasibility and demand, multiplied. I'd calculate the best three, and test one with 20 to 50 real cases.
+
+*Read more:* [How to identify an AI use case](11-how-to-find-an-ai-use-case.md)
+</details>
+
 ## Scenarios
 
 <details><summary>A manager says "we need AI for this". How do you respond?</summary>
@@ -99,6 +106,13 @@ Rules for the postal code, because the format is known. Machine learning for cus
 Estimate how often the task happens, its cost today, the share of results that are usable, the time to check them, and the running cost. Then find the number that decides it, usually the usable share, and measure that first on 20 to 50 real cases.
 
 *Read more:* [Is AI the right tool?](07-is-ai-the-right-tool.md)
+</details>
+
+<details><summary>You have thirty AI ideas and money for one. How do you choose?</summary>
+
+First drop those with a stop sign. Score the rest with three people, and talk about the differences. For the best three, calculate the saving *including the time to check results*, and the share of usable results it needs. Then choose one that's frequent, easy to check, easy to undo, and has an owner. **A strong answer** says that the most impressive idea is rarely the right first one.
+
+*Read more:* [How to identify an AI use case](11-how-to-find-an-ai-use-case.md)
 </details>
 
 ---

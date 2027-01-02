@@ -16,6 +16,7 @@ What the words mean, and how they fit inside each other. Start here even if you 
 8. [A short history of AI](08-a-short-history.md): five waves, and what each left behind
 9. [From software to a team of agents](09-from-software-to-agent-teams.md): one picture, five stages, and AI agents against agentic AI
 10. [The AI stack, layer by layer](10-the-ai-stack.md): nine layers, like the OSI model for networks, and how to find a fault with them
+11. [How to identify an AI use case](11-how-to-find-an-ai-use-case.md): where to look, stop signs, points, and a one-page form
 
 ## One example, five times
 

@@ -61,6 +61,8 @@ More autonomy brings more flexibility, along with more cost, delay, and ways to 
 - **"Anything with a chatbot is an agent."** If it can't choose and take actions, it isn't one.
 - **"Agents train themselves as they work."** Usually the model stays fixed. What changes is the information in its context and memory.
 
+How to choose between these levels: [Workflow, agent or agentic AI?](../08-agentic-ai/29-workflow-agent-or-agentic-ai.md)
+
 ## Key points
 
 - An agent is a model, tools, memory, and a loop.

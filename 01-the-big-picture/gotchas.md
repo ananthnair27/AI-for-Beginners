@@ -26,6 +26,9 @@ A *gotcha* is a mistake that is easy to make and hard to see. Each one here has 
 | **Nobody knows what a mistake costs** | The same checks for a film tip and for a dosage | Write down the worst mistake, and who would notice it. [Is AI the right tool?](07-is-ai-the-right-tool.md) |
 | **No number from before** | After six months, nobody can say whether it helped | Measure the old way first: time, errors, cost. [Is AI the right tool?](07-is-ai-the-right-tool.md) |
 | **It saves time that nobody uses** | Each letter is 3 minutes quicker, and nothing else changes | Decide beforehand what the time is for. [Is AI the right tool?](07-is-ai-the-right-tool.md) |
+| **A topic instead of a task** | "AI in HR" is on the list for a year | One sentence: when, who, what, how long, how often. [How to identify an AI use case](11-how-to-find-an-ai-use-case.md) |
+| **Checking eats the saving** | Drafts take seconds, and experts are as busy as before | Measure the time for checking in the test, and not only the time for writing. [How to identify an AI use case](11-how-to-find-an-ai-use-case.md) |
+| **High score, forbidden idea** | 24 of 25 points, and the lawyers stop it in month five | Stop signs first, points afterward. [How to identify an AI use case](11-how-to-find-an-ai-use-case.md) |
 
 ## Expectations
 

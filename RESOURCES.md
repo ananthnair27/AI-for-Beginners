@@ -37,6 +37,8 @@ A short list on purpose. Each one is worth the time.
 ## Building agents
 
 - [Building effective agents, by Anthropic](https://www.anthropic.com/engineering/building-effective-agents): when to use a workflow and when to use an agent.
+- [Business plan for agents, by Microsoft](https://learn.microsoft.com/en-nz/azure/cloud-adoption-framework/ai-agents/business-strategy-plan): strong and weak candidates for an agent, and how to rank them.
+- [A practical guide to building agents, by OpenAI](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/): which work suits an agent, and when to split one into several.
 - [Model Context Protocol](https://modelcontextprotocol.io/): official documentation.
 - [OWASP GenAI Security Project](https://genai.owasp.org/): security risks and what to do about them.
 

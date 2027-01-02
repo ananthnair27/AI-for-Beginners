@@ -6,7 +6,7 @@ Errors with a red message are the friendly ones. This page is about the other ki
 
 ## Seven families
 
-There are 286 short gotchas in the pages below. Nearly all of them belong to one of seven families. Learn the families, and you'll recognize new ones that nobody has written down.
+There are 291 short gotchas in the pages below. Nearly all of them belong to one of seven families. Learn the families, and you'll recognize new ones that nobody has written down.
 
 ```mermaid
 graph LR

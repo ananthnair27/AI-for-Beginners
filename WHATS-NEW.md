@@ -2,6 +2,13 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: nineteenth update
+
+- **[How to identify an AI use case](01-the-big-picture/11-how-to-find-an-ai-use-case.md)**: where to look, stop signs, points, a calculation, and a form to fill in.
+- **[Workflow, agent or agentic AI?](08-agentic-ai/29-workflow-agent-or-agentic-ai.md)**: five questions, ten cases, when each is overkill, and what five designs cost.
+- Two new examples, and 287 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: eighteenth update
 
 - **[The AI stack, layer by layer](01-the-big-picture/10-the-ai-stack.md)**: nine layers, compared with the OSI model, and how to find a fault with them.

@@ -164,4 +164,4 @@ How do the protocols of today fit in? [MCP](../08-agentic-ai/14-mcp-in-depth.md)
 
 ---
 
-**Next:** [section 2. Machine learning](../02-machine-learning/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [How to identify an AI use case](11-how-to-find-an-ai-use-case.md) · [Section overview](README.md) · [Home](../README.md)

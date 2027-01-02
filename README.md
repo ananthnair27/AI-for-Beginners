@@ -43,6 +43,7 @@ What the words mean and how they fit together.
 - [A short history of AI](01-the-big-picture/08-a-short-history.md): five waves, and what each left behind
 - [From software to a team of agents](01-the-big-picture/09-from-software-to-agent-teams.md): one picture, and AI agents against agentic AI
 - [The AI stack, layer by layer](01-the-big-picture/10-the-ai-stack.md): nine layers, like the OSI model for networks, and how to find a fault with them
+- [How to identify an AI use case](01-the-big-picture/11-how-to-find-an-ai-use-case.md): where to look, stop signs, points, and a one-page form
 
 ### [2. Machine learning](02-machine-learning/README.md)
 How machines learn from examples, and how to measure them.
@@ -171,6 +172,7 @@ From answering to doing.
 - [Tool calling in depth](08-agentic-ai/26-tool-calling-in-depth.md): may, must or must not, several at once, and errors that help
 - [Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md): six jobs in a team, how to build each, and which you need
 - [Agent cards in depth](08-agentic-ai/28-agent-cards.md): every field, logins, signatures, and a router that chooses by card
+- [Workflow, agent or agentic AI?](08-agentic-ai/29-workflow-agent-or-agentic-ai.md): five questions, ten cases, and what each design costs
 
 ### [9. Evaluating AI systems](09-evaluation/README.md)
 Knowing whether it works, instead of hoping.
@@ -339,6 +341,8 @@ python examples/01_rules_vs_learning.py
 | [49_same_embedding_model.py](examples/49_same_embedding_model.py) | What happens when questions use another embedding model | [Semantic search](07-rag/12-semantic-search.md) |
 | [50_gotchas.py](examples/50_gotchas.py) | Ten traps where the numbers look fine and are wrong | [Gotchas](GOTCHAS.md) |
 | [51_rag_end_to_end.py](examples/51_rag_end_to_end.py) | A whole RAG system in one file, with nine tests | [A RAG system from start to finish](07-rag/19-rag-from-start-to-finish.md) |
+| [52_score_use_cases.py](examples/52_score_use_cases.py) | Six AI ideas: stop signs, points, and money | [How to identify an AI use case](01-the-big-picture/11-how-to-find-an-ai-use-case.md) |
+| [53_workflow_or_agent.py](examples/53_workflow_or_agent.py) | The same requests through five designs, with the cost of each | [Workflow, agent or agentic AI?](08-agentic-ai/29-workflow-agent-or-agentic-ai.md) |
 
 The **[labs](labs/README.md)** are larger and need packages or Docker: a full observability stack, MLflow and a Kubeflow pipeline, an LLM gateway with guardrails, agents that talk over MCP and A2A, RAG on PostgreSQL, a deep agent, and agent memory. They don't need an API key either.
 

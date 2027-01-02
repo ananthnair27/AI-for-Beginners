@@ -88,6 +88,8 @@ graph TD
 
 [One picture](../01-the-big-picture/09-from-software-to-agent-teams.md) shows the way from ordinary software to a team of agents.
 
+The longer version, with costs: [Workflow, agent or agentic AI?](29-workflow-agent-or-agentic-ai.md)
+
 ## Key points
 
 - Workflows are underrated.
