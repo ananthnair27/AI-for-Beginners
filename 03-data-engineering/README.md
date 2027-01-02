@@ -63,6 +63,10 @@ Where it's stored is residency. Which country's laws can reach it is sovereignty
 Because it will be re-run. Jobs fail halfway and get repeated, and an idempotent pipeline gives the same result however many times it runs, with no duplicates.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

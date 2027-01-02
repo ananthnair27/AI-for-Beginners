@@ -90,6 +90,10 @@ If the weights are open, yes, at any size, and memory sets the price. LoRA makes
 Whether it's stored, for how long, and who can read it. Not training on data and not storing it are two different promises.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

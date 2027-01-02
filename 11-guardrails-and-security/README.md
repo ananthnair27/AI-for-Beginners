@@ -59,6 +59,10 @@ Not by itself. An attacker can try again until something lands in the other 5%. 
 Its scope. It needs a description of its job, a check for unrelated questions, and a polite way to decline, all tested with off-topic examples.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

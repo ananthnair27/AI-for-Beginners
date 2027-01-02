@@ -72,6 +72,10 @@ It depends on the amount. Large refunds need approval first (in). Small ones can
 About 60% of the time, if failures are independent and nothing recovers from them (0.95 multiplied by itself ten times). This is why short loops, checks and error recovery matter so much.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

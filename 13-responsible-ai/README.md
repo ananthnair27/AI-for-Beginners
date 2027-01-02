@@ -30,6 +30,10 @@ The habit of trusting a computer's suggestion too easily, even when there are si
 Only if that person has the time, information and authority to say no. Otherwise it's a rubber stamp.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

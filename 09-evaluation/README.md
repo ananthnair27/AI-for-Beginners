@@ -49,6 +49,10 @@ BLEU counts shared word sequences. A summary can share many words and get a key 
 Compare its grades with those of people on a sample, and check that they agree often enough for your purpose.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.

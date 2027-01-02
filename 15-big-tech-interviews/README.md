@@ -49,3 +49,7 @@ Follow them. They're often steering you to the part where they can give you poin
 
 No. Finding and explaining your own bug, by testing with a small example, is a good sign.
 </details>
+
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.

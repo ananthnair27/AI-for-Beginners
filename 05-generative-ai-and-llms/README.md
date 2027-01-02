@@ -53,6 +53,10 @@ A base model only continues text. A chat model has had further training to follo
 No. It makes the model choose its most likely answer each time, but the most likely answer can still be wrong.
 </details>
 
+## What goes wrong?
+
+The [gotchas of this section](gotchas.md): mistakes that are easy to make and hard to see, how you notice them, and what to do.
+
 ## How is it built?
 
 [Two viewpoints](two-viewpoints.md) shows how these ideas look to a software developer and to a platform engineer.
