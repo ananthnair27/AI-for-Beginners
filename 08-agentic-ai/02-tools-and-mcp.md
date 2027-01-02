@@ -96,6 +96,8 @@ If you have one app and one service, calling the API directly is simpler. MCP pa
 
 Another building block is the **skill**: a folder of written instructions, sometimes with scripts, that an agent loads only when a task calls for it. A tool gives an agent a new *ability*. A skill gives it *know-how*, such as how your team writes release notes.
 
+[MCP in depth](14-mcp-in-depth.md) shows the messages, a working server, and how to run one safely.
+
 ## Key points
 
 - The model requests, and your code runs.

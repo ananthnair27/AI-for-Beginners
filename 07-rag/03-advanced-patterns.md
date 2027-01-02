@@ -53,7 +53,7 @@ Search finds passages that look like the question. Some questions don't look lik
 
 GraphRAG uses an LLM to pull out people, companies and events, and the links between them, and stores them as a **knowledge graph**. Then it can follow connections, or summarize clusters.
 
-It takes effort to build and to keep up to date, and extraction makes mistakes. Worth it when relationships *are* the question. [Microsoft's GraphRAG](https://github.com/microsoft/graphrag) is a well-known open source version.
+It takes effort to build and to keep up to date, and extraction makes mistakes. Worth it when relationships *are* the question. [Microsoft's GraphRAG](https://github.com/microsoft/graphrag) is the best-known open source version, though it no longer gets new features. [Knowledge graphs](07-knowledge-graphs.md) has the numbers, and when it's overkill.
 
 ## Multimodal RAG
 

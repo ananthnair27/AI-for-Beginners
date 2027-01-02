@@ -18,6 +18,13 @@ Turning a model that answers into a system that gets things done. Each lesson ad
 10. [Human in, on and out of the loop](10-human-in-the-loop.md): how much freedom to give
 11. [Build your first agent](11-building-your-first-agent.md): putting it together
 12. [Agent concepts in one place](12-agent-concepts.md): a reference
+13. [Types of agent](13-types-of-agent.md): five classic types, and those you meet today
+14. [MCP in depth](14-mcp-in-depth.md): one message, what changed, and safe servers
+15. [A2A in depth](15-a2a-in-depth.md): cards, tasks, and trust between companies
+16. [A2UI and AG-UI: agents that show screens](16-a2ui-and-ag-ui.md): forms and live updates instead of only chat
+17. [Load balancing and scaling agents](17-load-balancing-and-scaling-agents.md): where each step should run, and surviving crashes
+18. [Agent identity, registries and payments](18-agent-identity-registries-and-payments.md): who is acting, for whom, and what it may spend
+19. [Agent workflows as graphs](19-agent-workflows-as-graphs.md): when a graph helps, and when it is overkill
 
 ## Check yourself
 

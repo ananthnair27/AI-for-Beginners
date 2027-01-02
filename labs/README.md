@@ -1,6 +1,6 @@
 # Labs
 
-Small, real setups to go with [section 14](../14-mlops-and-the-ai-platform/README.md). Unlike the [examples](../README.md#run-the-examples), they need packages or Docker. None of them needs an API key.
+Small, real setups to go with [section 14](../14-mlops-and-the-ai-platform/README.md) and the protocols in [section 8](../08-agentic-ai/README.md). Unlike the [examples](../README.md#run-the-examples), they need packages or Docker. None of them needs an API key.
 
 Use a fresh virtual environment for each Python lab:
 
@@ -73,9 +73,22 @@ curl localhost:4000/v1/chat/completions \
 
 The company rule should refuse it with status 400. Explained in [The LLM gateway](../14-mlops-and-the-ai-platform/10-llm-gateway.md).
 
+## Agent protocols: MCP and A2A
+
+No model and no key. Both programs start a server, talk to it over HTTP, and stop.
+
+```bash
+cd labs/agent-protocols
+pip install "mcp==2.4.1" "a2a-sdk[http-server]==1.4.1" uvicorn
+python mcp_shop.py      # a shop's tools, with a question to a person
+python a2a_travel.py    # a hotel's agent and a traveler's agent
+```
+
+Explained in [MCP in depth](../08-agentic-ai/14-mcp-in-depth.md) and [A2A in depth](../08-agentic-ai/15-a2a-in-depth.md).
+
 ## Tested with
 
-January 2027: Prometheus 3.17, Jaeger 2.23, OpenTelemetry Collector 0.167, Grafana 13.4, MLflow 3.19, kfp 2.18, NeMo Guardrails 0.25, LiteLLM 1.116.
+January 2027: Prometheus 3.17, Jaeger 2.23, OpenTelemetry Collector 0.167, Grafana 13.4, MLflow 3.19, kfp 2.18, NeMo Guardrails 0.25, LiteLLM 1.116, MCP SDK 2.4.1 (protocol 2026-07-28), A2A SDK 1.4.1 (protocol 1.0).
 
 ---
 

@@ -70,6 +70,8 @@ They work together: a travel agent could use A2A to ask an airline's agent for o
 
 > A2A reached [version 1.0 in 2026 and joined the Agentic AI Foundation](https://aaif.io/blog/a2a-joins-aaif) in August 2026, the same home as MCP. *Checked January 2027.*
 
+[A2A in depth](15-a2a-in-depth.md) shows a card, a task, and two agents that really talk.
+
 ## Deciding
 
 ```mermaid

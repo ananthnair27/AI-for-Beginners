@@ -41,6 +41,20 @@ Everything around the model that makes it an agent: the loop, context, tools, sa
 *Read more:* [What people mean by "harness"](06-the-harness.md)
 </details>
 
+<details><summary>Name some types of agent.</summary>
+
+Classic: simple reflex, model-based, goal-based, utility-based and learning. Today people sort by what starts them (a person, an event, another agent) and what they touch (APIs, code, screens, voice). Add that the type decides the risks and the limits.
+
+*Read more:* [Types of agent](13-types-of-agent.md)
+</details>
+
+<details><summary>MCP, A2A, A2UI, AG-UI: what does each connect?</summary>
+
+MCP connects an agent to tools. A2A connects it to other agents. A2UI describes a screen that the agent wants to show. AG-UI carries live events between the agent and the app.
+
+*Read more:* [A2UI and AG-UI](16-a2ui-and-ag-ui.md)
+</details>
+
 ## Going deeper
 
 <details><summary>LangChain, LangGraph, LangSmith, Langfuse: who does what?</summary>
@@ -92,6 +106,34 @@ Don't take its word. Define "done" as something code can check, such as passing 
 *Read more:* [What people mean by "harness"](06-the-harness.md)
 </details>
 
+<details><summary>What changed when MCP became stateless, and why does it matter?</summary>
+
+No greeting and no sessions since version 2026-07-28. Each request carries its version and everything needed, so any copy of a server can answer. Plain load balancing works, and restarts do no harm. If a server needs an answer from a person, it returns "input required", and the client sends the request again.
+
+*Read more:* [MCP in depth](14-mcp-in-depth.md)
+</details>
+
+<details><summary>Why is round robin a poor choice for agents?</summary>
+
+Each step sends a growing history. The server that handled the last step still has it in its cache, and the others must read it all again. Prefer that server, unless its line is much longer. Keep the agent's state outside, so that switching is always possible.
+
+*Read more:* [Load balancing and scaling agents](17-load-balancing-and-scaling-agents.md)
+</details>
+
+<details><summary>How should an agent act on behalf of a user?</summary>
+
+With its own identity, plus a short token that names both the user and the agent, for one service and few rights. Not with the user's own token, and not with one shared powerful account. Ask again before big steps.
+
+*Read more:* [Agent identity](18-agent-identity-registries-and-payments.md)
+</details>
+
+<details><summary>When is an agent graph such as LangGraph overkill?</summary>
+
+When the steps are a straight line, or a model simply calls tools until it's done. A function or a loop will do. A graph pays off with pauses for people, branches, loops back, parallel steps, or an audit of each possible path.
+
+*Read more:* [Agent workflows as graphs](19-agent-workflows-as-graphs.md)
+</details>
+
 ## Scenarios
 
 <details><summary>Your agent keeps calling the same tool in a loop. What do you do?</summary>
@@ -120,6 +162,13 @@ Ask whether you need one at all. Then consider language and cloud, how much cont
 The parts that each would otherwise build badly: a model gateway with limits, an identity for each agent, a tool gateway with approved tools, tracing, and an evaluation gate. Wrap them in a template. Work with one team first, so that it fits a real need.
 
 *Read more:* [The two viewpoints](../TWO-VIEWPOINTS.md)
+</details>
+
+<details><summary>Your agents work in testing and fall over with 1,000 users. Where do you look?</summary>
+
+First find what's waiting: workers, the model, or a tool. Put tasks in a queue, save state after each step, and scale by the age of the oldest task. Limit calls for each tool and each customer. Check cache use for the model. Name the number you'd watch for each.
+
+*Read more:* [Load balancing and scaling agents](17-load-balancing-and-scaling-agents.md)
 </details>
 
 ---

@@ -102,4 +102,4 @@ Managed services get you started quickly. Make sure you can still see which pass
 
 ---
 
-**Next:** [section 8. Agentic AI](../08-agentic-ai/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [Knowledge graphs](07-knowledge-graphs.md) · [Section overview](README.md) · [Home](../README.md)

@@ -58,6 +58,12 @@ A short list on purpose. Each one is worth the time.
 - [OpenTelemetry](https://opentelemetry.io/docs/), [Prometheus](https://prometheus.io/docs/introduction/overview/) and [Jaeger](https://www.jaegertracing.io/docs/): clear, free, and worth reading from the start.
 - [vLLM](https://docs.vllm.ai/en/latest/): how modern LLM serving works, from the people who build it.
 
+## Agent protocols and graphs
+
+- [MCP specification](https://modelcontextprotocol.io/specification/2026-07-28/changelog.md), [A2A guide](https://aaif.io/blog/a2a-v1-0-a-builder-s-guide-part-1-discovery-tasks-and-clients), [A2UI specification](https://a2ui.org/specification/v1.0-a2ui/) and [AG-UI events](https://docs.ag-ui.com/concepts/events): the sources themselves.
+- [Agent Skills](https://agentskills.io/home): the open format for skills.
+- [When to use graphs in RAG](https://arxiv.org/html/2506.05690v3): a careful comparison, with costs.
+
 ## Data protection at vendors
 
 - [OpenAI: your data](https://developers.openai.com/api/docs/guides/your-data), [Anthropic: data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention), [Microsoft Foundry: data and privacy](https://learn.microsoft.com/en-us/azure/foundry/responsible-ai/openai/data-privacy) and [Amazon Bedrock: data protection](https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html): read the page itself before you decide, since these rules change.
