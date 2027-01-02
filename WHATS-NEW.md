@@ -2,6 +2,17 @@
 
 Newest first. Add a line whenever you add or update something.
 
+## January 2027: fourteenth update
+
+- **[RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md)**: tables, indexes, filters and hybrid search in PostgreSQL.
+- **[Keeping the index fresh](07-rag/11-keeping-the-index-fresh.md)**: what to embed again, how often, and how to change the model.
+- **[High availability and disaster recovery](12-sre-for-ai/08-high-availability-and-disaster-recovery.md)**: RPO, RTO, regions, and which data can be made again.
+- **[Agents that survive failures](12-sre-for-ai/09-agents-that-survive-failures.md)**: saved state, no double actions, and moving to another region.
+- **[Four RAG designs on real platforms](15-big-tech-interviews/11-four-rag-designs-on-real-platforms.md)**: pgvector, a knowledge graph, Microsoft Foundry and AWS.
+- **[Four RAG designs with a catch](15-big-tech-interviews/12-four-rag-designs-with-a-catch.md)**: news, a hospital without internet, manuals offline, and a billion passages.
+- A [lab](labs/README.md) with a real PostgreSQL, a new example, and 265 interview questions in total.
+- Nothing was renumbered.
+
 ## January 2027: thirteenth update
 
 - **[Agents by role: router, planner, executor and the rest](08-agentic-ai/27-agents-by-role.md)**: six jobs in a team, how to build each, and which you need.
@@ -151,6 +162,9 @@ These move fastest, so look at them first when updating.
 | Interview formats | [How these interviews work](15-big-tech-interviews/01-how-these-interviews-work.md) | January 2027 |
 | The meaning of "harness" | [What people mean by "harness"](08-agentic-ai/06-the-harness.md) | January 2027 |
 | Which models to fine-tune, and which services offer it | [How to fine-tune](06-using-llms/05-how-to-fine-tune.md) | January 2027 |
+| pgvector's version and defaults | [RAG with PostgreSQL and pgvector](07-rag/10-rag-with-pgvector.md) | January 2027 |
+| Prices and end dates of embedding models | [Keeping the index fresh](07-rag/11-keeping-the-index-fresh.md) | January 2027 |
+| RAG services on Azure and AWS | [Four RAG designs on real platforms](15-big-tech-interviews/11-four-rag-designs-on-real-platforms.md) | January 2027 |
 | Foundry, Bedrock and Google's platform: names and parts | [AI cloud platforms](06-using-llms/08-cloud-ai-platforms.md) | January 2027 |
 | Prompting advice for reasoning models | [Types of prompt engineering](06-using-llms/02-types-of-prompt-engineering.md) | January 2027 |
 | Hugging Face libraries | [Hugging Face](06-using-llms/06-hugging-face.md) | January 2027 |

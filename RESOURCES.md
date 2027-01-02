@@ -64,6 +64,11 @@ A short list on purpose. Each one is worth the time.
 - [Agent Skills](https://agentskills.io/home): the open format for skills.
 - [When to use graphs in RAG](https://arxiv.org/html/2506.05690v3): a careful comparison, with costs.
 
+## Vectors in PostgreSQL
+
+- [pgvector](https://pgxn.org/dist/vector): the documentation, short and good.
+- [pgvector in production, by AWS](https://aws.amazon.com/blogs/database/running-pgvector-in-production-on-amazon-aurora-postgresql/): memory, settings and monitoring.
+
 ## Deep agents and agentic RAG
 
 - [Deep Agents documentation](https://docs.langchain.com/oss/python/deepagents/overview) and [the article that made the term popular](https://www.langchain.com/blog/deep-agents).

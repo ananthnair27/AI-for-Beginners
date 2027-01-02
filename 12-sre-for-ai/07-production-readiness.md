@@ -39,6 +39,8 @@ You won't need all of it for a small internal tool. For anything that handles mo
 - [ ] There are [SLOs](02-slos-and-error-budgets.md) for availability, speed **and quality**.
 - [ ] Every outside call has a [timeout, a limited retry and a plan B](03-surviving-failures.md).
 - [ ] We blocked the model provider once, and saw what users see.
+- [ ] We agreed on [RPO and RTO](08-high-availability-and-disaster-recovery.md), and restored a backup once.
+- [ ] A crash between an action and its note [does nothing twice](09-agents-that-survive-failures.md).
 - [ ] We know [how much traffic we can take](05-capacity-and-gpus.md).
 
 ## Cost
@@ -75,4 +77,4 @@ If you're late and can do only six things:
 
 ---
 
-**Next:** [section 13. Responsible AI](../13-responsible-ai/README.md) · [Section overview](README.md) · [Home](../README.md)
+**Next:** [High availability and disaster recovery](08-high-availability-and-disaster-recovery.md) · [Section overview](README.md) · [Home](../README.md)

@@ -15,6 +15,8 @@ New to the idea? [The two viewpoints](../TWO-VIEWPOINTS.md) explains who does wh
 | **Capacity** | Estimates requests and tokens before launch | Turns this into GPUs or limits, and adds room |
 | **Incidents** | Explains strange answers, fixes the cause | Leads, communicates, and flips the switches |
 | **Runbooks** | Writes the part about the feature | Keeps them short, tested and easy to find |
+| **High availability** | Keeps state out of the app, and makes parts optional | Three zones, replicas, and automatic failover |
+| **Disaster recovery** | Says which data can be made again, and repeats unfinished actions safely | Backups in another account, the second region, and drills with a stopwatch |
 
 ## How it fits together
 

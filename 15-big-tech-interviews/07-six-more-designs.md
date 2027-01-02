@@ -86,6 +86,10 @@ graph TD
 - **Attack:** a bug report from a stranger can contain instructions. It can't reach secrets, so the damage is small.
 - **Follow-up:** "10 or 10,000 at once?" A queue, workers, saved state after each step, and limits for each team.
 
+## Only about RAG
+
+Eight more: [four on real platforms](11-four-rag-designs-on-real-platforms.md), and [four with a catch](12-four-rag-designs-with-a-catch.md).
+
 ## Make your own
 
 Take an app that you used today, and ask: where's the ML, what's the label, what's wrong with that label, and what happens when it's down? Three of these a week are better than reading thirty.

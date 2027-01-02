@@ -13,6 +13,8 @@
 5. [Capacity and GPUs](05-capacity-and-gpus.md): how much you need, and what to do when it isn't enough
 6. [Incidents](06-incidents.md): when the answers go wrong, including runbooks and drills
 7. [Production readiness checklist](07-production-readiness.md): the whole repository on one page
+8. [High availability and disaster recovery](08-high-availability-and-disaster-recovery.md): RPO, RTO, regions, and which data can be made again
+9. [Agents that survive failures](09-agents-that-survive-failures.md): saved state, no double actions, and moving to another region
 
 ## The daily loop
 

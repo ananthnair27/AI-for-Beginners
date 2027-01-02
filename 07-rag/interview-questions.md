@@ -27,6 +27,20 @@ Keyword search and meaning search together, often merged with reciprocal rank fu
 *Read more:* [Finding the right passages](02-finding-the-right-passages.md)
 </details>
 
+<details><summary>When is pgvector enough, and when do you need a dedicated vector database?</summary>
+
+pgvector fits when you already run PostgreSQL, have up to some millions of passages, and want permissions and data in one query. Look further when the index no longer fits into memory at a fair price, when searches disturb the main database, or when you need very many searches per second.
+
+*Read more:* [RAG with pgvector](10-rag-with-pgvector.md)
+</details>
+
+<details><summary>How often should documents be embedded again?</summary>
+
+When their text changes, and not by the calendar, because the same text and model always give the same vector. Everything is embedded again only when the model, the splitting or the preparation changes. Permissions and deletions need no new vectors, but must work at once. A nightly comparison catches lost events.
+
+*Read more:* [Keeping the index fresh](11-keeping-the-index-fresh.md)
+</details>
+
 ## Going deeper
 
 <details><summary>What does a reranker do that embedding search doesn't?</summary>
@@ -90,6 +104,20 @@ Entity resolution: deciding which names mean the same thing. Too little, and pat
 Whether to search at all, where, with which words, whether the results are useful, and whether they're enough. That helps when one search depends on the last. It costs more tokens and time, and a fixed pipeline with a good reranker is often better at picking passages.
 
 *Read more:* [Agentic RAG in depth](09-agentic-rag-in-depth.md)
+</details>
+
+<details><summary>A vector search with a filter returns 2 results instead of 10. Why?</summary>
+
+The index finds the nearest candidates first, and the filter removes most of them afterwards. For a small customer, use an ordinary index on the customer and compare all its rows. Otherwise use iterative scan, a partial index, or partitions. In pgvector before 1.0, iterative scan is off by default.
+
+*Read more:* [RAG with pgvector](10-rag-with-pgvector.md)
+</details>
+
+<details><summary>How do you change the embedding model without downtime?</summary>
+
+Create a second table or index, and write changes to both. Fill in old passages in small portions, build the index, and compare both with test questions. Then switch the table and the model for questions in one step, and keep the old one for a few days. Never mix vectors of two models.
+
+*Read more:* [Keeping the index fresh](11-keeping-the-index-fresh.md)
 </details>
 
 ## Scenarios

@@ -1,6 +1,6 @@
 # Labs
 
-Small, real setups to go with [section 14](../14-mlops-and-the-ai-platform/README.md) and the agents in [section 8](../08-agentic-ai/README.md). Unlike the [examples](../README.md#run-the-examples), they need packages or Docker. None of them needs an API key.
+Small, real setups to go with [section 14](../14-mlops-and-the-ai-platform/README.md) the agents in [section 8](../08-agentic-ai/README.md), and RAG in [section 7](../07-rag/README.md). Unlike the [examples](../README.md#run-the-examples), they need packages or Docker. None of them needs an API key.
 
 Use a fresh virtual environment for each Python lab:
 
@@ -87,6 +87,22 @@ python sign_card.py     # sign an agent card, check it, and try to cheat
 
 Explained in [MCP in depth](../08-agentic-ai/14-mcp-in-depth.md), [A2A in depth](../08-agentic-ai/15-a2a-in-depth.md) and [Agent cards in depth](../08-agentic-ai/28-agent-cards.md).
 
+## RAG on PostgreSQL with pgvector
+
+No Docker and no key. The lab brings its own small PostgreSQL, and a stand-in for the embedding model that only knows a few words.
+
+```bash
+cd labs/pgvector
+pip install "pixeltable-pgserver==0.7.2" "pgvector==0.5.1" "psycopg[binary]" numpy
+python rag.py        # store, search by meaning and words, respect permissions
+python refresh.py    # what gets embedded again, a queue, and a new embedding model
+python measure.py    # accuracy, filters, size and aging of an index
+```
+
+With `DATABASE_URL`, it uses your own *test* database. It then deletes and creates a schema called `rag_lab`.
+
+Explained in [RAG with PostgreSQL and pgvector](../07-rag/10-rag-with-pgvector.md) and [Keeping the index fresh](../07-rag/11-keeping-the-index-fresh.md).
+
 ## A deep agent
 
 No key: a script plays the model. It plans, sends a helper, is refused at a protected file, writes a report, and waits for a person before it publishes.
@@ -113,7 +129,7 @@ Explained in [Building agent memory](../08-agentic-ai/22-building-agent-memory.m
 
 ## Tested with
 
-January 2027: Prometheus 3.17, Jaeger 2.23, OpenTelemetry Collector 0.167, Grafana 13.4, MLflow 3.19, kfp 2.18, NeMo Guardrails 0.25, LiteLLM 1.116, MCP SDK 2.4.1 (protocol 2026-07-28), A2A SDK 1.4.1 (protocol 1.0), Deep Agents 0.7.58, LangChain 1.7.1.
+January 2027: Prometheus 3.17, Jaeger 2.23, OpenTelemetry Collector 0.167, Grafana 13.4, MLflow 3.19, kfp 2.18, NeMo Guardrails 0.25, LiteLLM 1.116, MCP SDK 2.4.1 (protocol 2026-07-28), A2A SDK 1.4.1 (protocol 1.0), Deep Agents 0.7.58, LangChain 1.7.1, PostgreSQL 16.15 with pgvector 0.8.7.
 
 ---
 
